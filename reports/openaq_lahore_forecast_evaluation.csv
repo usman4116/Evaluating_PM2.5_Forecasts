@@ -1,0 +1,4 @@
+horizon_days,overlapping_days,date_min,date_max,openaq_mean,wb_target_mean,ensemble_pred_mean,wb_vs_openaq_pearson_r,ensemble_vs_openaq_pearson_r,persistence_vs_openaq_pearson_r,ensemble_vs_openaq_mae,wb_vs_openaq_mae
+1,44,2025-01-02,2025-02-17,204.87,99.65,96.6,-0.146,-0.1364,-0.1109,108.909,105.497
+3,42,2025-01-04,2025-02-17,193.94,100.48,95.15,-0.0387,-0.2994,-0.1307,99.975,93.749
+7,38,2025-01-08,2025-02-17,190.06,102.61,100.46,-0.0327,-0.3407,-0.1469,91.5,87.773

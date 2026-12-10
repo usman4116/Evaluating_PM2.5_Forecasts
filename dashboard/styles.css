@@ -1,0 +1,31 @@
+/* Locally styled Streamlit layout; native controls remain keyboard-accessible. */
+.block-container {max-width: 1220px; padding-top: 3.75rem; padding-bottom: 2.5rem}
+.hero {
+    background: linear-gradient(113deg, #132f39 0%, #184646 100%);
+    border: 1px solid #2f5355; border-radius: 1.1rem;
+    padding: clamp(1.35rem, 3.2vw, 2.45rem);
+    color: #f0faf7; margin-bottom: .35rem;
+}
+.hero .kicker, .section-kicker {
+    font-size: .73rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase;
+}
+.hero .kicker {color: #a3e3cf; margin-bottom: .55rem}
+.hero-title {
+    font-size: clamp(2rem, 4vw, 3.15rem); font-weight: 730;
+    letter-spacing: -.05em; line-height: 1.09; margin: .15rem 0 .55rem;
+}
+.hero p {color: #d4e7e2; margin: 0; max-width: 48rem; font-size: 1.05rem}
+.section-kicker {color: #48746a; margin: .2rem 0 -.25rem}
+[data-testid="stMetric"] {
+    background: #fff; border: 1px solid #dce8e4; border-radius: .8rem;
+    padding: .8rem .9rem; min-height: 6.3rem;
+}
+[data-testid="stMetricValue"] {font-variant-numeric: tabular-nums}
+[data-testid="stPlotlyChart"] {
+    border-radius: .8rem; background: #fff; border: 1px solid #dce8e4;
+    overflow: hidden;
+}
+.footnote {color: #4b636c; font-size: .84rem; line-height: 1.5}
+@media (max-width: 650px) {
+    .block-container {padding-top: 3.25rem}
+}

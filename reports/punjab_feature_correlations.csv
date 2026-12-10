@@ -1,0 +1,11 @@
+,pearson_r,spearman_rho
+temp_diurnal_range_c,0.4199,0.4427
+latitude,-0.3866,-0.3262
+longitude,-0.2584,-0.1028
+rain_sum_mm,-0.2162,-0.4304
+pressure_msl_mean_hpa,0.195,0.1721
+wind_speed_mean_ms,-0.1682,-0.174
+rh_mean_pct,-0.1329,-0.1615
+dewpoint_depression_c,0.1221,0.1632
+temp_mean_c,-0.1052,-0.0641
+shortwave_radiation_mean_wm2,0.0299,0.0549

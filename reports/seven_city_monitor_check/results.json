@@ -1,0 +1,4846 @@
+{
+  "coverage_window": [
+    "2026-01-01",
+    "2026-08-31"
+  ],
+  "window_end_is_exclusive": true,
+  "qc_primary": {
+    "rows": 241910,
+    "qc_states": {
+      "raw": 241910
+    },
+    "non_hour_aligned": 0,
+    "failed_qc": 0,
+    "invalid_or_missing_pm25": 40582,
+    "extra_duplicate_hour_rows": 0,
+    "conflicting_hours_removed": 0,
+    "usable_hours": 201328,
+    "station_days_below_threshold": 1586
+  },
+  "qc_strict": {
+    "rows": 241910,
+    "qc_states": {
+      "raw": 241910
+    },
+    "non_hour_aligned": 0,
+    "failed_qc": 0,
+    "invalid_or_missing_pm25": 40582,
+    "extra_duplicate_hour_rows": 0,
+    "conflicting_hours_removed": 0,
+    "usable_hours": 201328,
+    "station_days_below_threshold": 5638
+  },
+  "primary_min_hours": 18,
+  "strict_min_hours": 24,
+  "primary": {
+    "Lahore": {
+      "stations_in_roster": 43,
+      "stations_used": 37,
+      "eligible_station_days": 5992,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 221,
+          "matched_first": "2026-01-02",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-01": 29,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 23
+          },
+          "stations_per_matched_day_median": 25.0,
+          "mean_observed_pm25": 74.91988320800476,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 31.239420339581592,
+              "rmse": 39.34665766460247,
+              "bias": 8.540984925372667,
+              "exact_category_pct": 38.91402714932127,
+              "severe_hits": 0,
+              "severe_days": 37,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 34.853018011099905,
+              "rmse": 43.87820585480684,
+              "bias": 6.113698600750426,
+              "exact_category_pct": 37.55656108597285,
+              "severe_hits": 8,
+              "severe_days": 37,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 35.29193091667198,
+              "rmse": 45.2721912038707,
+              "bias": 5.7857771057093155,
+              "exact_category_pct": 39.81900452488688,
+              "severe_hits": 6,
+              "severe_days": 37,
+              "severe_false_alarms": 4
+            }
+          },
+          "equal_city_ensemble_mae": 31.239420339581592,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 17.72802459531504,
+            "rmse": 21.664361771610967,
+            "bias": 2.4272863246222403,
+            "exact_category_pct": 76.92307692307693,
+            "severe_hits": 0,
+            "severe_days": 10,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 221,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 31.500136875939702,
+              "rmse": 39.82298316600208,
+              "bias": 8.394335941292507,
+              "exact_category_pct": 38.46153846153847,
+              "severe_hits": 0,
+              "severe_days": 37,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.08419908416966,
+              "rmse": 44.32969537775406,
+              "bias": 5.967049616670265,
+              "exact_category_pct": 36.65158371040724,
+              "severe_hits": 8,
+              "severe_days": 37,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 35.50880483944905,
+              "rmse": 45.66202582427627,
+              "bias": 5.639128121629157,
+              "exact_category_pct": 39.366515837104075,
+              "severe_hits": 6,
+              "severe_days": 37,
+              "severe_false_alarms": 4
+            },
+            "observed_reference_pm25": {
+              "mae": 17.193566414344907,
+              "rmse": 23.014993590138246,
+              "bias": 0.8594283806124249,
+              "exact_category_pct": 52.03619909502263,
+              "severe_hits": 29,
+              "severe_days": 37,
+              "severe_false_alarms": 11
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 221,
+          "matched_first": "2026-01-04",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 27,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 25
+          },
+          "stations_per_matched_day_median": 25.0,
+          "mean_observed_pm25": 74.34250171476958,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 31.940337001578857,
+              "rmse": 39.29833020052485,
+              "bias": 11.432763483005033,
+              "exact_category_pct": 38.009049773755656,
+              "severe_hits": 4,
+              "severe_days": 36,
+              "severe_false_alarms": 1
+            },
+            "world_bank_target_pm25": {
+              "mae": 34.945639575889835,
+              "rmse": 43.99689302516317,
+              "bias": 6.7961798730385405,
+              "exact_category_pct": 37.55656108597285,
+              "severe_hits": 8,
+              "severe_days": 36,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 36.72030066682747,
+              "rmse": 47.44759078527419,
+              "bias": 6.070659386555062,
+              "exact_category_pct": 37.10407239819005,
+              "severe_hits": 4,
+              "severe_days": 36,
+              "severe_false_alarms": 5
+            }
+          },
+          "equal_city_ensemble_mae": 31.94033700157886,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 18.801445257052546,
+            "rmse": 23.121058453042412,
+            "bias": 4.636583609966497,
+            "exact_category_pct": 75.56561085972851,
+            "severe_hits": 1,
+            "severe_days": 10,
+            "severe_false_alarms": 4
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 221,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 32.23074296739934,
+              "rmse": 39.73222171873807,
+              "bias": 11.456685132608653,
+              "exact_category_pct": 37.55656108597285,
+              "severe_hits": 4,
+              "severe_days": 36,
+              "severe_false_alarms": 1
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.20288195447701,
+              "rmse": 44.409912150885816,
+              "bias": 6.820101522642157,
+              "exact_category_pct": 37.10407239819005,
+              "severe_hits": 8,
+              "severe_days": 36,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 36.92849959994705,
+              "rmse": 47.86332894533901,
+              "bias": 6.094581036158679,
+              "exact_category_pct": 36.199095022624434,
+              "severe_hits": 4,
+              "severe_days": 36,
+              "severe_false_alarms": 5
+            },
+            "observed_reference_pm25": {
+              "mae": 23.791056033902564,
+              "rmse": 32.94469425130292,
+              "bias": 0.8644556287380082,
+              "exact_category_pct": 41.17647058823529,
+              "severe_hits": 22,
+              "severe_days": 36,
+              "severe_false_alarms": 16
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 221,
+          "matched_first": "2026-01-08",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-01": 23,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 29
+          },
+          "stations_per_matched_day_median": 25.0,
+          "mean_observed_pm25": 72.93222787500908,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 33.49670464331104,
+              "rmse": 41.93398735519717,
+              "bias": 10.502533379420088,
+              "exact_category_pct": 35.294117647058826,
+              "severe_hits": 0,
+              "severe_days": 35,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.34102403440177,
+              "rmse": 44.22292608607975,
+              "bias": 8.860035569771401,
+              "exact_category_pct": 36.65158371040724,
+              "severe_hits": 8,
+              "severe_days": 35,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 38.51361621421955,
+              "rmse": 47.914532328461,
+              "bias": 7.601178274116406,
+              "exact_category_pct": 31.674208144796378,
+              "severe_hits": 2,
+              "severe_days": 35,
+              "severe_false_alarms": 8
+            }
+          },
+          "equal_city_ensemble_mae": 33.49670464331104,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 20.64248940639586,
+            "rmse": 24.77100917628254,
+            "bias": 1.64249780964869,
+            "exact_category_pct": 75.1131221719457,
+            "severe_hits": 0,
+            "severe_days": 10,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 221,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 33.920416660630075,
+              "rmse": 42.562530844860184,
+              "bias": 10.471686157439013,
+              "exact_category_pct": 34.38914027149321,
+              "severe_hits": 0,
+              "severe_days": 36,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.64986806525694,
+              "rmse": 44.77919920511986,
+              "bias": 8.829188347790332,
+              "exact_category_pct": 36.199095022624434,
+              "severe_hits": 9,
+              "severe_days": 36,
+              "severe_false_alarms": 1
+            },
+            "world_bank_reference_pm25": {
+              "mae": 38.86316097561307,
+              "rmse": 48.450050326111636,
+              "bias": 7.570331052135335,
+              "exact_category_pct": 30.76923076923077,
+              "severe_hits": 2,
+              "severe_days": 36,
+              "severe_false_alarms": 8
+            },
+            "observed_reference_pm25": {
+              "mae": 24.982121440012172,
+              "rmse": 35.7696300455934,
+              "bias": 2.3148588586717116,
+              "exact_category_pct": 37.55656108597285,
+              "severe_hits": 22,
+              "severe_days": 36,
+              "severe_false_alarms": 17
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Faisalabad": {
+      "stations_in_roster": 7,
+      "stations_used": 1,
+      "eligible_station_days": 81,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 75,
+          "matched_first": "2026-02-22",
+          "matched_last": "2026-06-11",
+          "matched_by_month": {
+            "2026-02": 6,
+            "2026-03": 14,
+            "2026-04": 24,
+            "2026-05": 23,
+            "2026-06": 8
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 52.68139730419593,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 33.22524865831715,
+              "rmse": 38.065063073889824,
+              "bias": 32.00222539329539,
+              "exact_category_pct": 29.333333333333332,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 3
+            },
+            "world_bank_target_pm25": {
+              "mae": 37.708969914267975,
+              "rmse": 43.10069311295009,
+              "bias": 33.26849295165528,
+              "exact_category_pct": 32.0,
+              "severe_hits": 1,
+              "severe_days": 1,
+              "severe_false_alarms": 5
+            },
+            "world_bank_reference_pm25": {
+              "mae": 36.77974893425076,
+              "rmse": 43.051619683404084,
+              "bias": 34.100377315689386,
+              "exact_category_pct": 33.33333333333333,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 8
+            }
+          },
+          "equal_city_ensemble_mae": 33.225248658317156,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 18.534694245519322,
+            "rmse": 23.561157197737533,
+            "bias": -1.266267558359888,
+            "exact_category_pct": 76.0,
+            "severe_hits": 2,
+            "severe_days": 6,
+            "severe_false_alarms": 1
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 69,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 32.90137703602283,
+              "rmse": 37.99487694575137,
+              "bias": 32.218203734112876,
+              "exact_category_pct": 30.434782608695656,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 3
+            },
+            "world_bank_target_pm25": {
+              "mae": 37.888591609385315,
+              "rmse": 43.379911902699064,
+              "bias": 33.44947329579523,
+              "exact_category_pct": 30.434782608695656,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 5
+            },
+            "world_bank_reference_pm25": {
+              "mae": 36.46960755182213,
+              "rmse": 42.81941875397424,
+              "bias": 34.614386573688606,
+              "exact_category_pct": 34.78260869565217,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 7
+            },
+            "observed_reference_pm25": {
+              "mae": 14.33536787061312,
+              "rmse": 17.4444027023682,
+              "bias": -0.5008487521720035,
+              "exact_category_pct": 40.57971014492754,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 76,
+          "matched_first": "2026-02-22",
+          "matched_last": "2026-06-11",
+          "matched_by_month": {
+            "2026-02": 6,
+            "2026-03": 14,
+            "2026-04": 24,
+            "2026-05": 23,
+            "2026-06": 9
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 52.50839646247405,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 36.83509185288838,
+              "rmse": 41.481137796982765,
+              "bias": 36.329737066024954,
+              "exact_category_pct": 32.89473684210527,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 38.977882687593976,
+              "rmse": 44.6225235032535,
+              "bias": 34.595833053436714,
+              "exact_category_pct": 30.263157894736842,
+              "severe_hits": 1,
+              "severe_days": 1,
+              "severe_false_alarms": 6
+            },
+            "world_bank_reference_pm25": {
+              "mae": 40.079856559394706,
+              "rmse": 48.43457849084976,
+              "bias": 35.70792265724881,
+              "exact_category_pct": 30.263157894736842,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 9
+            }
+          },
+          "equal_city_ensemble_mae": 36.83509185288839,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 19.166328346820755,
+            "rmse": 24.449838564453806,
+            "bias": 1.7339040125882537,
+            "exact_category_pct": 75.0,
+            "severe_hits": 1,
+            "severe_days": 7,
+            "severe_false_alarms": 1
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 59,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 35.4537487368482,
+              "rmse": 39.809107048392995,
+              "bias": 35.40302081677916,
+              "exact_category_pct": 35.59322033898305,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            },
+            "world_bank_target_pm25": {
+              "mae": 37.933357210582784,
+              "rmse": 43.65593653555248,
+              "bias": 33.04467473259562,
+              "exact_category_pct": 30.508474576271187,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 4
+            },
+            "world_bank_reference_pm25": {
+              "mae": 36.55078751809249,
+              "rmse": 44.4764573073708,
+              "bias": 33.77405751636476,
+              "exact_category_pct": 33.89830508474576,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 5
+            },
+            "observed_reference_pm25": {
+              "mae": 17.289331354110473,
+              "rmse": 21.725724600129322,
+              "bias": -2.9576204193742877,
+              "exact_category_pct": 35.59322033898305,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 75,
+          "matched_first": "2026-02-22",
+          "matched_last": "2026-06-11",
+          "matched_by_month": {
+            "2026-02": 6,
+            "2026-03": 14,
+            "2026-04": 24,
+            "2026-05": 23,
+            "2026-06": 8
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 52.19674073853937,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 37.368455506489155,
+              "rmse": 42.4686386029014,
+              "bias": 35.72130658778309,
+              "exact_category_pct": 32.0,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 39.05113940695811,
+              "rmse": 44.708979690359754,
+              "bias": 34.610662444345415,
+              "exact_category_pct": 30.666666666666664,
+              "severe_hits": 1,
+              "severe_days": 1,
+              "severe_false_alarms": 6
+            },
+            "world_bank_reference_pm25": {
+              "mae": 38.32223478199618,
+              "rmse": 44.866408115849346,
+              "bias": 32.74818660656461,
+              "exact_category_pct": 30.666666666666664,
+              "severe_hits": 1,
+              "severe_days": 1,
+              "severe_false_alarms": 7
+            }
+          },
+          "equal_city_ensemble_mae": 37.368455506489155,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 21.64809463747101,
+            "rmse": 26.21579375302881,
+            "bias": 1.1106441434376788,
+            "exact_category_pct": 72.0,
+            "severe_hits": 0,
+            "severe_days": 7,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 53,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 40.577396038414314,
+              "rmse": 44.94433216524224,
+              "bias": 40.06419969205789,
+              "exact_category_pct": 22.641509433962266,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 39.499013305026736,
+              "rmse": 45.723318074002385,
+              "bias": 36.90182891925057,
+              "exact_category_pct": 28.30188679245283,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 37.345891815317955,
+              "rmse": 43.68939534160937,
+              "bias": 34.24305005521419,
+              "exact_category_pct": 28.30188679245283,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            },
+            "observed_reference_pm25": {
+              "mae": 16.146107078233282,
+              "rmse": 20.245501516055157,
+              "bias": 1.6312675239070906,
+              "exact_category_pct": 39.62264150943396,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Rawalpindi": {
+      "stations_in_roster": 8,
+      "stations_used": 7,
+      "eligible_station_days": 811,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 221,
+          "matched_first": "2026-01-02",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-01": 29,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 23
+          },
+          "stations_per_matched_day_median": 3.0,
+          "mean_observed_pm25": 43.30774583956211,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 22.122580985269877,
+              "rmse": 27.92792052323901,
+              "bias": 1.1037603990283933,
+              "exact_category_pct": 26.69683257918552,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.234754355184847,
+              "rmse": 27.838280037999645,
+              "bias": -0.7853520878877126,
+              "exact_category_pct": 44.34389140271493,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 20.427220482440106,
+              "rmse": 27.28568822158542,
+              "bias": -1.1171319316075643,
+              "exact_category_pct": 44.79638009049774,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            }
+          },
+          "equal_city_ensemble_mae": 22.122580985269884,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 9.223926344272622,
+            "rmse": 11.117658074276079,
+            "bias": 1.889112486916103,
+            "exact_category_pct": 61.085972850678736,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 221,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 22.431722733336755,
+              "rmse": 28.697468274275906,
+              "bias": 0.46098364230645394,
+              "exact_category_pct": 26.69683257918552,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.587617307708534,
+              "rmse": 28.739523167700433,
+              "bias": -1.4281288446096478,
+              "exact_category_pct": 44.34389140271493,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 20.75325529757114,
+              "rmse": 28.27715332217009,
+              "bias": -1.7599086883295014,
+              "exact_category_pct": 44.34389140271493,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 8.899311453332317,
+              "rmse": 12.877147851270973,
+              "bias": 0.17967567209043192,
+              "exact_category_pct": 83.710407239819,
+              "severe_hits": 6,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 221,
+          "matched_first": "2026-01-04",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 27,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 25
+          },
+          "stations_per_matched_day_median": 3.0,
+          "mean_observed_pm25": 43.180125671721996,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 22.480384032782982,
+              "rmse": 28.230791161527296,
+              "bias": 2.637474195266331,
+              "exact_category_pct": 23.981900452488688,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.49625797012744,
+              "rmse": 28.075119142780316,
+              "bias": -0.6910629834491666,
+              "exact_category_pct": 42.53393665158371,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 20.266243529828344,
+              "rmse": 27.71799614706265,
+              "bias": -1.043975548102183,
+              "exact_category_pct": 47.963800904977376,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            }
+          },
+          "equal_city_ensemble_mae": 22.480384032782982,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 9.911988156626446,
+            "rmse": 11.947625588613713,
+            "bias": 3.328537178715496,
+            "exact_category_pct": 58.371040723981906,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 221,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 22.82267323263542,
+              "rmse": 28.88746555813195,
+              "bias": 1.8797678998162464,
+              "exact_category_pct": 23.52941176470588,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.955159992483786,
+              "rmse": 28.77564070015363,
+              "bias": -1.4487692788992526,
+              "exact_category_pct": 42.081447963800905,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 20.55283926187943,
+              "rmse": 28.595648386383786,
+              "bias": -1.801681843552269,
+              "exact_category_pct": 48.86877828054298,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 13.823473905987248,
+              "rmse": 20.302164562561295,
+              "bias": 0.33380703612294305,
+              "exact_category_pct": 76.47058823529412,
+              "severe_hits": 4,
+              "severe_days": 7,
+              "severe_false_alarms": 2
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 221,
+          "matched_first": "2026-01-08",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-01": 23,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 29
+          },
+          "stations_per_matched_day_median": 3.0,
+          "mean_observed_pm25": 42.107914504797314,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 22.851963273956883,
+              "rmse": 28.963858768483586,
+              "bias": 4.151577997356701,
+              "exact_category_pct": 19.90950226244344,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 19.850446521188214,
+              "rmse": 27.45680153420386,
+              "bias": 0.19825001939081457,
+              "exact_category_pct": 43.43891402714932,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 20.76087979182835,
+              "rmse": 28.46981412360298,
+              "bias": 0.13320358429404516,
+              "exact_category_pct": 42.53393665158371,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            }
+          },
+          "equal_city_ensemble_mae": 22.851963273956883,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 11.117031283288643,
+            "rmse": 13.269988964775411,
+            "bias": 3.953327977965886,
+            "exact_category_pct": 52.488687782805435,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 221,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 22.97896321140352,
+              "rmse": 29.402965442924945,
+              "bias": 3.426805676657304,
+              "exact_category_pct": 20.81447963800905,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.195709846472376,
+              "rmse": 28.000415421550947,
+              "bias": -0.5265223013085805,
+              "exact_category_pct": 42.98642533936652,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 20.982057505807493,
+              "rmse": 28.914752877580003,
+              "bias": -0.591568736405354,
+              "exact_category_pct": 41.6289592760181,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 16.75716210480839,
+              "rmse": 25.541902831602638,
+              "bias": 1.6260687991657166,
+              "exact_category_pct": 68.32579185520362,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 7
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Gujranwala": {
+      "stations_in_roster": 3,
+      "stations_used": 2,
+      "eligible_station_days": 231,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 185,
+          "matched_first": "2026-01-02",
+          "matched_last": "2026-08-23",
+          "matched_by_month": {
+            "2026-01": 26,
+            "2026-02": 25,
+            "2026-03": 27,
+            "2026-04": 27,
+            "2026-05": 23,
+            "2026-06": 19,
+            "2026-07": 21,
+            "2026-08": 17
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 102.52523064618603,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 36.44209979198939,
+              "rmse": 49.81930406826382,
+              "bias": -16.594325654127715,
+              "exact_category_pct": 59.45945945945946,
+              "severe_hits": 5,
+              "severe_days": 46,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 39.47350588177042,
+              "rmse": 55.090066759337695,
+              "bias": -18.819354161892242,
+              "exact_category_pct": 56.75675675675676,
+              "severe_hits": 14,
+              "severe_days": 46,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 38.7419519862093,
+              "rmse": 53.71919721585093,
+              "bias": -18.279972320956677,
+              "exact_category_pct": 56.75675675675676,
+              "severe_hits": 13,
+              "severe_days": 46,
+              "severe_false_alarms": 4
+            }
+          },
+          "equal_city_ensemble_mae": 36.442099791989385,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 17.13566839815616,
+            "rmse": 21.33245552674165,
+            "bias": 2.2250285077645255,
+            "exact_category_pct": 77.83783783783784,
+            "severe_hits": 3,
+            "severe_days": 16,
+            "severe_false_alarms": 2
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 156,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 39.81867824393626,
+              "rmse": 53.11503932445102,
+              "bias": -22.37640314558334,
+              "exact_category_pct": 54.48717948717948,
+              "severe_hits": 5,
+              "severe_days": 47,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 42.00337487290768,
+              "rmse": 58.277453293017565,
+              "bias": -24.737927907287933,
+              "exact_category_pct": 56.41025641025641,
+              "severe_hits": 15,
+              "severe_days": 47,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 42.110445835390685,
+              "rmse": 57.374259898381204,
+              "bias": -22.745676365986206,
+              "exact_category_pct": 57.05128205128205,
+              "severe_hits": 13,
+              "severe_days": 47,
+              "severe_false_alarms": 3
+            },
+            "observed_reference_pm25": {
+              "mae": 28.91368739765193,
+              "rmse": 38.033594243763744,
+              "bias": 0.22453777227518593,
+              "exact_category_pct": 62.17948717948718,
+              "severe_hits": 35,
+              "severe_days": 47,
+              "severe_false_alarms": 12
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 185,
+          "matched_first": "2026-01-04",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 25,
+            "2026-02": 25,
+            "2026-03": 26,
+            "2026-04": 27,
+            "2026-05": 23,
+            "2026-06": 19,
+            "2026-07": 21,
+            "2026-08": 19
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 102.26210984477002,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 34.190894525809696,
+              "rmse": 47.56462169008109,
+              "bias": -14.839080964307794,
+              "exact_category_pct": 58.37837837837838,
+              "severe_hits": 2,
+              "severe_days": 46,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 38.6896641002071,
+              "rmse": 54.57110355694872,
+              "bias": -17.906033024706748,
+              "exact_category_pct": 56.75675675675676,
+              "severe_hits": 14,
+              "severe_days": 46,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 39.96963710086732,
+              "rmse": 53.96502686942114,
+              "bias": -20.23028183281158,
+              "exact_category_pct": 55.13513513513514,
+              "severe_hits": 11,
+              "severe_days": 46,
+              "severe_false_alarms": 3
+            }
+          },
+          "equal_city_ensemble_mae": 34.1908945258097,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 19.196481683138213,
+            "rmse": 23.589934612926793,
+            "bias": 3.066952060398954,
+            "exact_category_pct": 81.62162162162161,
+            "severe_hits": 2,
+            "severe_days": 16,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 156,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 34.69360520580982,
+              "rmse": 48.39455710677309,
+              "bias": -17.649618980100012,
+              "exact_category_pct": 58.97435897435898,
+              "severe_hits": 2,
+              "severe_days": 42,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 38.50825892973962,
+              "rmse": 55.136475814396846,
+              "bias": -20.12252001478467,
+              "exact_category_pct": 60.256410256410255,
+              "severe_hits": 14,
+              "severe_days": 42,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 40.349449258005876,
+              "rmse": 55.445670265918416,
+              "bias": -22.080356698890448,
+              "exact_category_pct": 58.97435897435898,
+              "severe_hits": 11,
+              "severe_days": 42,
+              "severe_false_alarms": 2
+            },
+            "observed_reference_pm25": {
+              "mae": 33.05992112890711,
+              "rmse": 44.125716262163294,
+              "bias": -0.6063737741726875,
+              "exact_category_pct": 57.05128205128205,
+              "severe_hits": 32,
+              "severe_days": 42,
+              "severe_false_alarms": 11
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 186,
+          "matched_first": "2026-01-08",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-01": 21,
+            "2026-02": 25,
+            "2026-03": 26,
+            "2026-04": 27,
+            "2026-05": 23,
+            "2026-06": 19,
+            "2026-07": 22,
+            "2026-08": 23
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 101.88785237204215,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 36.57900312820441,
+              "rmse": 51.439631359168764,
+              "bias": -16.745611263218343,
+              "exact_category_pct": 58.06451612903226,
+              "severe_hits": 0,
+              "severe_days": 44,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 38.33430573702149,
+              "rmse": 54.4688210446626,
+              "bias": -17.40942187265263,
+              "exact_category_pct": 56.98924731182796,
+              "severe_hits": 13,
+              "severe_days": 44,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 41.29201193413914,
+              "rmse": 58.563047785261276,
+              "bias": -19.812867100104757,
+              "exact_category_pct": 55.376344086021504,
+              "severe_hits": 9,
+              "severe_days": 44,
+              "severe_false_alarms": 6
+            }
+          },
+          "equal_city_ensemble_mae": 36.57900312820441,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 19.91417161267353,
+            "rmse": 23.954963730042405,
+            "bias": 0.6638106094342895,
+            "exact_category_pct": 77.95698924731182,
+            "severe_hits": 0,
+            "severe_days": 15,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 157,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 39.623028599618465,
+              "rmse": 55.40721533860962,
+              "bias": -22.542359579578335,
+              "exact_category_pct": 58.59872611464968,
+              "severe_hits": 0,
+              "severe_days": 43,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 39.82207214766918,
+              "rmse": 57.829330977385105,
+              "bias": -23.016918944010495,
+              "exact_category_pct": 60.509554140127385,
+              "severe_hits": 13,
+              "severe_days": 43,
+              "severe_false_alarms": 1
+            },
+            "world_bank_reference_pm25": {
+              "mae": 44.74082729615993,
+              "rmse": 63.559298712024194,
+              "bias": -24.534397085522023,
+              "exact_category_pct": 55.4140127388535,
+              "severe_hits": 10,
+              "severe_days": 43,
+              "severe_false_alarms": 4
+            },
+            "observed_reference_pm25": {
+              "mae": 42.26239554760369,
+              "rmse": 56.95228944357078,
+              "bias": 0.18573374159448902,
+              "exact_category_pct": 57.961783439490446,
+              "severe_hits": 31,
+              "severe_days": 43,
+              "severe_false_alarms": 14
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Multan": {
+      "stations_in_roster": 5,
+      "stations_used": 4,
+      "eligible_station_days": 428,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 216,
+          "matched_first": "2026-01-02",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-01": 24,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 23
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 53.461671586001344,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 19.29441970233381,
+              "rmse": 23.00344682250754,
+              "bias": 13.573109041192366,
+              "exact_category_pct": 43.51851851851852,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.087457781145556,
+              "rmse": 24.72356303313827,
+              "bias": 8.526615740352081,
+              "exact_category_pct": 47.68518518518518,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            },
+            "world_bank_reference_pm25": {
+              "mae": 18.266015136230184,
+              "rmse": 22.915510075868426,
+              "bias": 8.881201343372572,
+              "exact_category_pct": 53.24074074074075,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            }
+          },
+          "equal_city_ensemble_mae": 19.294419702333805,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 14.11649711700933,
+            "rmse": 17.948338125788162,
+            "bias": 5.046493300840285,
+            "exact_category_pct": 60.64814814814815,
+            "severe_hits": 0,
+            "severe_days": 1,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 212,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 19.840335175772417,
+              "rmse": 23.59171105594125,
+              "bias": 14.460181885204378,
+              "exact_category_pct": 42.924528301886795,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.754177040706207,
+              "rmse": 25.299556740422922,
+              "bias": 9.610913662745942,
+              "exact_category_pct": 45.28301886792453,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            },
+            "world_bank_reference_pm25": {
+              "mae": 19.350212381141404,
+              "rmse": 24.07816891303357,
+              "bias": 9.481537782380277,
+              "exact_category_pct": 51.886792452830186,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            },
+            "observed_reference_pm25": {
+              "mae": 13.288819842859608,
+              "rmse": 17.806741930705915,
+              "bias": -0.34714571199939914,
+              "exact_category_pct": 60.84905660377359,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 216,
+          "matched_first": "2026-01-04",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 22,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 25
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 53.41966683387691,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 20.601949651057584,
+              "rmse": 24.69702876478746,
+              "bias": 14.595566502139942,
+              "exact_category_pct": 45.370370370370374,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 19.916642470906133,
+              "rmse": 24.60054558164088,
+              "bias": 8.023976851853664,
+              "exact_category_pct": 47.68518518518518,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            },
+            "world_bank_reference_pm25": {
+              "mae": 21.63055746943316,
+              "rmse": 27.818554070174475,
+              "bias": 8.669394170658492,
+              "exact_category_pct": 46.75925925925926,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            }
+          },
+          "equal_city_ensemble_mae": 20.601949651057584,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 16.492090000987186,
+            "rmse": 20.450055928502728,
+            "bias": 6.5715896502862785,
+            "exact_category_pct": 56.018518518518526,
+            "severe_hits": 0,
+            "severe_days": 1,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 210,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 21.241499654587944,
+              "rmse": 25.673175656238204,
+              "bias": 16.268446067565158,
+              "exact_category_pct": 43.333333333333336,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.75378999430173,
+              "rmse": 25.489198474884628,
+              "bias": 9.405328177314306,
+              "exact_category_pct": 45.714285714285715,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 1
+            },
+            "world_bank_reference_pm25": {
+              "mae": 22.368571299903206,
+              "rmse": 28.378185357137706,
+              "bias": 10.140644341826023,
+              "exact_category_pct": 44.761904761904766,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 1
+            },
+            "observed_reference_pm25": {
+              "mae": 15.825239251680761,
+              "rmse": 21.610989863403525,
+              "bias": 0.8315935202232738,
+              "exact_category_pct": 58.0952380952381,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 2
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 216,
+          "matched_first": "2026-01-09",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-01": 18,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 29
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 52.77891148683337,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 21.780199981693706,
+              "rmse": 26.252409587325737,
+              "bias": 15.674934564762479,
+              "exact_category_pct": 43.51851851851852,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.08080992411703,
+              "rmse": 24.76996898061779,
+              "bias": 8.585534946670581,
+              "exact_category_pct": 46.2962962962963,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            },
+            "world_bank_reference_pm25": {
+              "mae": 22.55339799878255,
+              "rmse": 29.42004806076578,
+              "bias": 9.175404173482448,
+              "exact_category_pct": 45.370370370370374,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            }
+          },
+          "equal_city_ensemble_mae": 21.780199981693706,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 17.04183141970593,
+            "rmse": 21.13948828577954,
+            "bias": 7.089399618091899,
+            "exact_category_pct": 54.166666666666664,
+            "severe_hits": 0,
+            "severe_days": 1,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 210,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 22.82597362186891,
+              "rmse": 27.432318817050955,
+              "bias": 17.152071057847387,
+              "exact_category_pct": 41.904761904761905,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 20.9555924585078,
+              "rmse": 25.73347037490163,
+              "bias": 9.984613862432731,
+              "exact_category_pct": 44.285714285714285,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            },
+            "world_bank_reference_pm25": {
+              "mae": 23.12526460733149,
+              "rmse": 30.149798263117336,
+              "bias": 10.444768562576236,
+              "exact_category_pct": 45.23809523809524,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            },
+            "observed_reference_pm25": {
+              "mae": 18.92552265348735,
+              "rmse": 27.02266771318752,
+              "bias": 0.8201057565804216,
+              "exact_category_pct": 51.42857142857142,
+              "severe_hits": 0,
+              "severe_days": 2,
+              "severe_false_alarms": 1
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Sargodha": {
+      "stations_in_roster": 2,
+      "stations_used": 2,
+      "eligible_station_days": 125,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 107,
+          "matched_first": "2026-02-22",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-02": 4,
+            "2026-03": 17,
+            "2026-04": 6,
+            "2026-05": 23,
+            "2026-06": 8,
+            "2026-07": 26,
+            "2026-08": 23
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 67.74545332222543,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 34.825029550105754,
+              "rmse": 39.67623287056484,
+              "bias": 26.68141358579483,
+              "exact_category_pct": 43.925233644859816,
+              "severe_hits": 7,
+              "severe_days": 14,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.50733700420831,
+              "rmse": 42.20422499855091,
+              "bias": 25.598072380802215,
+              "exact_category_pct": 42.99065420560748,
+              "severe_hits": 9,
+              "severe_days": 14,
+              "severe_false_alarms": 5
+            },
+            "world_bank_reference_pm25": {
+              "mae": 37.48887012609046,
+              "rmse": 43.95376330691172,
+              "bias": 26.654724482430126,
+              "exact_category_pct": 40.18691588785047,
+              "severe_hits": 8,
+              "severe_days": 14,
+              "severe_false_alarms": 7
+            }
+          },
+          "equal_city_ensemble_mae": 34.82502955010575,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 20.52834020135,
+            "rmse": 24.74221460086948,
+            "bias": 1.083341204992614,
+            "exact_category_pct": 76.63551401869158,
+            "severe_hits": 4,
+            "severe_days": 14,
+            "severe_false_alarms": 5
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 102,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 35.40784378111136,
+              "rmse": 39.98643842114454,
+              "bias": 28.57042969291489,
+              "exact_category_pct": 42.15686274509804,
+              "severe_hits": 6,
+              "severe_days": 12,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.812036325411796,
+              "rmse": 42.58507345336781,
+              "bias": 26.067119555748366,
+              "exact_category_pct": 43.13725490196079,
+              "severe_hits": 7,
+              "severe_days": 12,
+              "severe_false_alarms": 3
+            },
+            "world_bank_reference_pm25": {
+              "mae": 38.03809512550072,
+              "rmse": 44.30158125488837,
+              "bias": 28.320446201920067,
+              "exact_category_pct": 38.23529411764706,
+              "severe_hits": 7,
+              "severe_days": 12,
+              "severe_false_alarms": 7
+            },
+            "observed_reference_pm25": {
+              "mae": 18.618065098759843,
+              "rmse": 25.960333562086717,
+              "bias": 1.5622812201296854,
+              "exact_category_pct": 53.92156862745098,
+              "severe_hits": 9,
+              "severe_days": 12,
+              "severe_false_alarms": 4
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 109,
+          "matched_first": "2026-02-22",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-02": 4,
+            "2026-03": 17,
+            "2026-04": 6,
+            "2026-05": 23,
+            "2026-06": 8,
+            "2026-07": 26,
+            "2026-08": 25
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 67.50572488738072,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 34.66777513285471,
+              "rmse": 39.394600667216714,
+              "bias": 27.945044164070424,
+              "exact_category_pct": 42.201834862385326,
+              "severe_hits": 7,
+              "severe_days": 14,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 37.22691028529695,
+              "rmse": 44.278187713368695,
+              "bias": 27.300096939261493,
+              "exact_category_pct": 42.201834862385326,
+              "severe_hits": 9,
+              "severe_days": 14,
+              "severe_false_alarms": 8
+            },
+            "world_bank_reference_pm25": {
+              "mae": 36.48079840976787,
+              "rmse": 44.26513629998282,
+              "bias": 26.77082892237166,
+              "exact_category_pct": 39.44954128440367,
+              "severe_hits": 8,
+              "severe_days": 14,
+              "severe_false_alarms": 8
+            }
+          },
+          "equal_city_ensemble_mae": 34.66777513285471,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 22.91588394121269,
+            "rmse": 27.124298964576134,
+            "bias": 0.6449472248089323,
+            "exact_category_pct": 76.14678899082568,
+            "severe_hits": 5,
+            "severe_days": 17,
+            "severe_false_alarms": 4
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 97,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 35.79785069536702,
+              "rmse": 40.439678096895214,
+              "bias": 31.957740489036325,
+              "exact_category_pct": 41.23711340206185,
+              "severe_hits": 7,
+              "severe_days": 9,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 39.01685300892378,
+              "rmse": 45.835217903684295,
+              "bias": 30.487741311318803,
+              "exact_category_pct": 41.23711340206185,
+              "severe_hits": 6,
+              "severe_days": 9,
+              "severe_false_alarms": 6
+            },
+            "world_bank_reference_pm25": {
+              "mae": 38.030055189976586,
+              "rmse": 45.8098871430356,
+              "bias": 29.745866699258034,
+              "exact_category_pct": 35.051546391752574,
+              "severe_hits": 5,
+              "severe_days": 9,
+              "severe_false_alarms": 8
+            },
+            "observed_reference_pm25": {
+              "mae": 25.051706515841374,
+              "rmse": 33.114968487915846,
+              "bias": 5.9162423767029315,
+              "exact_category_pct": 41.23711340206185,
+              "severe_hits": 8,
+              "severe_days": 9,
+              "severe_false_alarms": 6
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 112,
+          "matched_first": "2026-02-22",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-02": 4,
+            "2026-03": 17,
+            "2026-04": 6,
+            "2026-05": 23,
+            "2026-06": 8,
+            "2026-07": 25,
+            "2026-08": 29
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 67.39049413770344,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 38.70330216161886,
+              "rmse": 43.60678768703906,
+              "bias": 28.22110971065958,
+              "exact_category_pct": 41.07142857142857,
+              "severe_hits": 2,
+              "severe_days": 14,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 38.04160850734786,
+              "rmse": 45.13101413896147,
+              "bias": 27.75396452057331,
+              "exact_category_pct": 40.17857142857143,
+              "severe_hits": 8,
+              "severe_days": 14,
+              "severe_false_alarms": 11
+            },
+            "world_bank_reference_pm25": {
+              "mae": 39.15575008436002,
+              "rmse": 46.79296753674506,
+              "bias": 29.10846169759847,
+              "exact_category_pct": 38.392857142857146,
+              "severe_hits": 8,
+              "severe_days": 14,
+              "severe_false_alarms": 9
+            }
+          },
+          "equal_city_ensemble_mae": 38.70330216161886,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 25.353604874071543,
+            "rmse": 30.670976899019326,
+            "bias": 0.46714519008627114,
+            "exact_category_pct": 72.32142857142857,
+            "severe_hits": 0,
+            "severe_days": 19,
+            "severe_false_alarms": 2
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 86,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 39.473858423401516,
+              "rmse": 44.10110428300231,
+              "bias": 33.23209603603274,
+              "exact_category_pct": 40.69767441860465,
+              "severe_hits": 2,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 40.58774659567765,
+              "rmse": 47.798781571361154,
+              "bias": 30.874415425886344,
+              "exact_category_pct": 37.2093023255814,
+              "severe_hits": 3,
+              "severe_days": 6,
+              "severe_false_alarms": 9
+            },
+            "world_bank_reference_pm25": {
+              "mae": 39.62842657983598,
+              "rmse": 47.345662004608904,
+              "bias": 32.80978112361843,
+              "exact_category_pct": 36.04651162790697,
+              "severe_hits": 5,
+              "severe_days": 6,
+              "severe_false_alarms": 7
+            },
+            "observed_reference_pm25": {
+              "mae": 30.267891523666226,
+              "rmse": 40.090082846394196,
+              "bias": 9.04076010356344,
+              "exact_category_pct": 36.04651162790697,
+              "severe_hits": 6,
+              "severe_days": 6,
+              "severe_false_alarms": 9
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Sialkot": {
+      "stations_in_roster": 5,
+      "stations_used": 4,
+      "eligible_station_days": 413,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 211,
+          "matched_first": "2026-01-02",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-01": 26,
+            "2026-02": 23,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 25,
+            "2026-08": 23
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 56.42781918493452,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 30.85538812903191,
+              "rmse": 35.64157183745867,
+              "bias": 18.66167962716333,
+              "exact_category_pct": 27.96208530805687,
+              "severe_hits": 0,
+              "severe_days": 18,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 31.117953446745418,
+              "rmse": 37.19682993270997,
+              "bias": 16.419900766504895,
+              "exact_category_pct": 27.014218009478675,
+              "severe_hits": 4,
+              "severe_days": 18,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 30.487084282491253,
+              "rmse": 36.98889354579775,
+              "bias": 16.554194523335973,
+              "exact_category_pct": 32.70142180094787,
+              "severe_hits": 5,
+              "severe_days": 18,
+              "severe_false_alarms": 2
+            }
+          },
+          "equal_city_ensemble_mae": 30.85538812903191,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 15.38907530167847,
+            "rmse": 18.742162221217047,
+            "bias": 2.2417788606584317,
+            "exact_category_pct": 75.82938388625593,
+            "severe_hits": 0,
+            "severe_days": 6,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 206,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 30.923347221692726,
+              "rmse": 35.69177296669062,
+              "bias": 18.538494074715967,
+              "exact_category_pct": 29.61165048543689,
+              "severe_hits": 0,
+              "severe_days": 17,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 31.404160540064474,
+              "rmse": 37.40065184974599,
+              "bias": 15.989323293762354,
+              "exact_category_pct": 27.669902912621357,
+              "severe_hits": 3,
+              "severe_days": 17,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 30.609100253365867,
+              "rmse": 37.15602211361785,
+              "bias": 16.426773235600223,
+              "exact_category_pct": 34.95145631067961,
+              "severe_hits": 4,
+              "severe_days": 17,
+              "severe_false_alarms": 2
+            },
+            "observed_reference_pm25": {
+              "mae": 16.756667324400972,
+              "rmse": 24.288305149012007,
+              "bias": -0.5132551835319623,
+              "exact_category_pct": 49.51456310679612,
+              "severe_hits": 10,
+              "severe_days": 17,
+              "severe_false_alarms": 7
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 211,
+          "matched_first": "2026-01-04",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 24,
+            "2026-02": 23,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 25,
+            "2026-08": 25
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 56.15484949834832,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 31.498725126929155,
+              "rmse": 36.04671895454095,
+              "bias": 21.70730637342812,
+              "exact_category_pct": 27.488151658767773,
+              "severe_hits": 0,
+              "severe_days": 17,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 31.5512012666534,
+              "rmse": 37.50976536885151,
+              "bias": 16.71895794827968,
+              "exact_category_pct": 27.014218009478675,
+              "severe_hits": 4,
+              "severe_days": 17,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 31.84795575139013,
+              "rmse": 39.84580518487448,
+              "bias": 17.218621331417122,
+              "exact_category_pct": 28.90995260663507,
+              "severe_hits": 2,
+              "severe_days": 17,
+              "severe_false_alarms": 4
+            }
+          },
+          "equal_city_ensemble_mae": 31.49872512692916,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 16.812662109112164,
+            "rmse": 21.31807386194639,
+            "bias": 4.988348425148447,
+            "exact_category_pct": 73.93364928909952,
+            "severe_hits": 0,
+            "severe_days": 6,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 198,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 31.268386099293142,
+              "rmse": 36.05077186976935,
+              "bias": 21.229871393821423,
+              "exact_category_pct": 30.808080808080806,
+              "severe_hits": 0,
+              "severe_days": 14,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 31.961890041746972,
+              "rmse": 37.96433443542554,
+              "bias": 15.963895429752215,
+              "exact_category_pct": 29.292929292929294,
+              "severe_hits": 1,
+              "severe_days": 14,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 31.730658307047822,
+              "rmse": 39.65594269860685,
+              "bias": 16.15790709112804,
+              "exact_category_pct": 31.313131313131315,
+              "severe_hits": 1,
+              "severe_days": 14,
+              "severe_false_alarms": 4
+            },
+            "observed_reference_pm25": {
+              "mae": 22.19391323725904,
+              "rmse": 31.608087288799673,
+              "bias": -1.76930787223195,
+              "exact_category_pct": 40.909090909090914,
+              "severe_hits": 5,
+              "severe_days": 14,
+              "severe_false_alarms": 10
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 210,
+          "matched_first": "2026-01-08",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-01": 20,
+            "2026-02": 23,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 25,
+            "2026-08": 28
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 55.929858016979985,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 32.21889520341247,
+              "rmse": 37.39400319725166,
+              "bias": 20.634655243700323,
+              "exact_category_pct": 27.61904761904762,
+              "severe_hits": 0,
+              "severe_days": 17,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 31.664501225813424,
+              "rmse": 37.63186945011041,
+              "bias": 16.750708478344276,
+              "exact_category_pct": 27.142857142857142,
+              "severe_hits": 4,
+              "severe_days": 17,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 33.96498660164829,
+              "rmse": 41.5913345522686,
+              "bias": 17.183795750904007,
+              "exact_category_pct": 28.095238095238095,
+              "severe_hits": 2,
+              "severe_days": 17,
+              "severe_false_alarms": 5
+            }
+          },
+          "equal_city_ensemble_mae": 32.21889520341247,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 17.57539248416756,
+            "rmse": 21.839046180945438,
+            "bias": 3.8839467653560495,
+            "exact_category_pct": 70.95238095238095,
+            "severe_hits": 0,
+            "severe_days": 6,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 199,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 32.91270904738559,
+              "rmse": 38.37654592143502,
+              "bias": 19.271286108691424,
+              "exact_category_pct": 27.63819095477387,
+              "severe_hits": 0,
+              "severe_days": 19,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 31.955880256216183,
+              "rmse": 38.153444644955066,
+              "bias": 15.777809449480976,
+              "exact_category_pct": 27.63819095477387,
+              "severe_hits": 4,
+              "severe_days": 19,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 34.34003762373259,
+              "rmse": 42.423318370337824,
+              "bias": 15.472317567988721,
+              "exact_category_pct": 27.1356783919598,
+              "severe_hits": 2,
+              "severe_days": 19,
+              "severe_false_alarms": 4
+            },
+            "observed_reference_pm25": {
+              "mae": 26.841711963051882,
+              "rmse": 39.656213194931084,
+              "bias": 0.13129168406264685,
+              "exact_category_pct": 35.175879396984925,
+              "severe_hits": 5,
+              "severe_days": 19,
+              "severe_false_alarms": 13
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "pooled": {
+      "stations_in_roster": 73,
+      "stations_used": 57,
+      "eligible_station_days": 8081,
+      "horizons": {
+        "1": {
+          "available_forecasts": 1547,
+          "matched": 1236,
+          "matched_first": "2026-01-02",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-01": 134,
+            "2026-02": 136,
+            "2026-03": 174,
+            "2026-04": 169,
+            "2026-05": 185,
+            "2026-06": 147,
+            "2026-07": 159,
+            "2026-08": 132
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 64.52211399914803,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 28.665893298119055,
+              "rmse": 36.349687887619595,
+              "bias": 9.050180083402283,
+              "exact_category_pct": 38.592233009708735,
+              "severe_hits": 12,
+              "severe_days": 124,
+              "severe_false_alarms": 5
+            },
+            "world_bank_target_pm25": {
+              "mae": 29.942745260588648,
+              "rmse": 39.33203453586792,
+              "bias": 6.6638048844345965,
+              "exact_category_pct": 41.74757281553398,
+              "severe_hits": 36,
+              "severe_days": 124,
+              "severe_false_alarms": 17
+            },
+            "world_bank_reference_pm25": {
+              "mae": 29.63528956573168,
+              "rmse": 39.19902452869964,
+              "bias": 6.8534256124503194,
+              "exact_category_pct": 44.01294498381877,
+              "severe_hits": 32,
+              "severe_days": 124,
+              "severe_false_alarms": 26
+            }
+          },
+          "equal_city_ensemble_mae": 29.7148838795185,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 15.379751251775353,
+            "rmse": 19.418487755807085,
+            "bias": 2.386375198967686,
+            "exact_category_pct": 71.11650485436894,
+            "severe_hits": 9,
+            "severe_days": 53,
+            "severe_false_alarms": 8
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": [
+            -4.46943456764762,
+            -1.3248549004526522
+          ],
+          "paired_count": 1187,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 29.13968866537114,
+              "rmse": 36.89398311180605,
+              "bias": 8.83574975791937,
+              "exact_category_pct": 37.48946925021062,
+              "severe_hits": 11,
+              "severe_days": 122,
+              "severe_false_alarms": 5
+            },
+            "world_bank_target_pm25": {
+              "mae": 30.322056472536868,
+              "rmse": 39.85352345712524,
+              "bias": 6.269721048190286,
+              "exact_category_pct": 40.85930918281382,
+              "severe_hits": 33,
+              "severe_days": 122,
+              "severe_false_alarms": 13
+            },
+            "world_bank_reference_pm25": {
+              "mae": 30.16609363224478,
+              "rmse": 39.850482740059036,
+              "bias": 6.7228824467093515,
+              "exact_category_pct": 43.72367312552654,
+              "severe_hits": 30,
+              "severe_days": 122,
+              "severe_false_alarms": 24
+            },
+            "observed_reference_pm25": {
+              "mae": 16.372660102315933,
+              "rmse": 23.541789060998862,
+              "bias": 0.17703331922844415,
+              "exact_category_pct": 59.8989048020219,
+              "severe_hits": 89,
+              "severe_days": 122,
+              "severe_false_alarms": 36
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": [
+            7.583575547786947,
+            19.67150510576007
+          ]
+        },
+        "3": {
+          "available_forecasts": 1547,
+          "matched": 1239,
+          "matched_first": "2026-01-04",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 125,
+            "2026-02": 136,
+            "2026-03": 173,
+            "2026-04": 169,
+            "2026-05": 185,
+            "2026-06": 148,
+            "2026-07": 159,
+            "2026-08": 144
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 64.2672109748495,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 29.077321575932146,
+              "rmse": 36.40221171368116,
+              "bias": 11.222152048957353,
+              "exact_category_pct": 38.095238095238095,
+              "severe_hits": 13,
+              "severe_days": 122,
+              "severe_false_alarms": 5
+            },
+            "world_bank_target_pm25": {
+              "mae": 30.177237903585336,
+              "rmse": 39.62643208822796,
+              "bias": 7.1852201199004035,
+              "exact_category_pct": 41.24293785310734,
+              "severe_hits": 36,
+              "severe_days": 122,
+              "severe_false_alarms": 21
+            },
+            "world_bank_reference_pm25": {
+              "mae": 30.995160882357517,
+              "rmse": 41.170396535764375,
+              "bias": 6.865081279667968,
+              "exact_category_pct": 41.80790960451977,
+              "severe_hits": 25,
+              "severe_days": 122,
+              "severe_false_alarms": 30
+            }
+          },
+          "equal_city_ensemble_mae": 30.316451046271627,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 16.917880020169562,
+            "rmse": 21.344809552694166,
+            "bias": 4.036931929056954,
+            "exact_category_pct": 69.73365617433413,
+            "severe_hits": 9,
+            "severe_days": 57,
+            "severe_false_alarms": 9
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": [
+            -5.158025629012123,
+            -0.5215539784313579
+          ],
+          "paired_count": 1162,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 29.083498675010468,
+              "rmse": 36.481877754237686,
+              "bias": 11.189830314167057,
+              "exact_category_pct": 37.8657487091222,
+              "severe_hits": 13,
+              "severe_days": 109,
+              "severe_false_alarms": 4
+            },
+            "world_bank_target_pm25": {
+              "mae": 30.230351641718563,
+              "rmse": 39.69708176317213,
+              "bias": 6.9628814391641844,
+              "exact_category_pct": 41.39414802065404,
+              "severe_hits": 29,
+              "severe_days": 109,
+              "severe_false_alarms": 17
+            },
+            "world_bank_reference_pm25": {
+              "mae": 30.829063775802833,
+              "rmse": 41.14688144335673,
+              "bias": 6.635984901600234,
+              "exact_category_pct": 42.168674698795186,
+              "severe_hits": 21,
+              "severe_days": 109,
+              "severe_false_alarms": 25
+            },
+            "observed_reference_pm25": {
+              "mae": 21.203046435959156,
+              "rmse": 30.271444750269485,
+              "bias": 0.3389925357189277,
+              "exact_category_pct": 52.753872633390706,
+              "severe_hits": 71,
+              "severe_days": 109,
+              "severe_false_alarms": 48
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": [
+            0.4654048795378953,
+            12.007156833255898
+          ]
+        },
+        "7": {
+          "available_forecasts": 1547,
+          "matched": 1241,
+          "matched_first": "2026-01-08",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-01": 105,
+            "2026-02": 136,
+            "2026-03": 173,
+            "2026-04": 169,
+            "2026-05": 185,
+            "2026-06": 147,
+            "2026-07": 159,
+            "2026-08": 167
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 63.64465589901054,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 30.511398376641978,
+              "rmse": 38.682295662122385,
+              "bias": 11.025625034772302,
+              "exact_category_pct": 36.42224012892829,
+              "severe_hits": 2,
+              "severe_days": 119,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 30.22078297280121,
+              "rmse": 39.727144443952135,
+              "bias": 7.92916735330759,
+              "exact_category_pct": 40.934730056406124,
+              "severe_hits": 34,
+              "severe_days": 119,
+              "severe_false_alarms": 24
+            },
+            "world_bank_reference_pm25": {
+              "mae": 32.267341345098856,
+              "rmse": 42.77672162274879,
+              "bias": 7.5188164584002,
+              "exact_category_pct": 39.48428686543111,
+              "severe_hits": 22,
+              "severe_days": 119,
+              "severe_false_alarms": 36
+            }
+          },
+          "equal_city_ensemble_mae": 31.856931985526643,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 18.17725128478288,
+            "rmse": 22.617681206483898,
+            "bias": 3.0964576814647122,
+            "exact_category_pct": 66.72038678485093,
+            "severe_hits": 0,
+            "severe_days": 58,
+            "severe_false_alarms": 2
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": [
+            -3.1885273964464247,
+            2.223438326398114
+          ],
+          "paired_count": 1147,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 31.110737417027217,
+              "rmse": 39.601711520876194,
+              "bias": 10.419093236178655,
+              "exact_category_pct": 35.222319093286835,
+              "severe_hits": 2,
+              "severe_days": 112,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 30.460180074406793,
+              "rmse": 40.45827834163004,
+              "bias": 7.034684021767141,
+              "exact_category_pct": 40.54054054054054,
+              "severe_hits": 29,
+              "severe_days": 112,
+              "severe_false_alarms": 16
+            },
+            "world_bank_reference_pm25": {
+              "mae": 32.54355115660959,
+              "rmse": 43.603749735594434,
+              "bias": 6.6253893226483624,
+              "exact_category_pct": 38.53530950305144,
+              "severe_hits": 19,
+              "severe_days": 112,
+              "severe_false_alarms": 25
+            },
+            "observed_reference_pm25": {
+              "mae": 24.96444686001783,
+              "rmse": 36.9077310307389,
+              "bias": 1.710912826064772,
+              "exact_category_pct": 48.38709677419355,
+              "severe_hits": 64,
+              "severe_days": 112,
+              "severe_false_alarms": 61
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": [
+            -6.304439506510408,
+            9.656795605467543
+          ]
+        }
+      }
+    }
+  },
+  "strict": {
+    "Lahore": {
+      "stations_in_roster": 43,
+      "stations_used": 34,
+      "eligible_station_days": 2872,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 221,
+          "matched_first": "2026-01-02",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-01": 29,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 23
+          },
+          "stations_per_matched_day_median": 12.0,
+          "mean_observed_pm25": 77.37056300334274,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 37.07584852657785,
+              "rmse": 49.876397099645935,
+              "bias": 6.090305130034699,
+              "exact_category_pct": 34.841628959276015,
+              "severe_hits": 0,
+              "severe_days": 37,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 40.60221782161884,
+              "rmse": 54.0100807406982,
+              "bias": 3.6630188054124546,
+              "exact_category_pct": 31.674208144796378,
+              "severe_hits": 6,
+              "severe_days": 37,
+              "severe_false_alarms": 4
+            },
+            "world_bank_reference_pm25": {
+              "mae": 40.66787817089972,
+              "rmse": 55.0785010472656,
+              "bias": 3.335097310371348,
+              "exact_category_pct": 35.74660633484163,
+              "severe_hits": 6,
+              "severe_days": 37,
+              "severe_false_alarms": 4
+            }
+          },
+          "equal_city_ensemble_mae": 37.07584852657785,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 17.72802459531504,
+            "rmse": 21.664361771610967,
+            "bias": 2.4272863246222403,
+            "exact_category_pct": 76.92307692307693,
+            "severe_hits": 0,
+            "severe_days": 10,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 219,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 41.489598701083715,
+              "rmse": 55.846046200397566,
+              "bias": 5.181264138257012,
+              "exact_category_pct": 31.963470319634702,
+              "severe_hits": 0,
+              "severe_days": 40,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 44.10928911686956,
+              "rmse": 59.74165297937892,
+              "bias": 2.6149151108865283,
+              "exact_category_pct": 31.05022831050228,
+              "severe_hits": 6,
+              "severe_days": 40,
+              "severe_false_alarms": 4
+            },
+            "world_bank_reference_pm25": {
+              "mae": 44.40211383015524,
+              "rmse": 60.59479411777733,
+              "bias": 2.618035479217448,
+              "exact_category_pct": 33.33333333333333,
+              "severe_hits": 4,
+              "severe_days": 40,
+              "severe_false_alarms": 6
+            },
+            "observed_reference_pm25": {
+              "mae": 17.550697651386066,
+              "rmse": 24.54108810051743,
+              "bias": 0.7215085512667686,
+              "exact_category_pct": 53.42465753424658,
+              "severe_hits": 33,
+              "severe_days": 40,
+              "severe_false_alarms": 8
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 221,
+          "matched_first": "2026-01-04",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 27,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 25
+          },
+          "stations_per_matched_day_median": 12.0,
+          "mean_observed_pm25": 76.54901107652556,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 37.52967451465629,
+              "rmse": 49.232021879294166,
+              "bias": 9.226254121249067,
+              "exact_category_pct": 33.4841628959276,
+              "severe_hits": 3,
+              "severe_days": 35,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 40.48193202934053,
+              "rmse": 53.846236480371275,
+              "bias": 4.589670511282566,
+              "exact_category_pct": 32.126696832579185,
+              "severe_hits": 6,
+              "severe_days": 35,
+              "severe_false_alarms": 4
+            },
+            "world_bank_reference_pm25": {
+              "mae": 41.92784294847868,
+              "rmse": 56.74757997847757,
+              "bias": 3.864150024799092,
+              "exact_category_pct": 33.4841628959276,
+              "severe_hits": 2,
+              "severe_days": 35,
+              "severe_false_alarms": 7
+            }
+          },
+          "equal_city_ensemble_mae": 37.529674514656286,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 18.801445257052546,
+            "rmse": 23.121058453042412,
+            "bias": 4.636583609966497,
+            "exact_category_pct": 75.56561085972851,
+            "severe_hits": 1,
+            "severe_days": 10,
+            "severe_false_alarms": 4
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 219,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 41.89544338200442,
+              "rmse": 55.688279903169644,
+              "bias": 9.178881139721879,
+              "exact_category_pct": 31.506849315068493,
+              "severe_hits": 3,
+              "severe_days": 36,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 44.315714578350466,
+              "rmse": 59.88690802034861,
+              "bias": 4.382789385214617,
+              "exact_category_pct": 30.136986301369863,
+              "severe_hits": 7,
+              "severe_days": 36,
+              "severe_false_alarms": 3
+            },
+            "world_bank_reference_pm25": {
+              "mae": 45.81277242895232,
+              "rmse": 62.50484209272252,
+              "bias": 3.835184236195518,
+              "exact_category_pct": 29.68036529680365,
+              "severe_hits": 2,
+              "severe_days": 36,
+              "severe_false_alarms": 7
+            },
+            "observed_reference_pm25": {
+              "mae": 24.722394899462536,
+              "rmse": 35.582312747961524,
+              "bias": 1.515519009201943,
+              "exact_category_pct": 42.922374429223744,
+              "severe_hits": 28,
+              "severe_days": 36,
+              "severe_false_alarms": 10
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 221,
+          "matched_first": "2026-01-08",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-01": 23,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 29,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 29
+          },
+          "stations_per_matched_day_median": 12.0,
+          "mean_observed_pm25": 74.68212575500047,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 38.61471084354745,
+              "rmse": 51.51643559817388,
+              "bias": 8.75263549942869,
+              "exact_category_pct": 32.126696832579185,
+              "severe_hits": 0,
+              "severe_days": 33,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 40.52093926319473,
+              "rmse": 53.568605513958325,
+              "bias": 7.110137689779996,
+              "exact_category_pct": 31.221719457013574,
+              "severe_hits": 6,
+              "severe_days": 33,
+              "severe_false_alarms": 4
+            },
+            "world_bank_reference_pm25": {
+              "mae": 43.11195582131529,
+              "rmse": 57.26804007293791,
+              "bias": 5.851280394125005,
+              "exact_category_pct": 28.50678733031674,
+              "severe_hits": 1,
+              "severe_days": 33,
+              "severe_false_alarms": 9
+            }
+          },
+          "equal_city_ensemble_mae": 38.614710843547456,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 20.64248940639586,
+            "rmse": 24.77100917628254,
+            "bias": 1.64249780964869,
+            "exact_category_pct": 75.1131221719457,
+            "severe_hits": 0,
+            "severe_days": 10,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 216,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 43.508185332285855,
+              "rmse": 57.16116290004507,
+              "bias": 9.914339436723807,
+              "exact_category_pct": 24.537037037037038,
+              "severe_hits": 0,
+              "severe_days": 33,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 43.397161445322496,
+              "rmse": 58.55249237884413,
+              "bias": 7.920003990704838,
+              "exact_category_pct": 27.314814814814813,
+              "severe_hits": 8,
+              "severe_days": 33,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 46.64310446995685,
+              "rmse": 61.969138888410775,
+              "bias": 7.118407061470925,
+              "exact_category_pct": 25.925925925925924,
+              "severe_hits": 2,
+              "severe_days": 33,
+              "severe_false_alarms": 8
+            },
+            "observed_reference_pm25": {
+              "mae": 27.009630608359075,
+              "rmse": 42.35621424462675,
+              "bias": 4.564818091700495,
+              "exact_category_pct": 44.44444444444444,
+              "severe_hits": 23,
+              "severe_days": 33,
+              "severe_false_alarms": 15
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Faisalabad": {
+      "stations_in_roster": 7,
+      "stations_used": 1,
+      "eligible_station_days": 57,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 52,
+          "matched_first": "2026-02-23",
+          "matched_last": "2026-06-10",
+          "matched_by_month": {
+            "2026-02": 4,
+            "2026-03": 11,
+            "2026-04": 12,
+            "2026-05": 19,
+            "2026-06": 6
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 49.40625,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 34.8435672426299,
+              "rmse": 40.149649815661185,
+              "bias": 34.52714368027166,
+              "exact_category_pct": 26.923076923076923,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 41.54364251730672,
+              "rmse": 47.084712510140974,
+              "bias": 35.98135754121333,
+              "exact_category_pct": 25.0,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 4
+            },
+            "world_bank_reference_pm25": {
+              "mae": 37.17858746274777,
+              "rmse": 44.44398981127555,
+              "bias": 35.637927965629046,
+              "exact_category_pct": 28.846153846153843,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 7
+            }
+          },
+          "equal_city_ensemble_mae": 34.8435672426299,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 19.092018957975743,
+            "rmse": 24.558814223491762,
+            "bias": -1.4542138609416706,
+            "exact_category_pct": 75.0,
+            "severe_hits": 1,
+            "severe_days": 4,
+            "severe_false_alarms": 1
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 35,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 36.40114024752079,
+              "rmse": 41.897734512447194,
+              "bias": 36.40114024752079,
+              "exact_category_pct": 22.857142857142858,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            },
+            "world_bank_target_pm25": {
+              "mae": 43.24231859065986,
+              "rmse": 48.68697308814013,
+              "bias": 39.4826141457335,
+              "exact_category_pct": 20.0,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 3
+            },
+            "world_bank_reference_pm25": {
+              "mae": 39.7210235997566,
+              "rmse": 46.36623813433375,
+              "bias": 37.65772389583921,
+              "exact_category_pct": 22.857142857142858,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 4
+            },
+            "observed_reference_pm25": {
+              "mae": 12.414285714285715,
+              "rmse": 14.89516939912304,
+              "bias": -0.9690476190476184,
+              "exact_category_pct": 40.0,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 52,
+          "matched_first": "2026-02-23",
+          "matched_last": "2026-06-10",
+          "matched_by_month": {
+            "2026-02": 4,
+            "2026-03": 11,
+            "2026-04": 12,
+            "2026-05": 19,
+            "2026-06": 6
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 49.455929487179496,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 39.27616849281448,
+              "rmse": 43.887374325208896,
+              "bias": 39.100842635336896,
+              "exact_category_pct": 26.923076923076923,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 42.79058939803667,
+              "rmse": 48.532881300963254,
+              "bias": 37.228304421943285,
+              "exact_category_pct": 23.076923076923077,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 5
+            },
+            "world_bank_reference_pm25": {
+              "mae": 42.86234575936123,
+              "rmse": 50.88594515996009,
+              "bias": 39.83210793994402,
+              "exact_category_pct": 23.076923076923077,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 7
+            }
+          },
+          "equal_city_ensemble_mae": 39.27616849281448,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 20.389320400030627,
+            "rmse": 26.057786937242742,
+            "bias": 1.8725382133936144,
+            "exact_category_pct": 75.0,
+            "severe_hits": 1,
+            "severe_days": 5,
+            "severe_false_alarms": 1
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 30,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 40.53227498226627,
+              "rmse": 44.46288961317895,
+              "bias": 40.43251007279717,
+              "exact_category_pct": 20.0,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            },
+            "world_bank_target_pm25": {
+              "mae": 43.657287701173644,
+              "rmse": 49.946671098179046,
+              "bias": 38.24607994925495,
+              "exact_category_pct": 20.0,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 40.59661155885721,
+              "rmse": 48.6468892204261,
+              "bias": 38.93288745009506,
+              "exact_category_pct": 26.666666666666668,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 3
+            },
+            "observed_reference_pm25": {
+              "mae": 12.490277777777777,
+              "rmse": 15.552437063402992,
+              "bias": -1.8708333333333336,
+              "exact_category_pct": 46.666666666666664,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 52,
+          "matched_first": "2026-02-23",
+          "matched_last": "2026-06-10",
+          "matched_by_month": {
+            "2026-02": 4,
+            "2026-03": 11,
+            "2026-04": 12,
+            "2026-05": 20,
+            "2026-06": 5
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 49.152243589743584,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 40.68423765880943,
+              "rmse": 45.71869101435234,
+              "bias": 39.922343999471416,
+              "exact_category_pct": 28.846153846153843,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 42.7098988803223,
+              "rmse": 48.42296720154011,
+              "bias": 37.14761390422889,
+              "exact_category_pct": 25.0,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 5
+            },
+            "world_bank_reference_pm25": {
+              "mae": 42.91436864454625,
+              "rmse": 48.523193586488,
+              "bias": 38.766535117498684,
+              "exact_category_pct": 25.0,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 6
+            }
+          },
+          "equal_city_ensemble_mae": 40.68423765880943,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 21.497004812006058,
+            "rmse": 26.63440814638057,
+            "bias": 2.7747300952425125,
+            "exact_category_pct": 73.07692307692307,
+            "severe_hits": 0,
+            "severe_days": 5,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 25,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 44.50099382162963,
+              "rmse": 48.80301493606227,
+              "bias": 44.50099382162963,
+              "exact_category_pct": 24.0,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 42.50123230331949,
+              "rmse": 48.11055129750549,
+              "bias": 38.747079543037835,
+              "exact_category_pct": 28.000000000000004,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            },
+            "world_bank_reference_pm25": {
+              "mae": 41.76799784284169,
+              "rmse": 46.321220536365495,
+              "bias": 39.732288413676905,
+              "exact_category_pct": 28.000000000000004,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            },
+            "observed_reference_pm25": {
+              "mae": 14.825,
+              "rmse": 18.35711147394019,
+              "bias": 0.6916666666666673,
+              "exact_category_pct": 40.0,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Rawalpindi": {
+      "stations_in_roster": 8,
+      "stations_used": 3,
+      "eligible_station_days": 546,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 219,
+          "matched_first": "2026-01-02",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-01": 29,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 28,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 22
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 46.804674023338414,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 24.472430068824774,
+              "rmse": 32.12957308158714,
+              "bias": -2.39858045183975,
+              "exact_category_pct": 25.11415525114155,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 23.019784326279282,
+              "rmse": 31.937042730150953,
+              "bias": -4.229513594963512,
+              "exact_category_pct": 42.00913242009132,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 23.545705201943694,
+              "rmse": 31.66632035955403,
+              "bias": -4.638881138592911,
+              "exact_category_pct": 42.00913242009132,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            }
+          },
+          "equal_city_ensemble_mae": 24.472430068824778,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 9.23273160191733,
+            "rmse": 11.13337403281726,
+            "bias": 1.8309331431237625,
+            "exact_category_pct": 61.18721461187214,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 210,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 26.29492826609609,
+              "rmse": 35.423159594816596,
+              "bias": -5.446788116195534,
+              "exact_category_pct": 21.428571428571427,
+              "severe_hits": 0,
+              "severe_days": 11,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 25.32218454691051,
+              "rmse": 35.22808185686727,
+              "bias": -7.221403123263792,
+              "exact_category_pct": 39.04761904761905,
+              "severe_hits": 0,
+              "severe_days": 11,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 25.69128525328359,
+              "rmse": 35.27058813757065,
+              "bias": -7.590568090145295,
+              "exact_category_pct": 41.42857142857143,
+              "severe_hits": 0,
+              "severe_days": 11,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 10.324745370370373,
+              "rmse": 15.038211714799276,
+              "bias": 0.48071097883597846,
+              "exact_category_pct": 79.04761904761905,
+              "severe_hits": 7,
+              "severe_days": 11,
+              "severe_false_alarms": 5
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 219,
+          "matched_first": "2026-01-04",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 27,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 28,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 24
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 46.4781265854896,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 24.305692789611506,
+              "rmse": 31.873007799183494,
+              "bias": -0.6627440071051107,
+              "exact_category_pct": 22.831050228310502,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 23.02338005333111,
+              "rmse": 31.955747811284457,
+              "bias": -3.9366016137893496,
+              "exact_category_pct": 40.182648401826484,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 22.595980210536876,
+              "rmse": 31.72811682721363,
+              "bias": -4.357479002213623,
+              "exact_category_pct": 45.20547945205479,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            }
+          },
+          "equal_city_ensemble_mae": 24.305692789611506,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 9.917431424576112,
+            "rmse": 11.946893181899695,
+            "bias": 3.273857606684239,
+            "exact_category_pct": 58.44748858447488,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 213,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 26.200085139287925,
+              "rmse": 35.906930317348476,
+              "bias": -3.846969995772674,
+              "exact_category_pct": 21.5962441314554,
+              "severe_hits": 0,
+              "severe_days": 13,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 25.544194664742438,
+              "rmse": 35.96473097953303,
+              "bias": -6.994719647613196,
+              "exact_category_pct": 35.68075117370892,
+              "severe_hits": 0,
+              "severe_days": 13,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 24.740596022285544,
+              "rmse": 35.95450869740321,
+              "bias": -7.471697165520913,
+              "exact_category_pct": 43.66197183098591,
+              "severe_hits": 0,
+              "severe_days": 13,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 14.688823682837764,
+              "rmse": 22.034488957385413,
+              "bias": 0.4530712050078247,
+              "exact_category_pct": 71.83098591549296,
+              "severe_hits": 6,
+              "severe_days": 13,
+              "severe_false_alarms": 4
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 219,
+          "matched_first": "2026-01-08",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-01": 23,
+            "2026-02": 26,
+            "2026-03": 29,
+            "2026-04": 28,
+            "2026-05": 28,
+            "2026-06": 28,
+            "2026-07": 29,
+            "2026-08": 28
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 45.17455606291223,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 24.250189993535322,
+              "rmse": 31.898801999416307,
+              "bias": 1.0727156610580468,
+              "exact_category_pct": 21.461187214611872,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 22.031769253391975,
+              "rmse": 30.686781558223338,
+              "bias": -2.817599558165038,
+              "exact_category_pct": 41.0958904109589,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 22.878283222726335,
+              "rmse": 31.90164879636901,
+              "bias": -2.9054474149434992,
+              "exact_category_pct": 40.182648401826484,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            }
+          },
+          "equal_city_ensemble_mae": 24.250189993535322,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 11.119440472539655,
+            "rmse": 13.254549651553306,
+            "bias": 3.890315219223082,
+            "exact_category_pct": 52.51141552511416,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 212,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 26.11629541241382,
+              "rmse": 35.94722030587275,
+              "bias": -1.8123840833380014,
+              "exact_category_pct": 21.22641509433962,
+              "severe_hits": 0,
+              "severe_days": 11,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 23.84816670066107,
+              "rmse": 34.46934639188743,
+              "bias": -5.782058024473492,
+              "exact_category_pct": 41.509433962264154,
+              "severe_hits": 0,
+              "severe_days": 11,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 24.870535584980693,
+              "rmse": 36.19263747804746,
+              "bias": -5.787606793171223,
+              "exact_category_pct": 39.15094339622642,
+              "severe_hits": 0,
+              "severe_days": 11,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 18.75620741614256,
+              "rmse": 28.200821377435915,
+              "bias": 1.971478642557652,
+              "exact_category_pct": 61.79245283018868,
+              "severe_hits": 3,
+              "severe_days": 11,
+              "severe_false_alarms": 7
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Gujranwala": {
+      "stations_in_roster": 3,
+      "stations_used": 1,
+      "eligible_station_days": 43,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 40,
+          "matched_first": "2026-01-13",
+          "matched_last": "2026-08-09",
+          "matched_by_month": {
+            "2026-01": 3,
+            "2026-02": 7,
+            "2026-03": 7,
+            "2026-04": 9,
+            "2026-05": 5,
+            "2026-06": 3,
+            "2026-07": 3,
+            "2026-08": 3
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 99.98135416666665,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 35.20913126439099,
+              "rmse": 48.1626222643889,
+              "bias": -14.076081356068752,
+              "exact_category_pct": 62.5,
+              "severe_hits": 3,
+              "severe_days": 10,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 36.75304292126883,
+              "rmse": 55.880802847938334,
+              "bias": -15.745185386427124,
+              "exact_category_pct": 60.0,
+              "severe_hits": 5,
+              "severe_days": 10,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 41.2564076214655,
+              "rmse": 55.2587357005792,
+              "bias": -11.054065955241727,
+              "exact_category_pct": 60.0,
+              "severe_hits": 2,
+              "severe_days": 10,
+              "severe_false_alarms": 2
+            }
+          },
+          "equal_city_ensemble_mae": 35.20913126439099,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 17.600249561974902,
+            "rmse": 22.679285639899945,
+            "bias": 1.6691040303583704,
+            "exact_category_pct": 65.0,
+            "severe_hits": 2,
+            "severe_days": 5,
+            "severe_false_alarms": 1
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 7,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 27.602180354092916,
+              "rmse": 36.1166700702663,
+              "bias": 13.023560376646987,
+              "exact_category_pct": 42.857142857142854,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 22.27304769082873,
+              "rmse": 33.152859422410174,
+              "bias": 13.507576030814489,
+              "exact_category_pct": 57.14285714285714,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 39.98849973345745,
+              "rmse": 43.37351911716985,
+              "bias": 21.56304769054315,
+              "exact_category_pct": 28.57142857142857,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            },
+            "observed_reference_pm25": {
+              "mae": 21.90654761904762,
+              "rmse": 28.611616967519183,
+              "bias": 11.918452380952383,
+              "exact_category_pct": 57.14285714285714,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 37,
+          "matched_first": "2026-01-13",
+          "matched_last": "2026-08-09",
+          "matched_by_month": {
+            "2026-01": 3,
+            "2026-02": 7,
+            "2026-03": 7,
+            "2026-04": 8,
+            "2026-05": 4,
+            "2026-06": 3,
+            "2026-07": 3,
+            "2026-08": 2
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 101.74448198198198,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 34.59797034524059,
+              "rmse": 47.7135429816316,
+              "bias": -15.295788720891546,
+              "exact_category_pct": 51.35135135135135,
+              "severe_hits": 0,
+              "severe_days": 10,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 37.68732062348782,
+              "rmse": 57.6188787153502,
+              "bias": -15.809569318570631,
+              "exact_category_pct": 59.45945945945946,
+              "severe_hits": 5,
+              "severe_days": 10,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 42.722846953734994,
+              "rmse": 57.2365409586792,
+              "bias": -21.422955550718907,
+              "exact_category_pct": 48.64864864864865,
+              "severe_hits": 1,
+              "severe_days": 10,
+              "severe_false_alarms": 1
+            }
+          },
+          "equal_city_ensemble_mae": 34.59797034524058,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 17.221547108356493,
+            "rmse": 23.177185746943366,
+            "bias": 0.5137805976790843,
+            "exact_category_pct": 70.27027027027027,
+            "severe_hits": 0,
+            "severe_days": 5,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 2,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 49.6604786792302,
+              "rmse": 63.79420369509578,
+              "bias": -40.04419161927351,
+              "exact_category_pct": 50.0,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 40.733451695801,
+              "rmse": 50.61528467038937,
+              "bias": -30.044849062866,
+              "exact_category_pct": 100.0,
+              "severe_hits": 1,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 60.881984217353,
+              "rmse": 72.63002826952133,
+              "bias": -39.604355873937,
+              "exact_category_pct": 50.0,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 46.25,
+              "rmse": 54.19524886925052,
+              "bias": -28.25,
+              "exact_category_pct": 100.0,
+              "severe_hits": 1,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 39,
+          "matched_first": "2026-01-13",
+          "matched_last": "2026-08-28",
+          "matched_by_month": {
+            "2026-01": 3,
+            "2026-02": 6,
+            "2026-03": 7,
+            "2026-04": 9,
+            "2026-05": 5,
+            "2026-06": 2,
+            "2026-07": 3,
+            "2026-08": 4
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 102.25544871794871,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 34.894814086748106,
+              "rmse": 49.53806572166444,
+              "bias": -18.89331596980546,
+              "exact_category_pct": 53.84615384615385,
+              "severe_hits": 0,
+              "severe_days": 10,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 36.487383483020096,
+              "rmse": 56.097947832314986,
+              "bias": -17.3569532428219,
+              "exact_category_pct": 61.53846153846154,
+              "severe_hits": 5,
+              "severe_days": 10,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 40.042122156945446,
+              "rmse": 60.27745622440188,
+              "bias": -27.15099830422372,
+              "exact_category_pct": 46.15384615384615,
+              "severe_hits": 0,
+              "severe_days": 10,
+              "severe_false_alarms": 0
+            }
+          },
+          "equal_city_ensemble_mae": 34.894814086748106,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 18.848476004142217,
+            "rmse": 23.222645850392105,
+            "bias": -1.5363627269835642,
+            "exact_category_pct": 66.66666666666666,
+            "severe_hits": 0,
+            "severe_days": 5,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 5,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 21.061986149416107,
+              "rmse": 22.72919126574295,
+              "bias": -3.178420260392953,
+              "exact_category_pct": 60.0,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 17.508425526326768,
+              "rmse": 20.165364251114926,
+              "bias": 6.5444068778169,
+              "exact_category_pct": 80.0,
+              "severe_hits": 1,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 11.071888074425459,
+              "rmse": 14.384516301902634,
+              "bias": -2.21924005626866,
+              "exact_category_pct": 40.0,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 23.716666666666665,
+              "rmse": 28.599218132280782,
+              "bias": -3.8999999999999986,
+              "exact_category_pct": 20.0,
+              "severe_hits": 0,
+              "severe_days": 1,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Multan": {
+      "stations_in_roster": 5,
+      "stations_used": 3,
+      "eligible_station_days": 212,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 126,
+          "matched_first": "2026-02-06",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-02": 5,
+            "2026-03": 17,
+            "2026-04": 19,
+            "2026-05": 18,
+            "2026-06": 23,
+            "2026-07": 22,
+            "2026-08": 22
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 37.785328483245145,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 26.306242463148706,
+              "rmse": 29.589890008310316,
+              "bias": 24.50523832063971,
+              "exact_category_pct": 24.6031746031746,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 24.322562304945745,
+              "rmse": 28.320050967981288,
+              "bias": 18.166880700023267,
+              "exact_category_pct": 29.365079365079367,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 23.642907226322155,
+              "rmse": 27.549528221624648,
+              "bias": 19.516115428742744,
+              "exact_category_pct": 38.095238095238095,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 1
+            }
+          },
+          "equal_city_ensemble_mae": 26.306242463148706,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 12.608938617211106,
+            "rmse": 15.886901071463054,
+            "bias": 6.338357620616433,
+            "exact_category_pct": 53.17460317460318,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 90,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 28.482604435541454,
+              "rmse": 31.353169449259994,
+              "bias": 26.507495318255224,
+              "exact_category_pct": 17.77777777777778,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 26.91246370175249,
+              "rmse": 30.720102496296615,
+              "bias": 20.983993416315112,
+              "exact_category_pct": 25.555555555555554,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 25.503848378985886,
+              "rmse": 28.908879525348155,
+              "bias": 21.409327317684568,
+              "exact_category_pct": 32.22222222222222,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 8.244444444444444,
+              "rmse": 11.842639648937872,
+              "bias": -1.3236111111111108,
+              "exact_category_pct": 81.11111111111111,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 130,
+          "matched_first": "2026-02-06",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-02": 5,
+            "2026-03": 18,
+            "2026-04": 19,
+            "2026-05": 19,
+            "2026-06": 24,
+            "2026-07": 22,
+            "2026-08": 23
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 38.44909188034188,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 27.075433383461885,
+              "rmse": 31.515636320016057,
+              "bias": 25.49282964137832,
+              "exact_category_pct": 26.153846153846157,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 24.74692976298758,
+              "rmse": 28.710357883063516,
+              "bias": 18.142559339357888,
+              "exact_category_pct": 28.46153846153846,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 25.737827760873945,
+              "rmse": 31.945913930399833,
+              "bias": 20.371237126546728,
+              "exact_category_pct": 33.07692307692307,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            }
+          },
+          "equal_city_ensemble_mae": 27.07543338346189,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 15.068366598306948,
+            "rmse": 18.886498968790633,
+            "bias": 7.350270302020436,
+            "exact_category_pct": 47.69230769230769,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 84,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 30.727409198224958,
+              "rmse": 34.501145837351245,
+              "bias": 29.449016997167487,
+              "exact_category_pct": 15.476190476190476,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 27.60001963727059,
+              "rmse": 32.12152117336693,
+              "bias": 22.36792545479481,
+              "exact_category_pct": 22.61904761904762,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 27.44694196180598,
+              "rmse": 32.310035488266216,
+              "bias": 23.29492076649056,
+              "exact_category_pct": 27.380952380952383,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 10.886491402116402,
+              "rmse": 15.64569750928558,
+              "bias": 0.08688822751322725,
+              "exact_category_pct": 70.23809523809523,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 132,
+          "matched_first": "2026-02-06",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-02": 5,
+            "2026-03": 17,
+            "2026-04": 19,
+            "2026-05": 18,
+            "2026-06": 24,
+            "2026-07": 22,
+            "2026-08": 27
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 37.98111321548822,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 27.579408164846157,
+              "rmse": 31.866314416399923,
+              "bias": 25.95846524577402,
+              "exact_category_pct": 28.78787878787879,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 24.75086592707739,
+              "rmse": 28.708076596889864,
+              "bias": 18.078173138487866,
+              "exact_category_pct": 28.030303030303028,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 25.216170276637737,
+              "rmse": 30.34944204581778,
+              "bias": 19.46436696864804,
+              "exact_category_pct": 36.36363636363637,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            }
+          },
+          "equal_city_ensemble_mae": 27.57940816484615,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 15.644778505048407,
+            "rmse": 19.379357268040586,
+            "bias": 7.880292107286154,
+            "exact_category_pct": 46.96969696969697,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 89,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 31.287662606097804,
+              "rmse": 35.551443475834034,
+              "bias": 30.3081754478409,
+              "exact_category_pct": 20.224719101123593,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 26.872684780738485,
+              "rmse": 31.505417853304213,
+              "bias": 23.42088718856796,
+              "exact_category_pct": 21.34831460674157,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 27.338651861289144,
+              "rmse": 32.22883464610468,
+              "bias": 22.55546649675236,
+              "exact_category_pct": 28.08988764044944,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            },
+            "observed_reference_pm25": {
+              "mae": 11.40566479400749,
+              "rmse": 17.88464347593309,
+              "bias": 2.5208333333333335,
+              "exact_category_pct": 69.66292134831461,
+              "severe_hits": 0,
+              "severe_days": 0,
+              "severe_false_alarms": 0
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Sargodha": {
+      "stations_in_roster": 2,
+      "stations_used": 2,
+      "eligible_station_days": 100,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 89,
+          "matched_first": "2026-02-26",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-02": 2,
+            "2026-03": 14,
+            "2026-04": 3,
+            "2026-05": 21,
+            "2026-06": 6,
+            "2026-07": 23,
+            "2026-08": 20
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 65.2441479400749,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 35.51829179643853,
+              "rmse": 40.0490313936357,
+              "bias": 29.596779677493537,
+              "exact_category_pct": 42.69662921348314,
+              "severe_hits": 6,
+              "severe_days": 10,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 36.603253687161114,
+              "rmse": 43.428623044365814,
+              "bias": 26.106369571195398,
+              "exact_category_pct": 41.57303370786517,
+              "severe_hits": 6,
+              "severe_days": 10,
+              "severe_false_alarms": 3
+            },
+            "world_bank_reference_pm25": {
+              "mae": 38.20858071647213,
+              "rmse": 44.472679428530526,
+              "bias": 29.334945707981355,
+              "exact_category_pct": 37.07865168539326,
+              "severe_hits": 6,
+              "severe_days": 10,
+              "severe_false_alarms": 7
+            }
+          },
+          "equal_city_ensemble_mae": 35.518291796438525,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 19.412151447634983,
+            "rmse": 23.20360201234306,
+            "bias": 3.4904101062981336,
+            "exact_category_pct": 80.89887640449437,
+            "severe_hits": 4,
+            "severe_days": 9,
+            "severe_false_alarms": 4
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 79,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 36.456866778565036,
+              "rmse": 40.878930935490466,
+              "bias": 30.337572765953876,
+              "exact_category_pct": 40.50632911392405,
+              "severe_hits": 3,
+              "severe_days": 7,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 36.675434508960336,
+              "rmse": 43.66834328245975,
+              "bias": 26.437996798352742,
+              "exact_category_pct": 41.77215189873418,
+              "severe_hits": 4,
+              "severe_days": 7,
+              "severe_false_alarms": 3
+            },
+            "world_bank_reference_pm25": {
+              "mae": 39.101969196559466,
+              "rmse": 45.34712084389484,
+              "bias": 30.13678746800466,
+              "exact_category_pct": 35.44303797468354,
+              "severe_hits": 4,
+              "severe_days": 7,
+              "severe_false_alarms": 6
+            },
+            "observed_reference_pm25": {
+              "mae": 17.155063291139243,
+              "rmse": 25.167614968022335,
+              "bias": 2.0052742616033754,
+              "exact_category_pct": 54.43037974683544,
+              "severe_hits": 5,
+              "severe_days": 7,
+              "severe_false_alarms": 4
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 93,
+          "matched_first": "2026-02-26",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-02": 2,
+            "2026-03": 15,
+            "2026-04": 3,
+            "2026-05": 21,
+            "2026-06": 6,
+            "2026-07": 23,
+            "2026-08": 23
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 65.67674731182795,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 35.06669343555185,
+              "rmse": 39.21362085493186,
+              "bias": 29.844460780333364,
+              "exact_category_pct": 40.86021505376344,
+              "severe_hits": 6,
+              "severe_days": 11,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 38.31248426185858,
+              "rmse": 45.45918031520268,
+              "bias": 27.02430555829708,
+              "exact_category_pct": 39.784946236559136,
+              "severe_hits": 6,
+              "severe_days": 11,
+              "severe_false_alarms": 6
+            },
+            "world_bank_reference_pm25": {
+              "mae": 35.89088745541265,
+              "rmse": 43.597097141487495,
+              "bias": 29.630868230615622,
+              "exact_category_pct": 38.70967741935484,
+              "severe_hits": 7,
+              "severe_days": 11,
+              "severe_false_alarms": 6
+            }
+          },
+          "equal_city_ensemble_mae": 35.06669343555185,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 22.90604759940451,
+            "rmse": 27.134692554865037,
+            "bias": 2.8201552220362847,
+            "exact_category_pct": 77.41935483870968,
+            "severe_hits": 4,
+            "severe_days": 12,
+            "severe_false_alarms": 4
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 73,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 36.12441163230572,
+              "rmse": 39.903598278245376,
+              "bias": 32.62432507978072,
+              "exact_category_pct": 39.726027397260275,
+              "severe_hits": 4,
+              "severe_days": 5,
+              "severe_false_alarms": 2
+            },
+            "world_bank_target_pm25": {
+              "mae": 39.82453352523588,
+              "rmse": 47.40891182433639,
+              "bias": 29.06369787601942,
+              "exact_category_pct": 38.35616438356164,
+              "severe_hits": 2,
+              "severe_days": 5,
+              "severe_false_alarms": 5
+            },
+            "world_bank_reference_pm25": {
+              "mae": 36.65609563365206,
+              "rmse": 42.798244452366326,
+              "bias": 30.759532758133485,
+              "exact_category_pct": 32.87671232876712,
+              "severe_hits": 3,
+              "severe_days": 5,
+              "severe_false_alarms": 4
+            },
+            "observed_reference_pm25": {
+              "mae": 24.011415525114153,
+              "rmse": 31.996920038232258,
+              "bias": 5.971461187214613,
+              "exact_category_pct": 42.465753424657535,
+              "severe_hits": 4,
+              "severe_days": 5,
+              "severe_false_alarms": 6
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 94,
+          "matched_first": "2026-02-26",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-02": 2,
+            "2026-03": 14,
+            "2026-04": 3,
+            "2026-05": 21,
+            "2026-06": 6,
+            "2026-07": 22,
+            "2026-08": 26
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 64.49578900709217,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 38.85667878266832,
+              "rmse": 42.8666593781545,
+              "bias": 31.679499719833505,
+              "exact_category_pct": 40.42553191489361,
+              "severe_hits": 2,
+              "severe_days": 10,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 39.56769969144905,
+              "rmse": 46.7488327458067,
+              "bias": 28.6512369453294,
+              "exact_category_pct": 38.297872340425535,
+              "severe_hits": 5,
+              "severe_days": 10,
+              "severe_false_alarms": 8
+            },
+            "world_bank_reference_pm25": {
+              "mae": 40.414271444529966,
+              "rmse": 48.17367161277792,
+              "bias": 32.548394272015145,
+              "exact_category_pct": 35.1063829787234,
+              "severe_hits": 6,
+              "severe_days": 10,
+              "severe_false_alarms": 9
+            }
+          },
+          "equal_city_ensemble_mae": 38.85667878266832,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 24.388258229363718,
+            "rmse": 29.137915059428135,
+            "bias": 3.02826277450411,
+            "exact_category_pct": 74.46808510638297,
+            "severe_hits": 0,
+            "severe_days": 13,
+            "severe_false_alarms": 2
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 66,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 41.527314977981966,
+              "rmse": 44.780938601145536,
+              "bias": 37.11762199854229,
+              "exact_category_pct": 39.39393939393939,
+              "severe_hits": 0,
+              "severe_days": 3,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 41.703819711423805,
+              "rmse": 49.301020695818785,
+              "bias": 35.28182670051012,
+              "exact_category_pct": 36.36363636363637,
+              "severe_hits": 2,
+              "severe_days": 3,
+              "severe_false_alarms": 8
+            },
+            "world_bank_reference_pm25": {
+              "mae": 42.27944902200642,
+              "rmse": 50.41083916245876,
+              "bias": 37.772742703299954,
+              "exact_category_pct": 34.84848484848485,
+              "severe_hits": 2,
+              "severe_days": 3,
+              "severe_false_alarms": 7
+            },
+            "observed_reference_pm25": {
+              "mae": 30.70707070707071,
+              "rmse": 40.21821920130112,
+              "bias": 12.296717171717173,
+              "exact_category_pct": 36.36363636363637,
+              "severe_hits": 3,
+              "severe_days": 3,
+              "severe_false_alarms": 7
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "Sialkot": {
+      "stations_in_roster": 5,
+      "stations_used": 3,
+      "eligible_station_days": 199,
+      "horizons": {
+        "1": {
+          "available_forecasts": 221,
+          "matched": 143,
+          "matched_first": "2026-01-03",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-01": 13,
+            "2026-02": 14,
+            "2026-03": 23,
+            "2026-04": 24,
+            "2026-05": 25,
+            "2026-06": 20,
+            "2026-07": 12,
+            "2026-08": 12
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 53.064845571095574,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 31.575434332684736,
+              "rmse": 35.819819126745884,
+              "bias": 21.920969585787603,
+              "exact_category_pct": 23.076923076923077,
+              "severe_hits": 0,
+              "severe_days": 11,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 33.781631693164975,
+              "rmse": 40.40360241815156,
+              "bias": 21.127325425845672,
+              "exact_category_pct": 27.27272727272727,
+              "severe_hits": 3,
+              "severe_days": 11,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 30.24115371256837,
+              "rmse": 36.50997572266893,
+              "bias": 19.1459041876986,
+              "exact_category_pct": 30.069930069930066,
+              "severe_hits": 3,
+              "severe_days": 11,
+              "severe_false_alarms": 3
+            }
+          },
+          "equal_city_ensemble_mae": 31.575434332684736,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 14.981426750036169,
+            "rmse": 18.428359721192653,
+            "bias": 0.7936441599419277,
+            "exact_category_pct": 77.62237762237763,
+            "severe_hits": 0,
+            "severe_days": 5,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 91,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 32.36862814078159,
+              "rmse": 37.15097870639784,
+              "bias": 21.35535684041649,
+              "exact_category_pct": 23.076923076923077,
+              "severe_hits": 0,
+              "severe_days": 7,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.09989917200473,
+              "rmse": 43.018380399536056,
+              "bias": 19.427043131176166,
+              "exact_category_pct": 28.57142857142857,
+              "severe_hits": 1,
+              "severe_days": 7,
+              "severe_false_alarms": 3
+            },
+            "world_bank_reference_pm25": {
+              "mae": 32.22663479736289,
+              "rmse": 38.9219789470004,
+              "bias": 19.59879296781917,
+              "exact_category_pct": 26.373626373626376,
+              "severe_hits": 1,
+              "severe_days": 7,
+              "severe_false_alarms": 4
+            },
+            "observed_reference_pm25": {
+              "mae": 14.110210622710621,
+              "rmse": 19.770140908817194,
+              "bias": -1.6997710622710627,
+              "exact_category_pct": 56.043956043956044,
+              "severe_hits": 6,
+              "severe_days": 7,
+              "severe_false_alarms": 3
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 221,
+          "matched": 145,
+          "matched_first": "2026-01-06",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 12,
+            "2026-02": 14,
+            "2026-03": 23,
+            "2026-04": 24,
+            "2026-05": 25,
+            "2026-06": 20,
+            "2026-07": 12,
+            "2026-08": 15
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 53.17354885057471,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 32.65768032632843,
+              "rmse": 36.74071332184155,
+              "bias": 24.492873841138763,
+              "exact_category_pct": 22.758620689655174,
+              "severe_hits": 0,
+              "severe_days": 11,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 33.84414944281228,
+              "rmse": 40.496758400925934,
+              "bias": 21.344294440627163,
+              "exact_category_pct": 28.27586206896552,
+              "severe_hits": 3,
+              "severe_days": 11,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 30.25676447882308,
+              "rmse": 36.29423447825919,
+              "bias": 20.185801768971867,
+              "exact_category_pct": 26.20689655172414,
+              "severe_hits": 2,
+              "severe_days": 11,
+              "severe_false_alarms": 1
+            }
+          },
+          "equal_city_ensemble_mae": 32.65768032632843,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 16.694966500172942,
+            "rmse": 21.133540682995243,
+            "bias": 3.1485794005116063,
+            "exact_category_pct": 75.86206896551724,
+            "severe_hits": 0,
+            "severe_days": 5,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 88,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 34.04977491446392,
+              "rmse": 38.19969447802123,
+              "bias": 27.37026911815767,
+              "exact_category_pct": 20.454545454545457,
+              "severe_hits": 0,
+              "severe_days": 4,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.79668451020936,
+              "rmse": 42.35504506239744,
+              "bias": 25.651783662039914,
+              "exact_category_pct": 28.40909090909091,
+              "severe_hits": 0,
+              "severe_days": 4,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 31.752773816571835,
+              "rmse": 38.134803355217294,
+              "bias": 23.95167199154166,
+              "exact_category_pct": 21.59090909090909,
+              "severe_hits": 0,
+              "severe_days": 4,
+              "severe_false_alarms": 1
+            },
+            "observed_reference_pm25": {
+              "mae": 19.055610795454545,
+              "rmse": 26.707657730790263,
+              "bias": 0.5173058712121205,
+              "exact_category_pct": 43.18181818181818,
+              "severe_hits": 2,
+              "severe_days": 4,
+              "severe_false_alarms": 4
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 221,
+          "matched": 144,
+          "matched_first": "2026-01-09",
+          "matched_last": "2026-08-27",
+          "matched_by_month": {
+            "2026-01": 10,
+            "2026-02": 14,
+            "2026-03": 23,
+            "2026-04": 25,
+            "2026-05": 25,
+            "2026-06": 20,
+            "2026-07": 12,
+            "2026-08": 15
+          },
+          "stations_per_matched_day_median": 1.0,
+          "mean_observed_pm25": 52.58543113425926,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 33.500330493347896,
+              "rmse": 37.75775868850776,
+              "bias": 24.15798084082737,
+              "exact_category_pct": 24.305555555555554,
+              "severe_hits": 0,
+              "severe_days": 10,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 33.648124284605544,
+              "rmse": 40.42413108540093,
+              "bias": 21.014386328688584,
+              "exact_category_pct": 27.77777777777778,
+              "severe_hits": 3,
+              "severe_days": 10,
+              "severe_false_alarms": 2
+            },
+            "world_bank_reference_pm25": {
+              "mae": 34.21476686866385,
+              "rmse": 41.68552579914737,
+              "bias": 20.12854992321831,
+              "exact_category_pct": 22.916666666666664,
+              "severe_hits": 1,
+              "severe_days": 10,
+              "severe_false_alarms": 4
+            }
+          },
+          "equal_city_ensemble_mae": 33.5003304933479,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 18.12269795824876,
+            "rmse": 22.282047641201775,
+            "bias": 3.1435945121387885,
+            "exact_category_pct": 72.91666666666666,
+            "severe_hits": 0,
+            "severe_days": 5,
+            "severe_false_alarms": 0
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 80,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 35.75665899035239,
+              "rmse": 39.92574265999965,
+              "bias": 25.363316626066727,
+              "exact_category_pct": 18.75,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.470808848745925,
+              "rmse": 42.81864915625501,
+              "bias": 22.72601155832327,
+              "exact_category_pct": 26.25,
+              "severe_hits": 2,
+              "severe_days": 6,
+              "severe_false_alarms": 0
+            },
+            "world_bank_reference_pm25": {
+              "mae": 36.34831369855841,
+              "rmse": 44.27421674273295,
+              "bias": 22.372398762722607,
+              "exact_category_pct": 21.25,
+              "severe_hits": 0,
+              "severe_days": 6,
+              "severe_false_alarms": 1
+            },
+            "observed_reference_pm25": {
+              "mae": 21.105260416666667,
+              "rmse": 29.94532566690292,
+              "bias": -1.1496354166666671,
+              "exact_category_pct": 41.25,
+              "severe_hits": 2,
+              "severe_days": 6,
+              "severe_false_alarms": 2
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    },
+    "pooled": {
+      "stations_in_roster": 73,
+      "stations_used": 47,
+      "eligible_station_days": 4029,
+      "horizons": {
+        "1": {
+          "available_forecasts": 1547,
+          "matched": 890,
+          "matched_first": "2026-01-02",
+          "matched_last": "2026-08-24",
+          "matched_by_month": {
+            "2026-01": 74,
+            "2026-02": 84,
+            "2026-03": 130,
+            "2026-04": 123,
+            "2026-05": 145,
+            "2026-06": 114,
+            "2026-07": 118,
+            "2026-08": 102
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 58.509495139032296,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 31.19601919826113,
+              "rmse": 39.505430414409844,
+              "bias": 12.257874834136286,
+              "exact_category_pct": 30.674157303370787,
+              "severe_hits": 9,
+              "severe_days": 75,
+              "severe_false_alarms": 4
+            },
+            "world_bank_target_pm25": {
+              "mae": 32.35721325223227,
+              "rmse": 42.54005151710958,
+              "bias": 9.840660956539784,
+              "exact_category_pct": 35.056179775280896,
+              "severe_hits": 20,
+              "severe_days": 75,
+              "severe_false_alarms": 13
+            },
+            "world_bank_reference_pm25": {
+              "mae": 31.945739711343702,
+              "rmse": 42.09628030623566,
+              "bias": 10.044782205748414,
+              "exact_category_pct": 37.52808988764045,
+              "severe_hits": 17,
+              "severe_days": 75,
+              "severe_false_alarms": 24
+            }
+          },
+          "equal_city_ensemble_mae": 32.14299224209935,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 14.713942016338809,
+            "rmse": 18.6959993452723,
+            "bias": 2.4172138775965024,
+            "exact_category_pct": 69.5505617977528,
+            "severe_hits": 7,
+            "severe_days": 33,
+            "severe_false_alarms": 6
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 731,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 33.46714672787398,
+              "rmse": 43.18346336463621,
+              "bias": 11.055754408766354,
+              "exact_category_pct": 26.67578659370725,
+              "severe_hits": 3,
+              "severe_days": 65,
+              "severe_false_alarms": 3
+            },
+            "world_bank_target_pm25": {
+              "mae": 34.41936722294468,
+              "rmse": 45.85235669748713,
+              "bias": 8.587740574815848,
+              "exact_category_pct": 33.2421340629275,
+              "severe_hits": 11,
+              "severe_days": 65,
+              "severe_false_alarms": 13
+            },
+            "world_bank_reference_pm25": {
+              "mae": 34.34529937526154,
+              "rmse": 45.73895345766784,
+              "bias": 8.945865895816423,
+              "exact_category_pct": 34.33652530779754,
+              "severe_hits": 9,
+              "severe_days": 65,
+              "severe_false_alarms": 21
+            },
+            "observed_reference_pm25": {
+              "mae": 13.65379523041221,
+              "rmse": 19.955919658690803,
+              "bias": 0.26413772678929937,
+              "exact_category_pct": 64.0218878248974,
+              "severe_hits": 51,
+              "severe_days": 65,
+              "severe_false_alarms": 21
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "3": {
+          "available_forecasts": 1547,
+          "matched": 897,
+          "matched_first": "2026-01-04",
+          "matched_last": "2026-08-26",
+          "matched_by_month": {
+            "2026-01": 69,
+            "2026-02": 84,
+            "2026-03": 132,
+            "2026-04": 122,
+            "2026-05": 145,
+            "2026-06": 115,
+            "2026-07": 118,
+            "2026-08": 112
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 58.24836049562855,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 31.723370044301234,
+              "rmse": 39.65273600169178,
+              "bias": 14.495239989431287,
+              "exact_category_pct": 29.208472686733554,
+              "severe_hits": 9,
+              "severe_days": 74,
+              "severe_false_alarms": 6
+            },
+            "world_bank_target_pm25": {
+              "mae": 32.659679260512526,
+              "rmse": 42.84829777796096,
+              "bias": 10.557229676317293,
+              "exact_category_pct": 34.33667781493868,
+              "severe_hits": 20,
+              "severe_days": 74,
+              "severe_false_alarms": 17
+            },
+            "world_bank_reference_pm25": {
+              "mae": 32.43607721983576,
+              "rmse": 43.385776942421764,
+              "bias": 10.60109513923696,
+              "exact_category_pct": 35.67447045707915,
+              "severe_hits": 12,
+              "severe_days": 74,
+              "severe_false_alarms": 22
+            }
+          },
+          "equal_city_ensemble_mae": 32.929901898237866,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 16.203343383111665,
+            "rmse": 20.69558276441157,
+            "bias": 3.938010313113993,
+            "exact_category_pct": 67.33556298773689,
+            "severe_hits": 6,
+            "severe_days": 37,
+            "severe_false_alarms": 9
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 709,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 34.25327793573453,
+              "rmse": 43.891554315247745,
+              "bias": 13.522615120491983,
+              "exact_category_pct": 25.66995768688293,
+              "severe_hits": 7,
+              "severe_days": 59,
+              "severe_false_alarms": 5
+            },
+            "world_bank_target_pm25": {
+              "mae": 35.138140090898546,
+              "rmse": 46.74926847945079,
+              "bias": 9.61235675061213,
+              "exact_category_pct": 31.31170662905501,
+              "severe_hits": 10,
+              "severe_days": 59,
+              "severe_false_alarms": 10
+            },
+            "world_bank_reference_pm25": {
+              "mae": 34.44018142707253,
+              "rmse": 46.93537960361426,
+              "bias": 9.375427551777797,
+              "exact_category_pct": 32.86318758815233,
+              "severe_hits": 5,
+              "severe_days": 59,
+              "severe_false_alarms": 15
+            },
+            "observed_reference_pm25": {
+              "mae": 18.835436702216054,
+              "rmse": 27.89999010374552,
+              "bias": 1.1347193570188105,
+              "exact_category_pct": 55.14809590973202,
+              "severe_hits": 41,
+              "severe_days": 59,
+              "severe_false_alarms": 24
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        },
+        "7": {
+          "available_forecasts": 1547,
+          "matched": 901,
+          "matched_first": "2026-01-08",
+          "matched_last": "2026-08-30",
+          "matched_by_month": {
+            "2026-01": 59,
+            "2026-02": 83,
+            "2026-03": 130,
+            "2026-04": 124,
+            "2026-05": 146,
+            "2026-06": 113,
+            "2026-07": 117,
+            "2026-08": 129
+          },
+          "stations_per_matched_day_median": 2.0,
+          "mean_observed_pm25": 57.25890114399999,
+          "metrics": {
+            "ensemble_pm25": {
+              "mae": 32.672783670390785,
+              "rmse": 41.15187331153327,
+              "bias": 14.862951573231092,
+              "exact_category_pct": 29.411764705882355,
+              "severe_hits": 2,
+              "severe_days": 69,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 32.470383697699276,
+              "rmse": 42.59352793949187,
+              "bias": 11.447999590705441,
+              "exact_category_pct": 34.295227524972255,
+              "severe_hits": 19,
+              "severe_days": 69,
+              "severe_false_alarms": 19
+            },
+            "world_bank_reference_pm25": {
+              "mae": 33.72439358192521,
+              "rmse": 44.71849462763026,
+              "bias": 11.255457897723206,
+              "exact_category_pct": 32.852386237513876,
+              "severe_hits": 8,
+              "severe_days": 69,
+              "severe_false_alarms": 28
+            }
+          },
+          "equal_city_ensemble_mae": 34.054338574786094,
+          "ensemble_against_wb_on_observation_matched_rows": {
+            "mae": 17.555336269589272,
+            "rmse": 21.91897161998596,
+            "bias": 3.4149519825256514,
+            "exact_category_pct": 64.59489456159822,
+            "severe_hits": 0,
+            "severe_days": 38,
+            "severe_false_alarms": 2
+          },
+          "ensemble_vs_wb_target_rmse_diff_interval": null,
+          "paired_count": 693,
+          "paired_metrics": {
+            "ensemble_pm25": {
+              "mae": 35.40865067130015,
+              "rmse": 45.17396512480741,
+              "bias": 14.47353626803814,
+              "exact_category_pct": 23.953823953823957,
+              "severe_hits": 0,
+              "severe_days": 54,
+              "severe_false_alarms": 0
+            },
+            "world_bank_target_pm25": {
+              "mae": 33.999216309211825,
+              "rmse": 45.706753491993325,
+              "bias": 11.136311732252485,
+              "exact_category_pct": 32.03463203463203,
+              "severe_hits": 13,
+              "severe_days": 54,
+              "severe_false_alarms": 11
+            },
+            "world_bank_reference_pm25": {
+              "mae": 35.466770913364485,
+              "rmse": 47.731166791508016,
+              "bias": 10.94234304882044,
+              "exact_category_pct": 30.735930735930733,
+              "severe_hits": 4,
+              "severe_days": 54,
+              "severe_false_alarms": 17
+            },
+            "observed_reference_pm25": {
+              "mae": 21.688017580992472,
+              "rmse": 33.45411343276521,
+              "bias": 3.384866541649153,
+              "exact_category_pct": 51.515151515151516,
+              "severe_hits": 31,
+              "severe_days": 54,
+              "severe_false_alarms": 31
+            }
+          },
+          "ensemble_vs_observed_persistence_rmse_diff_interval": null
+        }
+      }
+    }
+  }
+}

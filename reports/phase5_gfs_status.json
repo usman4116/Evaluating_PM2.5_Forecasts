@@ -1,0 +1,32 @@
+{
+  "phase": "Phase 5: NOAA GFS 0.25-deg Future Weather Integration",
+  "nomads_direct_check": {
+    "nomads_reachable": true,
+    "http_status": 200,
+    "latest_gfs_date_utc": "20261204",
+    "available_cycles_utc": [
+      "00",
+      "06",
+      "12"
+    ],
+    "filter_endpoint_status": 200
+  },
+  "open_meteo_gfs_fetch": {
+    "fetched_utc": "20261204_195042Z",
+    "raw_snapshot": "/home/usmanfarhan/.gemini/antigravity/scratch/punjab-weather-pm25-forecasting/data/raw/gfs/punjab_gfs_20261204_195042Z.json",
+    "rows": 180,
+    "cities": 20,
+    "forecast_dates": [
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
+    ]
+  },
+  "backtest_note": "Live NOAA GFS supplies forward 1d/3d/7d weather inputs for operational inference. Because historical daily GFS forecast archives are not bundled locally, historical 2018-2026 backtests explicitly evaluate both predicted future weather (Stage 1 model) and retrospective ERA5 weather."
+}

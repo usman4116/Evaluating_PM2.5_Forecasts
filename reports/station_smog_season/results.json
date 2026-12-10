@@ -1,0 +1,2120 @@
+{
+  "training_start": "2024-10-01",
+  "training_end": "2025-09-30",
+  "test_start": "2025-10-01",
+  "test_end": "2026-02-28",
+  "test_calendar_days": 151,
+  "quality_screens": {
+    "input_hours": 308355,
+    "api_flags": {
+      "OK": 172484,
+      "raw": 135871
+    },
+    "invalid_or_missing_hours": 29122,
+    "same_hour_extra_rows": 0,
+    "conflicts": 0,
+    "accepted_hours": 279233,
+    "days_before_day_screen": 13397,
+    "under_18_hours": 2005,
+    "flat_among_ge_18_hours": 1,
+    "poor_diurnal_coverage_among_ge_18_nonflat": 241,
+    "days_after_day_screen": 11150
+  },
+  "minimum_training_days_for_inclusion": 60,
+  "settings": {
+    "objective": "regression_l1",
+    "n_estimators": 350,
+    "learning_rate": 0.035,
+    "num_leaves": 15,
+    "min_child_samples": 40,
+    "reg_lambda": 10,
+    "verbosity": -1,
+    "random_state": 2026,
+    "n_jobs": 2,
+    "deterministic": true,
+    "force_col_wise": true
+  },
+  "by_horizon": {
+    "1": {
+      "training_pairs": 5965,
+      "pooled": {
+        "station_days": 2600,
+        "dates": 151,
+        "stations": 25,
+        "cities": 5,
+        "first_target": "2025-10-01",
+        "last_target": "2026-02-28",
+        "station_month_median": {
+          "mae": 60.91262813239773,
+          "rmse": 78.04809019222473,
+          "bias": -27.1851582330227,
+          "exact_category_pct": 38.57692307692307,
+          "severe_hits": 583,
+          "severe_days": 1463,
+          "severe_false_alarms": 247,
+          "severe_recall_pct": 39.849624060150376,
+          "severe_precision_pct": 70.24096385542168,
+          "equal_city_mae": 50.927473124856455
+        },
+        "station_persistence": {
+          "mae": 23.429300290870458,
+          "rmse": 32.14566644036428,
+          "bias": -0.23961366494870504,
+          "exact_category_pct": 74.03846153846155,
+          "severe_hits": 1284,
+          "severe_days": 1463,
+          "severe_false_alarms": 173,
+          "severe_recall_pct": 87.76486671223513,
+          "severe_precision_pct": 88.12628689087165,
+          "equal_city_mae": 19.05577718465146
+        },
+        "station_history_lgbm": {
+          "mae": 23.49621080114096,
+          "rmse": 32.11097121045324,
+          "bias": -0.7784181715949062,
+          "exact_category_pct": 74.11538461538461,
+          "severe_hits": 1281,
+          "severe_days": 1463,
+          "severe_false_alarms": 191,
+          "severe_recall_pct": 87.5598086124402,
+          "severe_precision_pct": 87.02445652173913,
+          "equal_city_mae": 19.785269325340522
+        },
+        "station_gfs_lgbm": {
+          "mae": 22.71863661058408,
+          "rmse": 30.694824469987168,
+          "bias": 1.1968354042572613,
+          "exact_category_pct": 75.92307692307692,
+          "severe_hits": 1313,
+          "severe_days": 1463,
+          "severe_false_alarms": 191,
+          "severe_recall_pct": 89.7470950102529,
+          "severe_precision_pct": 87.30053191489361,
+          "equal_city_mae": 17.023511065929203
+        }
+      },
+      "cities": {
+        "Lahore": {
+          "station_days": 2226,
+          "dates": 151,
+          "stations": 20,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 62.682956657417236,
+            "rmse": 79.46771208260265,
+            "bias": -28.23874168293841,
+            "exact_category_pct": 37.55615453728661,
+            "severe_hits": 553,
+            "severe_days": 1317,
+            "severe_false_alarms": 228,
+            "severe_recall_pct": 41.98936977980258,
+            "severe_precision_pct": 70.80665813060179
+          },
+          "station_persistence": {
+            "mae": 23.7445423190692,
+            "rmse": 32.43408236315666,
+            "bias": -0.1953383657497254,
+            "exact_category_pct": 75.02246181491465,
+            "severe_hits": 1158,
+            "severe_days": 1317,
+            "severe_false_alarms": 155,
+            "severe_recall_pct": 87.92710706150342,
+            "severe_precision_pct": 88.1949733434882
+          },
+          "station_history_lgbm": {
+            "mae": 23.72357629902444,
+            "rmse": 32.3689663876055,
+            "bias": -0.6804716412731866,
+            "exact_category_pct": 74.84276729559748,
+            "severe_hits": 1153,
+            "severe_days": 1317,
+            "severe_false_alarms": 171,
+            "severe_recall_pct": 87.54745634016705,
+            "severe_precision_pct": 87.08459214501511
+          },
+          "station_gfs_lgbm": {
+            "mae": 23.280397818017004,
+            "rmse": 31.33558595720701,
+            "bias": 1.4932013478728954,
+            "exact_category_pct": 76.72955974842768,
+            "severe_hits": 1186,
+            "severe_days": 1317,
+            "severe_false_alarms": 174,
+            "severe_recall_pct": 90.0531511009871,
+            "severe_precision_pct": 87.20588235294117
+          },
+          "training_eligible_stations": 20,
+          "distinct_targets_by_month": {
+            "2025-10": 31,
+            "2025-11": 30,
+            "2025-12": 31,
+            "2026-01": 31,
+            "2026-02": 28
+          }
+        },
+        "Faisalabad": {
+          "station_days": 1,
+          "dates": 1,
+          "stations": 1,
+          "cities": 1,
+          "first_target": "2025-10-03",
+          "last_target": "2025-10-03",
+          "station_month_median": {
+            "mae": 35.849166666666676,
+            "rmse": 35.849166666666676,
+            "bias": 35.849166666666676,
+            "exact_category_pct": 100.0,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": null,
+            "severe_precision_pct": null
+          },
+          "station_persistence": {
+            "mae": 4.879166666666663,
+            "rmse": 4.879166666666663,
+            "bias": -4.879166666666663,
+            "exact_category_pct": 100.0,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": null,
+            "severe_precision_pct": null
+          },
+          "station_history_lgbm": {
+            "mae": 6.823549427554269,
+            "rmse": 6.823549427554269,
+            "bias": 6.823549427554269,
+            "exact_category_pct": 100.0,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": null,
+            "severe_precision_pct": null
+          },
+          "station_gfs_lgbm": {
+            "mae": 2.0354248737769893,
+            "rmse": 2.0354248737769893,
+            "bias": 2.0354248737769893,
+            "exact_category_pct": 100.0,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": null,
+            "severe_precision_pct": null
+          },
+          "training_eligible_stations": 1,
+          "distinct_targets_by_month": {
+            "2025-10": 1,
+            "2025-11": 0,
+            "2025-12": 0,
+            "2026-01": 0,
+            "2026-02": 0
+          }
+        },
+        "Rawalpindi": {
+          "station_days": 139,
+          "dates": 127,
+          "stations": 2,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 24.564050410612104,
+            "rmse": 32.38228323705303,
+            "bias": 11.73830456332429,
+            "exact_category_pct": 49.64028776978417,
+            "severe_hits": 7,
+            "severe_days": 11,
+            "severe_false_alarms": 16,
+            "severe_recall_pct": 63.63636363636363,
+            "severe_precision_pct": 30.434782608695652
+          },
+          "station_persistence": {
+            "mae": 11.695212984475862,
+            "rmse": 17.14622231794184,
+            "bias": 0.6945027486584531,
+            "exact_category_pct": 69.7841726618705,
+            "severe_hits": 7,
+            "severe_days": 11,
+            "severe_false_alarms": 6,
+            "severe_recall_pct": 63.63636363636363,
+            "severe_precision_pct": 53.84615384615385
+          },
+          "station_history_lgbm": {
+            "mae": 12.467038481638467,
+            "rmse": 18.886900907546934,
+            "bias": 3.705014032894504,
+            "exact_category_pct": 69.06474820143885,
+            "severe_hits": 7,
+            "severe_days": 11,
+            "severe_false_alarms": 8,
+            "severe_recall_pct": 63.63636363636363,
+            "severe_precision_pct": 46.666666666666664
+          },
+          "station_gfs_lgbm": {
+            "mae": 11.2477955050137,
+            "rmse": 14.790012369218593,
+            "bias": 5.487977193080253,
+            "exact_category_pct": 71.94244604316546,
+            "severe_hits": 5,
+            "severe_days": 11,
+            "severe_false_alarms": 6,
+            "severe_recall_pct": 45.45454545454545,
+            "severe_precision_pct": 45.45454545454545
+          },
+          "training_eligible_stations": 2,
+          "distinct_targets_by_month": {
+            "2025-10": 29,
+            "2025-11": 28,
+            "2025-12": 23,
+            "2026-01": 23,
+            "2026-02": 24
+          }
+        },
+        "Gujranwala": {
+          "station_days": 117,
+          "dates": 117,
+          "stations": 1,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-26",
+          "station_month_median": {
+            "mae": 96.04908981164894,
+            "rmse": 109.09990750638077,
+            "bias": -92.76430262945519,
+            "exact_category_pct": 16.23931623931624,
+            "severe_hits": 0,
+            "severe_days": 97,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": 0.0,
+            "severe_precision_pct": null
+          },
+          "station_persistence": {
+            "mae": 32.77785586662398,
+            "rmse": 42.29932698429841,
+            "bias": -0.29708860156991335,
+            "exact_category_pct": 64.95726495726495,
+            "severe_hits": 89,
+            "severe_days": 97,
+            "severe_false_alarms": 7,
+            "severe_recall_pct": 91.75257731958763,
+            "severe_precision_pct": 92.70833333333333
+          },
+          "station_history_lgbm": {
+            "mae": 33.88136662586275,
+            "rmse": 42.42178984678483,
+            "bias": -7.821612733202793,
+            "exact_category_pct": 67.52136752136752,
+            "severe_hits": 90,
+            "severe_days": 97,
+            "severe_false_alarms": 7,
+            "severe_recall_pct": 92.78350515463917,
+            "severe_precision_pct": 92.78350515463917
+          },
+          "station_gfs_lgbm": {
+            "mae": 28.41459895376547,
+            "rmse": 36.805164586246384,
+            "bias": -11.287926197151414,
+            "exact_category_pct": 69.23076923076923,
+            "severe_hits": 90,
+            "severe_days": 97,
+            "severe_false_alarms": 4,
+            "severe_recall_pct": 92.78350515463917,
+            "severe_precision_pct": 95.74468085106383
+          },
+          "training_eligible_stations": 1,
+          "distinct_targets_by_month": {
+            "2025-10": 20,
+            "2025-11": 28,
+            "2025-12": 25,
+            "2026-01": 20,
+            "2026-02": 24
+          }
+        },
+        "Multan": {
+          "station_days": 117,
+          "dates": 117,
+          "stations": 1,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 35.49210207793731,
+            "rmse": 45.36572083845146,
+            "bias": 11.657927239653024,
+            "exact_category_pct": 66.66666666666666,
+            "severe_hits": 23,
+            "severe_days": 38,
+            "severe_false_alarms": 3,
+            "severe_recall_pct": 60.526315789473685,
+            "severe_precision_pct": 88.46153846153847
+          },
+          "station_persistence": {
+            "mae": 22.18210808642159,
+            "rmse": 28.46206376449088,
+            "bias": -2.0946126129993408,
+            "exact_category_pct": 69.23076923076923,
+            "severe_hits": 30,
+            "severe_days": 38,
+            "severe_false_alarms": 5,
+            "severe_recall_pct": 78.94736842105263,
+            "severe_precision_pct": 85.71428571428571
+          },
+          "station_history_lgbm": {
+            "mae": 22.030815792622683,
+            "rmse": 27.490798098228527,
+            "bias": -0.9901639563060405,
+            "exact_category_pct": 72.64957264957265,
+            "severe_hits": 31,
+            "severe_days": 38,
+            "severe_false_alarms": 5,
+            "severe_recall_pct": 81.57894736842105,
+            "severe_precision_pct": 86.11111111111111
+          },
+          "station_gfs_lgbm": {
+            "mae": 20.139338179072855,
+            "rmse": 25.317824413732275,
+            "bias": 2.937854368022208,
+            "exact_category_pct": 71.7948717948718,
+            "severe_hits": 32,
+            "severe_days": 38,
+            "severe_false_alarms": 7,
+            "severe_recall_pct": 84.21052631578948,
+            "severe_precision_pct": 82.05128205128206
+          },
+          "training_eligible_stations": 1,
+          "distinct_targets_by_month": {
+            "2025-10": 25,
+            "2025-11": 26,
+            "2025-12": 18,
+            "2026-01": 20,
+            "2026-02": 28
+          }
+        },
+        "Sargodha": {
+          "station_days": 0,
+          "dates": 0,
+          "stations": 0,
+          "cities": 0,
+          "first_target": null,
+          "last_target": null,
+          "station_month_median": null,
+          "station_persistence": null,
+          "station_history_lgbm": null,
+          "station_gfs_lgbm": null,
+          "training_eligible_stations": 0,
+          "distinct_targets_by_month": {
+            "2025-10": 0,
+            "2025-11": 0,
+            "2025-12": 0,
+            "2026-01": 0,
+            "2026-02": 0
+          }
+        },
+        "Sialkot": {
+          "station_days": 0,
+          "dates": 0,
+          "stations": 0,
+          "cities": 0,
+          "first_target": null,
+          "last_target": null,
+          "station_month_median": null,
+          "station_persistence": null,
+          "station_history_lgbm": null,
+          "station_gfs_lgbm": null,
+          "training_eligible_stations": 0,
+          "distinct_targets_by_month": {
+            "2025-10": 0,
+            "2025-11": 0,
+            "2025-12": 0,
+            "2026-01": 0,
+            "2026-02": 0
+          }
+        }
+      },
+      "by_month": {
+        "2025-10": {
+          "station_days": 527,
+          "dates": 31,
+          "stations": 24,
+          "cities": 5,
+          "first_target": "2025-10-01",
+          "last_target": "2025-10-31",
+          "station_month_median": {
+            "mae": 61.94137982779673,
+            "rmse": 80.73511354222764,
+            "bias": -42.05043930406939,
+            "exact_category_pct": 34.15559772296015,
+            "severe_hits": 11,
+            "severe_days": 213,
+            "severe_false_alarms": 12,
+            "severe_recall_pct": 5.164319248826291,
+            "severe_precision_pct": 47.82608695652174
+          },
+          "station_persistence": {
+            "mae": 19.09376822347837,
+            "rmse": 26.577473355538135,
+            "bias": -3.48315959359176,
+            "exact_category_pct": 72.67552182163189,
+            "severe_hits": 187,
+            "severe_days": 213,
+            "severe_false_alarms": 13,
+            "severe_recall_pct": 87.79342723004694,
+            "severe_precision_pct": 93.5
+          },
+          "station_history_lgbm": {
+            "mae": 19.170409674225287,
+            "rmse": 26.481146793859946,
+            "bias": 1.8475098403196855,
+            "exact_category_pct": 74.00379506641366,
+            "severe_hits": 196,
+            "severe_days": 213,
+            "severe_false_alarms": 26,
+            "severe_recall_pct": 92.01877934272301,
+            "severe_precision_pct": 88.28828828828829
+          },
+          "station_gfs_lgbm": {
+            "mae": 20.51211047687313,
+            "rmse": 29.292113868318854,
+            "bias": -6.332446557859448,
+            "exact_category_pct": 75.90132827324479,
+            "severe_hits": 190,
+            "severe_days": 213,
+            "severe_false_alarms": 13,
+            "severe_recall_pct": 89.2018779342723,
+            "severe_precision_pct": 93.5960591133005
+          }
+        },
+        "2025-11": {
+          "station_days": 585,
+          "dates": 30,
+          "stations": 22,
+          "cities": 4,
+          "first_target": "2025-11-01",
+          "last_target": "2025-11-30",
+          "station_month_median": {
+            "mae": 87.85183209688721,
+            "rmse": 99.33594188541323,
+            "bias": -23.128826490591365,
+            "exact_category_pct": 25.64102564102564,
+            "severe_hits": 247,
+            "severe_days": 506,
+            "severe_false_alarms": 29,
+            "severe_recall_pct": 48.81422924901186,
+            "severe_precision_pct": 89.4927536231884
+          },
+          "station_persistence": {
+            "mae": 22.19513742142537,
+            "rmse": 30.67249517808392,
+            "bias": 2.138688589442594,
+            "exact_category_pct": 81.7094017094017,
+            "severe_hits": 482,
+            "severe_days": 506,
+            "severe_false_alarms": 28,
+            "severe_recall_pct": 95.25691699604744,
+            "severe_precision_pct": 94.50980392156863
+          },
+          "station_history_lgbm": {
+            "mae": 21.212664222161123,
+            "rmse": 30.679564913804782,
+            "bias": 4.308813374522138,
+            "exact_category_pct": 83.58974358974359,
+            "severe_hits": 497,
+            "severe_days": 506,
+            "severe_false_alarms": 29,
+            "severe_recall_pct": 98.22134387351778,
+            "severe_precision_pct": 94.48669201520913
+          },
+          "station_gfs_lgbm": {
+            "mae": 23.36381643044245,
+            "rmse": 31.18718303193299,
+            "bias": 11.050418824622968,
+            "exact_category_pct": 80.85470085470085,
+            "severe_hits": 495,
+            "severe_days": 506,
+            "severe_false_alarms": 33,
+            "severe_recall_pct": 97.82608695652173,
+            "severe_precision_pct": 93.75
+          }
+        },
+        "2025-12": {
+          "station_days": 502,
+          "dates": 31,
+          "stations": 22,
+          "cities": 4,
+          "first_target": "2025-12-01",
+          "last_target": "2025-12-31",
+          "station_month_median": {
+            "mae": 57.975384891288,
+            "rmse": 77.67484031257585,
+            "bias": -42.23737621604547,
+            "exact_category_pct": 48.40637450199203,
+            "severe_hits": 225,
+            "severe_days": 392,
+            "severe_false_alarms": 51,
+            "severe_recall_pct": 57.39795918367347,
+            "severe_precision_pct": 81.52173913043478
+          },
+          "station_persistence": {
+            "mae": 26.159299022108577,
+            "rmse": 36.06930267173678,
+            "bias": -1.1896514357474297,
+            "exact_category_pct": 74.10358565737052,
+            "severe_hits": 353,
+            "severe_days": 392,
+            "severe_false_alarms": 41,
+            "severe_recall_pct": 90.05102040816327,
+            "severe_precision_pct": 89.59390862944163
+          },
+          "station_history_lgbm": {
+            "mae": 28.988052303445702,
+            "rmse": 38.2553810993771,
+            "bias": -2.3307246282009064,
+            "exact_category_pct": 72.11155378486056,
+            "severe_hits": 354,
+            "severe_days": 392,
+            "severe_false_alarms": 49,
+            "severe_recall_pct": 90.3061224489796,
+            "severe_precision_pct": 87.84119106699752
+          },
+          "station_gfs_lgbm": {
+            "mae": 24.459055185979025,
+            "rmse": 31.58019898188768,
+            "bias": 1.7501709207216198,
+            "exact_category_pct": 78.68525896414343,
+            "severe_hits": 373,
+            "severe_days": 392,
+            "severe_false_alarms": 50,
+            "severe_recall_pct": 95.15306122448979,
+            "severe_precision_pct": 88.17966903073287
+          }
+        },
+        "2026-01": {
+          "station_days": 500,
+          "dates": 31,
+          "stations": 19,
+          "cities": 4,
+          "first_target": "2026-01-01",
+          "last_target": "2026-01-31",
+          "station_month_median": {
+            "mae": 53.27586098266087,
+            "rmse": 67.59830643831127,
+            "bias": 3.2297495222245316,
+            "exact_category_pct": 38.6,
+            "severe_hits": 83,
+            "severe_days": 157,
+            "severe_false_alarms": 150,
+            "severe_recall_pct": 52.86624203821656,
+            "severe_precision_pct": 35.622317596566525
+          },
+          "station_persistence": {
+            "mae": 30.11138764711515,
+            "rmse": 38.85871441789232,
+            "bias": 0.5714452590303161,
+            "exact_category_pct": 66.2,
+            "severe_hits": 113,
+            "severe_days": 157,
+            "severe_false_alarms": 42,
+            "severe_recall_pct": 71.97452229299363,
+            "severe_precision_pct": 72.90322580645162
+          },
+          "station_history_lgbm": {
+            "mae": 26.915079036123704,
+            "rmse": 35.445646408248805,
+            "bias": -0.8625720238045056,
+            "exact_category_pct": 69.6,
+            "severe_hits": 117,
+            "severe_days": 157,
+            "severe_false_alarms": 53,
+            "severe_recall_pct": 74.52229299363057,
+            "severe_precision_pct": 68.82352941176471
+          },
+          "station_gfs_lgbm": {
+            "mae": 26.964141495207983,
+            "rmse": 35.72619793263633,
+            "bias": 3.2530958963315264,
+            "exact_category_pct": 68.8,
+            "severe_hits": 123,
+            "severe_days": 157,
+            "severe_false_alarms": 62,
+            "severe_recall_pct": 78.34394904458598,
+            "severe_precision_pct": 66.48648648648648
+          }
+        },
+        "2026-02": {
+          "station_days": 486,
+          "dates": 28,
+          "stations": 23,
+          "cities": 4,
+          "first_target": "2026-02-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 38.260968089607395,
+            "rmse": 52.05165164780421,
+            "bias": -31.69172488945665,
+            "exact_category_pct": 48.76543209876543,
+            "severe_hits": 17,
+            "severe_days": 195,
+            "severe_false_alarms": 5,
+            "severe_recall_pct": 8.717948717948717,
+            "severe_precision_pct": 77.27272727272727
+          },
+          "station_persistence": {
+            "mae": 19.921702836008567,
+            "rmse": 27.063899623827446,
+            "bias": 0.5616854801694618,
+            "exact_category_pct": 74.2798353909465,
+            "severe_hits": 149,
+            "severe_days": 195,
+            "severe_false_alarms": 49,
+            "severe_recall_pct": 76.41025641025641,
+            "severe_precision_pct": 75.25252525252525
+          },
+          "station_history_lgbm": {
+            "mae": 21.745662222827004,
+            "rmse": 28.61171980693266,
+            "bias": -8.059405310353034,
+            "exact_category_pct": 69.54732510288066,
+            "severe_hits": 117,
+            "severe_days": 195,
+            "severe_false_alarms": 34,
+            "severe_recall_pct": 60.0,
+            "severe_precision_pct": 77.48344370860927
+          },
+          "station_gfs_lgbm": {
+            "mae": 18.16918498648598,
+            "rmse": 24.412554522100788,
+            "bias": -5.186537810106262,
+            "exact_category_pct": 74.48559670781893,
+            "severe_hits": 132,
+            "severe_days": 195,
+            "severe_false_alarms": 33,
+            "severe_recall_pct": 67.6923076923077,
+            "severe_precision_pct": 80.0
+          }
+        }
+      },
+      "mae_difference_intervals": {
+        "station_gfs_lgbm_minus_station_persistence": {
+          "7": [
+            -3.1853711711007024,
+            1.6453157220171157
+          ],
+          "14": [
+            -3.317823953957492,
+            1.992300342831259
+          ],
+          "21": [
+            -3.1466908417680783,
+            1.9539382909665421
+          ]
+        },
+        "station_gfs_lgbm_minus_station_history_lgbm": {
+          "7": [
+            -3.0705376323601485,
+            1.713414198394583
+          ],
+          "14": [
+            -3.0884020529686276,
+            2.2360171841939196
+          ],
+          "21": [
+            -3.049131699126728,
+            2.3104004196309
+          ]
+        },
+        "station_history_lgbm_minus_station_persistence": {
+          "7": [
+            -1.8135898709037568,
+            1.5167538942210033
+          ],
+          "14": [
+            -2.04898087584294,
+            1.4805521851251082
+          ],
+          "21": [
+            -2.276826321508803,
+            1.4890952940733104
+          ]
+        }
+      }
+    },
+    "3": {
+      "training_pairs": 5801,
+      "pooled": {
+        "station_days": 2561,
+        "dates": 151,
+        "stations": 24,
+        "cities": 4,
+        "first_target": "2025-10-01",
+        "last_target": "2026-02-28",
+        "station_month_median": {
+          "mae": 61.194098215240736,
+          "rmse": 78.4962169101315,
+          "bias": -27.231445942697093,
+          "exact_category_pct": 38.61772745021476,
+          "severe_hits": 571,
+          "severe_days": 1438,
+          "severe_false_alarms": 244,
+          "severe_recall_pct": 39.70792767732962,
+          "severe_precision_pct": 70.06134969325153,
+          "equal_city_mae": 54.5492985063229
+        },
+        "station_persistence": {
+          "mae": 37.168637283153195,
+          "rmse": 50.68557981624734,
+          "bias": -0.2973440755792741,
+          "exact_category_pct": 61.577508785630606,
+          "severe_hits": 1157,
+          "severe_days": 1438,
+          "severe_false_alarms": 270,
+          "severe_recall_pct": 80.45897079276773,
+          "severe_precision_pct": 81.0791871058164,
+          "equal_city_mae": 34.4204991707295
+        },
+        "station_history_lgbm": {
+          "mae": 37.44301843164106,
+          "rmse": 51.746568617842925,
+          "bias": 0.1772122697656819,
+          "exact_category_pct": 62.709878953533774,
+          "severe_hits": 1144,
+          "severe_days": 1438,
+          "severe_false_alarms": 246,
+          "severe_recall_pct": 79.55493741307372,
+          "severe_precision_pct": 82.3021582733813,
+          "equal_city_mae": 35.469038857986895
+        },
+        "station_gfs_lgbm": {
+          "mae": 30.73538074701127,
+          "rmse": 41.88018733707355,
+          "bias": -1.4939038997008087,
+          "exact_category_pct": 67.23935962514642,
+          "severe_hits": 1214,
+          "severe_days": 1438,
+          "severe_false_alarms": 234,
+          "severe_recall_pct": 84.42280945757997,
+          "severe_precision_pct": 83.83977900552486,
+          "equal_city_mae": 28.740082221634214
+        }
+      },
+      "cities": {
+        "Lahore": {
+          "station_days": 2199,
+          "dates": 151,
+          "stations": 20,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 62.94657939115425,
+            "rmse": 79.88175514576625,
+            "bias": -28.228158594346194,
+            "exact_category_pct": 37.28967712596635,
+            "severe_hits": 540,
+            "severe_days": 1295,
+            "severe_false_alarms": 228,
+            "severe_recall_pct": 41.6988416988417,
+            "severe_precision_pct": 70.3125
+          },
+          "station_persistence": {
+            "mae": 37.899400383281645,
+            "rmse": 51.525576099534376,
+            "bias": -0.3593068977243289,
+            "exact_category_pct": 62.61937244201909,
+            "severe_hits": 1041,
+            "severe_days": 1295,
+            "severe_false_alarms": 241,
+            "severe_recall_pct": 80.38610038610038,
+            "severe_precision_pct": 81.201248049922
+          },
+          "station_history_lgbm": {
+            "mae": 37.99231279295999,
+            "rmse": 52.28793472903597,
+            "bias": -0.0398382529519358,
+            "exact_category_pct": 63.39245111414279,
+            "severe_hits": 1028,
+            "severe_days": 1295,
+            "severe_false_alarms": 218,
+            "severe_recall_pct": 79.38223938223938,
+            "severe_precision_pct": 82.5040128410915
+          },
+          "station_gfs_lgbm": {
+            "mae": 31.279992462378278,
+            "rmse": 42.50183422017102,
+            "bias": -1.2252052759587628,
+            "exact_category_pct": 67.84902228285584,
+            "severe_hits": 1095,
+            "severe_days": 1295,
+            "severe_false_alarms": 210,
+            "severe_recall_pct": 84.55598455598455,
+            "severe_precision_pct": 83.9080459770115
+          },
+          "training_eligible_stations": 20,
+          "distinct_targets_by_month": {
+            "2025-10": 31,
+            "2025-11": 30,
+            "2025-12": 31,
+            "2026-01": 31,
+            "2026-02": 28
+          }
+        },
+        "Faisalabad": {
+          "station_days": 0,
+          "dates": 0,
+          "stations": 0,
+          "cities": 0,
+          "first_target": null,
+          "last_target": null,
+          "station_month_median": null,
+          "station_persistence": null,
+          "station_history_lgbm": null,
+          "station_gfs_lgbm": null,
+          "training_eligible_stations": 1,
+          "distinct_targets_by_month": {
+            "2025-10": 0,
+            "2025-11": 0,
+            "2025-12": 0,
+            "2026-01": 0,
+            "2026-02": 0
+          }
+        },
+        "Rawalpindi": {
+          "station_days": 129,
+          "dates": 121,
+          "stations": 2,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 24.378493028945474,
+            "rmse": 32.15605871171046,
+            "bias": 12.155679276569366,
+            "exact_category_pct": 52.71317829457365,
+            "severe_hits": 8,
+            "severe_days": 12,
+            "severe_false_alarms": 13,
+            "severe_recall_pct": 66.66666666666667,
+            "severe_precision_pct": 38.095238095238095
+          },
+          "station_persistence": {
+            "mae": 20.11722280321889,
+            "rmse": 31.699469498828748,
+            "bias": -0.4363014222368427,
+            "exact_category_pct": 55.81395348837209,
+            "severe_hits": 2,
+            "severe_days": 12,
+            "severe_false_alarms": 9,
+            "severe_recall_pct": 16.666666666666668,
+            "severe_precision_pct": 18.181818181818183
+          },
+          "station_history_lgbm": {
+            "mae": 21.71337613206138,
+            "rmse": 32.54493946994621,
+            "bias": 7.078428308348262,
+            "exact_category_pct": 55.81395348837209,
+            "severe_hits": 3,
+            "severe_days": 12,
+            "severe_false_alarms": 7,
+            "severe_recall_pct": 25.0,
+            "severe_precision_pct": 30.0
+          },
+          "station_gfs_lgbm": {
+            "mae": 16.228289617029972,
+            "rmse": 23.524379084605886,
+            "bias": 4.55291788037004,
+            "exact_category_pct": 58.91472868217055,
+            "severe_hits": 2,
+            "severe_days": 12,
+            "severe_false_alarms": 7,
+            "severe_recall_pct": 16.666666666666668,
+            "severe_precision_pct": 22.22222222222222
+          },
+          "training_eligible_stations": 2,
+          "distinct_targets_by_month": {
+            "2025-10": 29,
+            "2025-11": 28,
+            "2025-12": 21,
+            "2026-01": 21,
+            "2026-02": 22
+          }
+        },
+        "Gujranwala": {
+          "station_days": 115,
+          "dates": 115,
+          "stations": 1,
+          "cities": 1,
+          "first_target": "2025-10-02",
+          "last_target": "2026-02-26",
+          "station_month_median": {
+            "mae": 96.3928340210956,
+            "rmse": 109.75257263409937,
+            "bias": -92.83768759112078,
+            "exact_category_pct": 17.391304347826086,
+            "severe_hits": 0,
+            "severe_days": 94,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": 0.0,
+            "severe_precision_pct": null
+          },
+          "station_persistence": {
+            "mae": 49.17905829117102,
+            "rmse": 61.09683718147163,
+            "bias": 0.9758469618796942,
+            "exact_category_pct": 52.17391304347826,
+            "severe_hits": 84,
+            "severe_days": 94,
+            "severe_false_alarms": 11,
+            "severe_recall_pct": 89.36170212765957,
+            "severe_precision_pct": 88.42105263157895
+          },
+          "station_history_lgbm": {
+            "mae": 50.222065713161435,
+            "rmse": 65.32222313578272,
+            "bias": -10.440059022333028,
+            "exact_category_pct": 55.65217391304348,
+            "severe_hits": 82,
+            "severe_days": 94,
+            "severe_false_alarms": 13,
+            "severe_recall_pct": 87.23404255319149,
+            "severe_precision_pct": 86.3157894736842
+          },
+          "station_gfs_lgbm": {
+            "mae": 41.39473850400377,
+            "rmse": 51.57624389477642,
+            "bias": -21.51045780253399,
+            "exact_category_pct": 60.0,
+            "severe_hits": 81,
+            "severe_days": 94,
+            "severe_false_alarms": 7,
+            "severe_recall_pct": 86.17021276595744,
+            "severe_precision_pct": 92.04545454545455
+          },
+          "training_eligible_stations": 1,
+          "distinct_targets_by_month": {
+            "2025-10": 18,
+            "2025-11": 28,
+            "2025-12": 26,
+            "2026-01": 19,
+            "2026-02": 24
+          }
+        },
+        "Multan": {
+          "station_days": 118,
+          "dates": 118,
+          "stations": 1,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 34.47928758409627,
+            "rmse": 44.08572410597545,
+            "bias": 12.2223655595039,
+            "exact_category_pct": 68.64406779661016,
+            "severe_hits": 23,
+            "severe_days": 37,
+            "severe_false_alarms": 3,
+            "severe_recall_pct": 62.16216216216216,
+            "severe_precision_pct": 88.46153846153847
+          },
+          "station_persistence": {
+            "mae": 30.48631520524643,
+            "rmse": 39.30405570013537,
+            "bias": -0.23154090347740316,
+            "exact_category_pct": 57.6271186440678,
+            "severe_hits": 30,
+            "severe_days": 37,
+            "severe_false_alarms": 9,
+            "severe_recall_pct": 81.08108108108108,
+            "severe_precision_pct": 76.92307692307692
+          },
+          "station_history_lgbm": {
+            "mae": 31.94840079376475,
+            "rmse": 42.99617862969301,
+            "bias": 7.024868448327025,
+            "exact_category_pct": 64.40677966101694,
+            "severe_hits": 31,
+            "severe_days": 37,
+            "severe_false_alarms": 8,
+            "severe_recall_pct": 83.78378378378379,
+            "severe_precision_pct": 79.48717948717949
+          },
+          "station_gfs_lgbm": {
+            "mae": 26.057308303124845,
+            "rmse": 34.72396218514624,
+            "bias": 6.395887757823929,
+            "exact_category_pct": 72.03389830508475,
+            "severe_hits": 36,
+            "severe_days": 37,
+            "severe_false_alarms": 10,
+            "severe_recall_pct": 97.29729729729729,
+            "severe_precision_pct": 78.26086956521739
+          },
+          "training_eligible_stations": 1,
+          "distinct_targets_by_month": {
+            "2025-10": 26,
+            "2025-11": 26,
+            "2025-12": 19,
+            "2026-01": 19,
+            "2026-02": 28
+          }
+        },
+        "Sargodha": {
+          "station_days": 0,
+          "dates": 0,
+          "stations": 0,
+          "cities": 0,
+          "first_target": null,
+          "last_target": null,
+          "station_month_median": null,
+          "station_persistence": null,
+          "station_history_lgbm": null,
+          "station_gfs_lgbm": null,
+          "training_eligible_stations": 0,
+          "distinct_targets_by_month": {
+            "2025-10": 0,
+            "2025-11": 0,
+            "2025-12": 0,
+            "2026-01": 0,
+            "2026-02": 0
+          }
+        },
+        "Sialkot": {
+          "station_days": 0,
+          "dates": 0,
+          "stations": 0,
+          "cities": 0,
+          "first_target": null,
+          "last_target": null,
+          "station_month_median": null,
+          "station_persistence": null,
+          "station_history_lgbm": null,
+          "station_gfs_lgbm": null,
+          "training_eligible_stations": 0,
+          "distinct_targets_by_month": {
+            "2025-10": 0,
+            "2025-11": 0,
+            "2025-12": 0,
+            "2026-01": 0,
+            "2026-02": 0
+          }
+        }
+      },
+      "by_month": {
+        "2025-10": {
+          "station_days": 517,
+          "dates": 31,
+          "stations": 23,
+          "cities": 4,
+          "first_target": "2025-10-01",
+          "last_target": "2025-10-31",
+          "station_month_median": {
+            "mae": 61.39069723973322,
+            "rmse": 80.12719598064768,
+            "bias": -41.77113709262101,
+            "exact_category_pct": 34.81624758220503,
+            "severe_hits": 11,
+            "severe_days": 207,
+            "severe_false_alarms": 12,
+            "severe_recall_pct": 5.314009661835748,
+            "severe_precision_pct": 47.82608695652174
+          },
+          "station_persistence": {
+            "mae": 31.10719706085498,
+            "rmse": 38.63808664415393,
+            "bias": -13.623470730122554,
+            "exact_category_pct": 54.73887814313346,
+            "severe_hits": 155,
+            "severe_days": 207,
+            "severe_false_alarms": 14,
+            "severe_recall_pct": 74.8792270531401,
+            "severe_precision_pct": 91.71597633136095
+          },
+          "station_history_lgbm": {
+            "mae": 33.80622470855672,
+            "rmse": 46.51497204098755,
+            "bias": -1.91161515173589,
+            "exact_category_pct": 63.44294003868471,
+            "severe_hits": 180,
+            "severe_days": 207,
+            "severe_false_alarms": 29,
+            "severe_recall_pct": 86.95652173913044,
+            "severe_precision_pct": 86.1244019138756
+          },
+          "station_gfs_lgbm": {
+            "mae": 22.18048848437325,
+            "rmse": 28.687653559434743,
+            "bias": 0.5161105434558557,
+            "exact_category_pct": 65.37717601547389,
+            "severe_hits": 185,
+            "severe_days": 207,
+            "severe_false_alarms": 22,
+            "severe_recall_pct": 89.3719806763285,
+            "severe_precision_pct": 89.3719806763285
+          }
+        },
+        "2025-11": {
+          "station_days": 580,
+          "dates": 30,
+          "stations": 22,
+          "cities": 4,
+          "first_target": "2025-11-01",
+          "last_target": "2025-11-30",
+          "station_month_median": {
+            "mae": 88.00772053081528,
+            "rmse": 99.63239415875033,
+            "bias": -23.445855174952257,
+            "exact_category_pct": 25.17241379310345,
+            "severe_hits": 242,
+            "severe_days": 500,
+            "severe_false_alarms": 29,
+            "severe_recall_pct": 48.4,
+            "severe_precision_pct": 89.2988929889299
+          },
+          "station_persistence": {
+            "mae": 35.660923127992284,
+            "rmse": 47.23089197630383,
+            "bias": 8.77986999464212,
+            "exact_category_pct": 69.13793103448276,
+            "severe_hits": 459,
+            "severe_days": 500,
+            "severe_false_alarms": 49,
+            "severe_recall_pct": 91.8,
+            "severe_precision_pct": 90.35433070866142
+          },
+          "station_history_lgbm": {
+            "mae": 42.23516991069726,
+            "rmse": 62.78719340451483,
+            "bias": 25.570179540655154,
+            "exact_category_pct": 70.17241379310344,
+            "severe_hits": 494,
+            "severe_days": 500,
+            "severe_false_alarms": 50,
+            "severe_recall_pct": 98.8,
+            "severe_precision_pct": 90.80882352941177
+          },
+          "station_gfs_lgbm": {
+            "mae": 32.252917415889335,
+            "rmse": 40.50460377005144,
+            "bias": 17.630567224520846,
+            "exact_category_pct": 74.3103448275862,
+            "severe_hits": 497,
+            "severe_days": 500,
+            "severe_false_alarms": 42,
+            "severe_recall_pct": 99.4,
+            "severe_precision_pct": 92.20779220779221
+          }
+        },
+        "2025-12": {
+          "station_days": 494,
+          "dates": 31,
+          "stations": 22,
+          "cities": 4,
+          "first_target": "2025-12-01",
+          "last_target": "2025-12-31",
+          "station_month_median": {
+            "mae": 59.49937251360939,
+            "rmse": 79.2279216007619,
+            "bias": -43.35112903961512,
+            "exact_category_pct": 47.57085020242915,
+            "severe_hits": 221,
+            "severe_days": 391,
+            "severe_false_alarms": 48,
+            "severe_recall_pct": 56.52173913043478,
+            "severe_precision_pct": 82.15613382899629
+          },
+          "station_persistence": {
+            "mae": 43.51922151773982,
+            "rmse": 58.09139582155958,
+            "bias": -1.692600386017825,
+            "exact_category_pct": 60.93117408906883,
+            "severe_hits": 334,
+            "severe_days": 391,
+            "severe_false_alarms": 61,
+            "severe_recall_pct": 85.42199488491049,
+            "severe_precision_pct": 84.55696202531645
+          },
+          "station_history_lgbm": {
+            "mae": 41.28819790071651,
+            "rmse": 53.31595486843512,
+            "bias": -13.333163844957285,
+            "exact_category_pct": 61.943319838056674,
+            "severe_hits": 323,
+            "severe_days": 391,
+            "severe_false_alarms": 48,
+            "severe_recall_pct": 82.6086956521739,
+            "severe_precision_pct": 87.06199460916442
+          },
+          "station_gfs_lgbm": {
+            "mae": 33.46983422252469,
+            "rmse": 45.24741726492133,
+            "bias": -15.460676189978312,
+            "exact_category_pct": 69.63562753036437,
+            "severe_hits": 361,
+            "severe_days": 391,
+            "severe_false_alarms": 57,
+            "severe_recall_pct": 92.32736572890026,
+            "severe_precision_pct": 86.36363636363636
+          }
+        },
+        "2026-01": {
+          "station_days": 495,
+          "dates": 31,
+          "stations": 19,
+          "cities": 4,
+          "first_target": "2026-01-01",
+          "last_target": "2026-01-31",
+          "station_month_median": {
+            "mae": 53.5381889355989,
+            "rmse": 68.55758892262976,
+            "bias": 3.6963719603094374,
+            "exact_category_pct": 39.1919191919192,
+            "severe_hits": 81,
+            "severe_days": 149,
+            "severe_false_alarms": 151,
+            "severe_recall_pct": 54.36241610738255,
+            "severe_precision_pct": 34.91379310344828
+          },
+          "station_persistence": {
+            "mae": 48.64548026090232,
+            "rmse": 67.7871962860078,
+            "bias": 5.4974418887979315,
+            "exact_category_pct": 55.15151515151515,
+            "severe_hits": 84,
+            "severe_days": 149,
+            "severe_false_alarms": 89,
+            "severe_recall_pct": 56.375838926174495,
+            "severe_precision_pct": 48.554913294797686
+          },
+          "station_history_lgbm": {
+            "mae": 40.45354763412318,
+            "rmse": 52.93658680620755,
+            "bias": 3.8198202319662755,
+            "exact_category_pct": 55.15151515151515,
+            "severe_hits": 96,
+            "severe_days": 149,
+            "severe_false_alarms": 112,
+            "severe_recall_pct": 64.42953020134229,
+            "severe_precision_pct": 46.15384615384615
+          },
+          "station_gfs_lgbm": {
+            "mae": 39.73346331543752,
+            "rmse": 55.99607114869781,
+            "bias": -1.3724787194896721,
+            "exact_category_pct": 63.030303030303024,
+            "severe_hits": 90,
+            "severe_days": 149,
+            "severe_false_alarms": 76,
+            "severe_recall_pct": 60.40268456375839,
+            "severe_precision_pct": 54.21686746987952
+          }
+        },
+        "2026-02": {
+          "station_days": 475,
+          "dates": 28,
+          "stations": 22,
+          "cities": 4,
+          "first_target": "2026-02-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 37.98004969173071,
+            "rmse": 51.82551481804873,
+            "bias": -31.49411695931198,
+            "exact_category_pct": 49.26315789473684,
+            "severe_hits": 16,
+            "severe_days": 191,
+            "severe_false_alarms": 4,
+            "severe_recall_pct": 8.37696335078534,
+            "severe_precision_pct": 80.0
+          },
+          "station_persistence": {
+            "mae": 27.04234869167927,
+            "rmse": 34.70105164906305,
+            "bias": -1.4643737920837043,
+            "exact_category_pct": 67.15789473684211,
+            "severe_hits": 125,
+            "severe_days": 191,
+            "severe_false_alarms": 57,
+            "severe_recall_pct": 65.44502617801047,
+            "severe_precision_pct": 68.68131868131869
+          },
+          "station_history_lgbm": {
+            "mae": 28.413637134862277,
+            "rmse": 37.307859646055554,
+            "bias": -18.30060326879375,
+            "exact_category_pct": 61.473684210526315,
+            "severe_hits": 51,
+            "severe_days": 191,
+            "severe_false_alarms": 7,
+            "severe_recall_pct": 26.701570680628272,
+            "severe_precision_pct": 87.93103448275862
+          },
+          "station_gfs_lgbm": {
+            "mae": 25.97293262819012,
+            "rmse": 34.06930596500983,
+            "bias": -12.63472636700182,
+            "exact_category_pct": 62.526315789473685,
+            "severe_hits": 81,
+            "severe_days": 191,
+            "severe_false_alarms": 37,
+            "severe_recall_pct": 42.40837696335078,
+            "severe_precision_pct": 68.64406779661017
+          }
+        }
+      },
+      "mae_difference_intervals": {
+        "station_gfs_lgbm_minus_station_persistence": {
+          "7": [
+            -11.796100192703552,
+            -2.5523168067255115
+          ],
+          "14": [
+            -11.556543016806037,
+            -2.7121054959417297
+          ],
+          "21": [
+            -11.032036640593361,
+            -2.737417744223538
+          ]
+        },
+        "station_gfs_lgbm_minus_station_history_lgbm": {
+          "7": [
+            -12.97993078064436,
+            -1.4728286529060135
+          ],
+          "14": [
+            -13.747956586114828,
+            -0.7733161282545586
+          ],
+          "21": [
+            -14.024736544610752,
+            -0.549423247150347
+          ]
+        },
+        "station_history_lgbm_minus_station_persistence": {
+          "7": [
+            -5.349169292236956,
+            5.230023895229932
+          ],
+          "14": [
+            -5.639770356006801,
+            5.079501677358594
+          ],
+          "21": [
+            -6.070539197391449,
+            5.588948507684789
+          ]
+        }
+      }
+    },
+    "7": {
+      "training_pairs": 5632,
+      "pooled": {
+        "station_days": 2532,
+        "dates": 150,
+        "stations": 25,
+        "cities": 5,
+        "first_target": "2025-10-01",
+        "last_target": "2026-02-28",
+        "station_month_median": {
+          "mae": 60.58853665074981,
+          "rmse": 77.83713578022648,
+          "bias": -27.41331777302489,
+          "exact_category_pct": 39.1390205371248,
+          "severe_hits": 570,
+          "severe_days": 1424,
+          "severe_false_alarms": 231,
+          "severe_recall_pct": 40.02808988764045,
+          "severe_precision_pct": 71.16104868913858,
+          "equal_city_mae": 51.42786417173304
+        },
+        "station_persistence": {
+          "mae": 44.723534611753415,
+          "rmse": 58.86201270735,
+          "bias": -1.7437629989203662,
+          "exact_category_pct": 54.739336492891,
+          "severe_hits": 1072,
+          "severe_days": 1424,
+          "severe_false_alarms": 311,
+          "severe_recall_pct": 75.28089887640449,
+          "severe_precision_pct": 77.51265365148228,
+          "equal_city_mae": 33.45195774308418
+        },
+        "station_history_lgbm": {
+          "mae": 46.194204283610915,
+          "rmse": 65.53959488142219,
+          "bias": 3.2301339130604516,
+          "exact_category_pct": 57.38546603475514,
+          "severe_hits": 1089,
+          "severe_days": 1424,
+          "severe_false_alarms": 272,
+          "severe_recall_pct": 76.4747191011236,
+          "severe_precision_pct": 80.01469507714916,
+          "equal_city_mae": 35.647991060896686
+        },
+        "station_gfs_lgbm": {
+          "mae": 44.281532336063336,
+          "rmse": 60.402838689065206,
+          "bias": -0.5100524954393595,
+          "exact_category_pct": 58.57030015797788,
+          "severe_hits": 1128,
+          "severe_days": 1424,
+          "severe_false_alarms": 279,
+          "severe_recall_pct": 79.21348314606742,
+          "severe_precision_pct": 80.17057569296375,
+          "equal_city_mae": 32.78254822435578
+        }
+      },
+      "cities": {
+        "Lahore": {
+          "station_days": 2166,
+          "dates": 150,
+          "stations": 20,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 62.455515644477224,
+            "rmse": 79.27542168743247,
+            "bias": -28.48043450800734,
+            "exact_category_pct": 37.719298245614034,
+            "severe_hits": 539,
+            "severe_days": 1282,
+            "severe_false_alarms": 213,
+            "severe_recall_pct": 42.04368174726989,
+            "severe_precision_pct": 71.67553191489361
+          },
+          "station_persistence": {
+            "mae": 45.641020743809285,
+            "rmse": 59.843333948605,
+            "bias": -1.853766022741401,
+            "exact_category_pct": 56.14035087719298,
+            "severe_hits": 965,
+            "severe_days": 1282,
+            "severe_false_alarms": 275,
+            "severe_recall_pct": 75.27301092043682,
+            "severe_precision_pct": 77.8225806451613
+          },
+          "station_history_lgbm": {
+            "mae": 47.28905020190302,
+            "rmse": 66.94014827694001,
+            "bias": 3.392671242193464,
+            "exact_category_pct": 57.340720221606645,
+            "severe_hits": 978,
+            "severe_days": 1282,
+            "severe_false_alarms": 238,
+            "severe_recall_pct": 76.28705148205928,
+            "severe_precision_pct": 80.42763157894737
+          },
+          "station_gfs_lgbm": {
+            "mae": 45.42310025903087,
+            "rmse": 61.791054007759385,
+            "bias": -0.2486727042881554,
+            "exact_category_pct": 59.46445060018467,
+            "severe_hits": 1024,
+            "severe_days": 1282,
+            "severe_false_alarms": 245,
+            "severe_recall_pct": 79.87519500780031,
+            "severe_precision_pct": 80.69345941686367
+          },
+          "training_eligible_stations": 20,
+          "distinct_targets_by_month": {
+            "2025-10": 30,
+            "2025-11": 30,
+            "2025-12": 31,
+            "2026-01": 31,
+            "2026-02": 28
+          }
+        },
+        "Faisalabad": {
+          "station_days": 1,
+          "dates": 1,
+          "stations": 1,
+          "cities": 1,
+          "first_target": "2025-10-09",
+          "last_target": "2025-10-09",
+          "station_month_median": {
+            "mae": 41.690833333333345,
+            "rmse": 41.690833333333345,
+            "bias": 41.690833333333345,
+            "exact_category_pct": 100.0,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": null,
+            "severe_precision_pct": null
+          },
+          "station_persistence": {
+            "mae": 0.9625000000000057,
+            "rmse": 0.9625000000000057,
+            "bias": 0.9625000000000057,
+            "exact_category_pct": 100.0,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": null,
+            "severe_precision_pct": null
+          },
+          "station_history_lgbm": {
+            "mae": 9.045401195013937,
+            "rmse": 9.045401195013937,
+            "bias": 9.045401195013937,
+            "exact_category_pct": 100.0,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": null,
+            "severe_precision_pct": null
+          },
+          "station_gfs_lgbm": {
+            "mae": 3.4053098437129066,
+            "rmse": 3.4053098437129066,
+            "bias": -3.4053098437129066,
+            "exact_category_pct": 100.0,
+            "severe_hits": 0,
+            "severe_days": 0,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": null,
+            "severe_precision_pct": null
+          },
+          "training_eligible_stations": 1,
+          "distinct_targets_by_month": {
+            "2025-10": 1,
+            "2025-11": 0,
+            "2025-12": 0,
+            "2026-01": 0,
+            "2026-02": 0
+          }
+        },
+        "Rawalpindi": {
+          "station_days": 132,
+          "dates": 122,
+          "stations": 2,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 23.151023172629067,
+            "rmse": 30.182910527451888,
+            "bias": 11.00159053903161,
+            "exact_category_pct": 54.54545454545454,
+            "severe_hits": 9,
+            "severe_days": 12,
+            "severe_false_alarms": 14,
+            "severe_recall_pct": 75.0,
+            "severe_precision_pct": 39.130434782608695
+          },
+          "station_persistence": {
+            "mae": 23.088113700165994,
+            "rmse": 32.223030593900674,
+            "bias": -2.876871892158531,
+            "exact_category_pct": 48.484848484848484,
+            "severe_hits": 2,
+            "severe_days": 12,
+            "severe_false_alarms": 9,
+            "severe_recall_pct": 16.666666666666668,
+            "severe_precision_pct": 18.181818181818183
+          },
+          "station_history_lgbm": {
+            "mae": 23.219469636405798,
+            "rmse": 33.14908115716337,
+            "bias": 4.86366873420132,
+            "exact_category_pct": 59.09090909090909,
+            "severe_hits": 5,
+            "severe_days": 12,
+            "severe_false_alarms": 8,
+            "severe_recall_pct": 41.666666666666664,
+            "severe_precision_pct": 38.46153846153846
+          },
+          "station_gfs_lgbm": {
+            "mae": 22.884685149185476,
+            "rmse": 31.705243212431288,
+            "bias": 5.03548160431617,
+            "exact_category_pct": 52.27272727272727,
+            "severe_hits": 5,
+            "severe_days": 12,
+            "severe_false_alarms": 10,
+            "severe_recall_pct": 41.666666666666664,
+            "severe_precision_pct": 33.333333333333336
+          },
+          "training_eligible_stations": 2,
+          "distinct_targets_by_month": {
+            "2025-10": 29,
+            "2025-11": 28,
+            "2025-12": 23,
+            "2026-01": 20,
+            "2026-02": 22
+          }
+        },
+        "Gujranwala": {
+          "station_days": 115,
+          "dates": 115,
+          "stations": 1,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-26",
+          "station_month_median": {
+            "mae": 95.81597531004574,
+            "rmse": 109.55282805763856,
+            "bias": -92.63241379699464,
+            "exact_category_pct": 17.391304347826086,
+            "severe_hits": 0,
+            "severe_days": 94,
+            "severe_false_alarms": 0,
+            "severe_recall_pct": 0.0,
+            "severe_precision_pct": null
+          },
+          "station_persistence": {
+            "mae": 60.03233552791298,
+            "rmse": 72.99928341621839,
+            "bias": 0.6571845428143309,
+            "exact_category_pct": 37.391304347826086,
+            "severe_hits": 79,
+            "severe_days": 94,
+            "severe_false_alarms": 14,
+            "severe_recall_pct": 84.04255319148936,
+            "severe_precision_pct": 84.94623655913979
+          },
+          "station_history_lgbm": {
+            "mae": 61.10830947221306,
+            "rmse": 78.6869063554256,
+            "bias": -11.20142395206487,
+            "exact_category_pct": 54.78260869565217,
+            "severe_hits": 78,
+            "severe_days": 94,
+            "severe_false_alarms": 12,
+            "severe_recall_pct": 82.97872340425532,
+            "severe_precision_pct": 86.66666666666667
+          },
+          "station_gfs_lgbm": {
+            "mae": 56.445749442314096,
+            "rmse": 70.5369073442062,
+            "bias": -23.127773627068144,
+            "exact_category_pct": 48.69565217391305,
+            "severe_hits": 74,
+            "severe_days": 94,
+            "severe_false_alarms": 12,
+            "severe_recall_pct": 78.72340425531915,
+            "severe_precision_pct": 86.04651162790698
+          },
+          "training_eligible_stations": 1,
+          "distinct_targets_by_month": {
+            "2025-10": 20,
+            "2025-11": 27,
+            "2025-12": 26,
+            "2026-01": 18,
+            "2026-02": 24
+          }
+        },
+        "Multan": {
+          "station_days": 118,
+          "dates": 118,
+          "stations": 1,
+          "cities": 1,
+          "first_target": "2025-10-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 34.02597339817983,
+            "rmse": 43.743962128693916,
+            "bias": 12.17735038316731,
+            "exact_category_pct": 68.64406779661016,
+            "severe_hits": 22,
+            "severe_days": 36,
+            "severe_false_alarms": 4,
+            "severe_recall_pct": 61.111111111111114,
+            "severe_precision_pct": 84.61538461538461
+          },
+          "station_persistence": {
+            "mae": 37.53581874353265,
+            "rmse": 47.46968460784648,
+            "bias": -0.8198503446374142,
+            "exact_category_pct": 52.54237288135594,
+            "severe_hits": 26,
+            "severe_days": 36,
+            "severe_false_alarms": 13,
+            "severe_recall_pct": 72.22222222222223,
+            "severe_precision_pct": 66.66666666666667
+          },
+          "station_history_lgbm": {
+            "mae": 37.57772479894764,
+            "rmse": 51.50869678576027,
+            "bias": 12.43463760725332,
+            "exact_category_pct": 58.47457627118644,
+            "severe_hits": 28,
+            "severe_days": 36,
+            "severe_false_alarms": 14,
+            "severe_recall_pct": 77.77777777777777,
+            "severe_precision_pct": 66.66666666666667
+          },
+          "station_gfs_lgbm": {
+            "mae": 35.75389642753556,
+            "rmse": 47.21498483488038,
+            "bias": 10.555829357817782,
+            "exact_category_pct": 58.47457627118644,
+            "severe_hits": 25,
+            "severe_days": 36,
+            "severe_false_alarms": 12,
+            "severe_recall_pct": 69.44444444444444,
+            "severe_precision_pct": 67.56756756756756
+          },
+          "training_eligible_stations": 1,
+          "distinct_targets_by_month": {
+            "2025-10": 26,
+            "2025-11": 26,
+            "2025-12": 19,
+            "2026-01": 19,
+            "2026-02": 28
+          }
+        },
+        "Sargodha": {
+          "station_days": 0,
+          "dates": 0,
+          "stations": 0,
+          "cities": 0,
+          "first_target": null,
+          "last_target": null,
+          "station_month_median": null,
+          "station_persistence": null,
+          "station_history_lgbm": null,
+          "station_gfs_lgbm": null,
+          "training_eligible_stations": 0,
+          "distinct_targets_by_month": {
+            "2025-10": 0,
+            "2025-11": 0,
+            "2025-12": 0,
+            "2026-01": 0,
+            "2026-02": 0
+          }
+        },
+        "Sialkot": {
+          "station_days": 0,
+          "dates": 0,
+          "stations": 0,
+          "cities": 0,
+          "first_target": null,
+          "last_target": null,
+          "station_month_median": null,
+          "station_persistence": null,
+          "station_history_lgbm": null,
+          "station_gfs_lgbm": null,
+          "training_eligible_stations": 0,
+          "distinct_targets_by_month": {
+            "2025-10": 0,
+            "2025-11": 0,
+            "2025-12": 0,
+            "2026-01": 0,
+            "2026-02": 0
+          }
+        }
+      },
+      "by_month": {
+        "2025-10": {
+          "station_days": 515,
+          "dates": 30,
+          "stations": 24,
+          "cities": 5,
+          "first_target": "2025-10-01",
+          "last_target": "2025-10-31",
+          "station_month_median": {
+            "mae": 59.88241974197713,
+            "rmse": 78.90885767865224,
+            "bias": -40.103976478757495,
+            "exact_category_pct": 35.728155339805824,
+            "severe_hits": 11,
+            "severe_days": 200,
+            "severe_false_alarms": 12,
+            "severe_recall_pct": 5.5,
+            "severe_precision_pct": 47.82608695652174
+          },
+          "station_persistence": {
+            "mae": 45.52421667404501,
+            "rmse": 55.37691266496695,
+            "bias": -27.219845167968078,
+            "exact_category_pct": 40.19417475728155,
+            "severe_hits": 107,
+            "severe_days": 200,
+            "severe_false_alarms": 8,
+            "severe_recall_pct": 53.5,
+            "severe_precision_pct": 93.04347826086956
+          },
+          "station_history_lgbm": {
+            "mae": 39.94008646665683,
+            "rmse": 51.25109171621138,
+            "bias": 0.04828544623771893,
+            "exact_category_pct": 58.252427184466015,
+            "severe_hits": 158,
+            "severe_days": 200,
+            "severe_false_alarms": 48,
+            "severe_recall_pct": 79.0,
+            "severe_precision_pct": 76.69902912621359
+          },
+          "station_gfs_lgbm": {
+            "mae": 40.959693089349706,
+            "rmse": 53.615428235904126,
+            "bias": -5.331421181650839,
+            "exact_category_pct": 60.38834951456311,
+            "severe_hits": 147,
+            "severe_days": 200,
+            "severe_false_alarms": 31,
+            "severe_recall_pct": 73.5,
+            "severe_precision_pct": 82.58426966292134
+          }
+        },
+        "2025-11": {
+          "station_days": 575,
+          "dates": 30,
+          "stations": 22,
+          "cities": 4,
+          "first_target": "2025-11-01",
+          "last_target": "2025-11-30",
+          "station_month_median": {
+            "mae": 87.44413018235068,
+            "rmse": 98.68330475750031,
+            "bias": -23.667205587646585,
+            "exact_category_pct": 25.043478260869566,
+            "severe_hits": 238,
+            "severe_days": 494,
+            "severe_false_alarms": 29,
+            "severe_recall_pct": 48.178137651821864,
+            "severe_precision_pct": 89.13857677902622
+          },
+          "station_persistence": {
+            "mae": 43.35540787295041,
+            "rmse": 59.40659074324757,
+            "bias": 10.840109395732558,
+            "exact_category_pct": 66.78260869565219,
+            "severe_hits": 450,
+            "severe_days": 494,
+            "severe_false_alarms": 51,
+            "severe_recall_pct": 91.09311740890688,
+            "severe_precision_pct": 89.82035928143712
+          },
+          "station_history_lgbm": {
+            "mae": 68.84513590238629,
+            "rmse": 99.28157319949646,
+            "bias": 40.002277648360206,
+            "exact_category_pct": 57.04347826086956,
+            "severe_hits": 486,
+            "severe_days": 494,
+            "severe_false_alarms": 53,
+            "severe_recall_pct": 98.38056680161944,
+            "severe_precision_pct": 90.16697588126159
+          },
+          "station_gfs_lgbm": {
+            "mae": 62.509222133297385,
+            "rmse": 82.08153105809569,
+            "bias": 30.925567470795023,
+            "exact_category_pct": 52.0,
+            "severe_hits": 483,
+            "severe_days": 494,
+            "severe_false_alarms": 54,
+            "severe_recall_pct": 97.77327935222672,
+            "severe_precision_pct": 89.94413407821229
+          }
+        },
+        "2025-12": {
+          "station_days": 491,
+          "dates": 31,
+          "stations": 22,
+          "cities": 4,
+          "first_target": "2025-12-01",
+          "last_target": "2025-12-31",
+          "station_month_median": {
+            "mae": 58.268797704811305,
+            "rmse": 78.13666093079576,
+            "bias": -42.21437373426586,
+            "exact_category_pct": 49.08350305498982,
+            "severe_hits": 223,
+            "severe_days": 387,
+            "severe_false_alarms": 46,
+            "severe_recall_pct": 57.622739018087856,
+            "severe_precision_pct": 82.8996282527881
+          },
+          "station_persistence": {
+            "mae": 38.820694494067865,
+            "rmse": 49.313936542149975,
+            "bias": 2.544195011277822,
+            "exact_category_pct": 63.543788187372705,
+            "severe_hits": 343,
+            "severe_days": 387,
+            "severe_false_alarms": 73,
+            "severe_recall_pct": 88.63049095607235,
+            "severe_precision_pct": 82.45192307692308
+          },
+          "station_history_lgbm": {
+            "mae": 42.67014079545431,
+            "rmse": 54.06634741589041,
+            "bias": -5.6491782730757665,
+            "exact_category_pct": 56.41547861507128,
+            "severe_hits": 314,
+            "severe_days": 387,
+            "severe_false_alarms": 66,
+            "severe_recall_pct": 81.13695090439276,
+            "severe_precision_pct": 82.63157894736842
+          },
+          "station_gfs_lgbm": {
+            "mae": 35.97551498029565,
+            "rmse": 47.175476188319585,
+            "bias": -7.196216690299275,
+            "exact_category_pct": 69.65376782077392,
+            "severe_hits": 361,
+            "severe_days": 387,
+            "severe_false_alarms": 68,
+            "severe_recall_pct": 93.28165374677003,
+            "severe_precision_pct": 84.14918414918415
+          }
+        },
+        "2026-01": {
+          "station_days": 484,
+          "dates": 31,
+          "stations": 19,
+          "cities": 4,
+          "first_target": "2026-01-01",
+          "last_target": "2026-01-31",
+          "station_month_median": {
+            "mae": 53.1129409768973,
+            "rmse": 68.17670729981549,
+            "bias": 0.9126699904103399,
+            "exact_category_pct": 40.49586776859504,
+            "severe_hits": 84,
+            "severe_days": 154,
+            "severe_false_alarms": 140,
+            "severe_recall_pct": 54.54545454545455,
+            "severe_precision_pct": 37.5
+          },
+          "station_persistence": {
+            "mae": 61.17830697744836,
+            "rmse": 79.22537150622523,
+            "bias": 12.572736776425598,
+            "exact_category_pct": 42.768595041322314,
+            "severe_hits": 77,
+            "severe_days": 154,
+            "severe_false_alarms": 126,
+            "severe_recall_pct": 50.0,
+            "severe_precision_pct": 37.93103448275862
+          },
+          "station_history_lgbm": {
+            "mae": 42.51039760114709,
+            "rmse": 55.54772453548486,
+            "bias": 0.24257676178110135,
+            "exact_category_pct": 56.611570247933884,
+            "severe_hits": 98,
+            "severe_days": 154,
+            "severe_false_alarms": 98,
+            "severe_recall_pct": 63.63636363636363,
+            "severe_precision_pct": 50.0
+          },
+          "station_gfs_lgbm": {
+            "mae": 44.090413901474555,
+            "rmse": 61.36534714613368,
+            "bias": -3.542081173969312,
+            "exact_category_pct": 54.54545454545454,
+            "severe_hits": 83,
+            "severe_days": 154,
+            "severe_false_alarms": 100,
+            "severe_recall_pct": 53.896103896103895,
+            "severe_precision_pct": 45.3551912568306
+          }
+        },
+        "2026-02": {
+          "station_days": 467,
+          "dates": 28,
+          "stations": 19,
+          "cities": 4,
+          "first_target": "2026-02-01",
+          "last_target": "2026-02-28",
+          "station_month_median": {
+            "mae": 38.48760315170881,
+            "rmse": 52.49169624405828,
+            "bias": -31.82613334834305,
+            "exact_category_pct": 48.394004282655246,
+            "severe_hits": 14,
+            "severe_days": 189,
+            "severe_false_alarms": 4,
+            "severe_recall_pct": 7.407407407407407,
+            "severe_precision_pct": 77.77777777777777
+          },
+          "station_persistence": {
+            "mae": 34.677509527211285,
+            "rmse": 44.678409116317575,
+            "bias": -8.489196797936673,
+            "exact_category_pct": 59.100642398286936,
+            "severe_hits": 95,
+            "severe_days": 189,
+            "severe_false_alarms": 53,
+            "severe_recall_pct": 50.264550264550266,
+            "severe_precision_pct": 64.1891891891892
+          },
+          "station_history_lgbm": {
+            "mae": 32.72495931986982,
+            "rmse": 44.552324064868436,
+            "bias": -26.105220996514635,
+            "exact_category_pct": 58.67237687366167,
+            "severe_hits": 33,
+            "severe_days": 189,
+            "severe_false_alarms": 7,
+            "severe_recall_pct": 17.46031746031746,
+            "severe_precision_pct": 82.5
+          },
+          "station_gfs_lgbm": {
+            "mae": 34.432670286107985,
+            "rmse": 45.534095360233756,
+            "bias": -23.726472424992128,
+            "exact_category_pct": 57.17344753747323,
+            "severe_hits": 54,
+            "severe_days": 189,
+            "severe_false_alarms": 26,
+            "severe_recall_pct": 28.571428571428573,
+            "severe_precision_pct": 67.5
+          }
+        }
+      },
+      "mae_difference_intervals": {
+        "station_gfs_lgbm_minus_station_persistence": {
+          "7": [
+            -8.363062546838261,
+            7.996462145743409
+          ],
+          "14": [
+            -9.062580568692686,
+            9.093855660601161
+          ],
+          "21": [
+            -9.21620918208573,
+            10.507745880678723
+          ]
+        },
+        "station_gfs_lgbm_minus_station_history_lgbm": {
+          "7": [
+            -7.4563263046201245,
+            2.5431007274511988
+          ],
+          "14": [
+            -7.550278880210676,
+            2.6870569728452183
+          ],
+          "21": [
+            -6.754834135994308,
+            2.5228731837130187
+          ]
+        },
+        "station_history_lgbm_minus_station_persistence": {
+          "7": [
+            -8.298190738660331,
+            13.703528501932752
+          ],
+          "14": [
+            -9.207313785851706,
+            15.145205953254477
+          ],
+          "21": [
+            -10.048426080266232,
+            15.631395289007166
+          ]
+        }
+      }
+    }
+  }
+}

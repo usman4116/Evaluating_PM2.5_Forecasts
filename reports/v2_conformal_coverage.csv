@@ -1,0 +1,4 @@
+horizon_days,n,q80_hw,test_cov80_pct,q90_hw,test_cov90_pct,epa_exact_acc_pct,epa_within1_acc_pct,pers_exact_acc_pct,pers_within1_acc_pct
+1,4420,24.09,83.33,31.76,92.56,65.61,97.9,60.25,95.41
+3,4420,26.7,83.24,35.79,92.49,63.26,97.08,54.37,93.17
+7,4420,28.65,82.6,37.5,92.42,60.97,95.63,51.45,91.52

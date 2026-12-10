@@ -1,0 +1,27 @@
+{
+  "phase": "Phase 1: Study Area Definition",
+  "province": "Punjab, Pakistan (ADM1 = PAK006)",
+  "total_punjab_cities_in_archive": 187,
+  "selected_city_count": 20,
+  "roadmap_15_cities": 15,
+  "addon_5_cities": 5,
+  "unique_era5_grid_cells_approx": 20,
+  "bounding_box": {
+    "north": 33.7709399998811,
+    "south": 28.4198699999006,
+    "west": 70.3034499998177,
+    "east": 74.5313399996413
+  },
+  "disambiguations": [
+    "Sahiwal mapped strictly to wb_geoname:PAK:1166548 (30.666N, 73.102E, pop 538,344) rather than Sargodha tehsil 1166547.",
+    "Sheikhupura matched to World Bank GeoNames spelling 'Shekhupura' (wb_geoname:PAK:1165221)."
+  ],
+  "coverage_summary": {
+    "min_valid_days_per_city": 2797,
+    "max_valid_days_per_city": 2797,
+    "date_min": "2018-10-01",
+    "date_max": "2026-08-30",
+    "calendar_gap_days_per_city": 94,
+    "missing_dates_note": "94 month-end dates are systematically absent in the World Bank source and are never imputed."
+  }
+}

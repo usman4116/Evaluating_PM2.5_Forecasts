@@ -1,0 +1,111 @@
+\section{Results}
+\subsection{The Ensemble Reproduces the Modeled Product}
+\tabref{tab:product} puts the original forecast in context before any comparison against sensors. The weighted GFS hybrid had lower RMSE than product persistence at all three leads, with reductions of 23.4\%, 28.2\%, and 25.4\%. The weather-free model is a stronger comparison. Its next-day RMSE was 19.68 \UG{}, compared with 17.94 \UG{} for the weighted hybrid. The one- and three-day paired differences remained below zero for 7-, 14-, and 21-day blocks. The seven-day inference depended on the block size and the default interval included zero. Most of the gain over the statistical-weather version was already present in the unweighted GFS hybrid. This comparison cannot isolate the effect of GFS calibration from the change in inputs and the resulting refit.
+
+\begin{table}[!t]
+\caption{Supporting Benchmark: Scores Against World Bank Estimates on the 20-City Panel}
+\label{tab:product}
+\centering\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabularx}{\columnwidth}{@{}Yrrr@{}}
+\toprule
+Model or comparison & 1 day & 3 days & 7 days\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Root-mean-square error (\UG{})}}\\
+\ProductScores
+\bottomrule
+\end{tabularx}
+\tnote{Each lead has 4,420 test city-days. Context means calendar and location. The final row gives 95\% paired intervals for the weighted hybrid minus the pollution-history baseline, in \UG{}.}
+\end{table}
+
+The original next-day exact category score was 65.6\% on this 20-city modeled panel, compared with 60.2\% for product persistence. At the severe threshold, however, the ensemble detected only 23 of 126 modeled severe cases at that lead. The reference in both statistics is the World Bank product. Neither number measures agreement with observations.
+
+\subsection{Test A: Ground Verification Changes the Conclusion}
+\subsubsection{Coverage and Like-for-Like Category Scores}
+Of 241,910 archived hour rows (reported with ``raw'' status), 201,328 passed the hourly checks, yielding 8,081 eligible station-days across 57 of the 73 candidate sites. At one day, 1,236 of 1,547 available city forecasts could be matched. Lahore and Rawalpindi each matched all 221 available next-day forecasts; Faisalabad matched 75 and had only one contributing site in this archive window. The median matched next-day city-day had two reporting stations. These differences mean the pooled result describes monitored cases, not all city-days in the region.
+
+Against the World Bank product, 71.1\% of those 1,236 forecasts were in the correct category \emph{for that reference}. Against the measured city mean, 38.6\% matched. The gap was 32.5 percentage points (descriptive 95\% paired interval: \NextAgreementCI{} percentage points). The corresponding gaps were 31.6 and 30.3 points at three and seven days; the direction was unchanged under the 7- and 21-day block checks. \tabref{tab:ground} and Fig.~\ref{fig:results}a begin with this same-case comparison, not a comparison of 65.6\% and 38.6\% from different samples.
+
+The category counts make the result tangible. Among the 1,236 next-day pairs, \BothReferences{} forecasts matched both references, \ModeledOnly{} matched only the modeled reference, \GroundOnly{} matched only the measured reference, and \NeitherReference{} matched neither. The two references themselves agreed on just 516 city-days. This pattern explains why one forecast can score differently under the two references; it does not by itself establish which reference better represents population exposure.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/forecast_evidence.pdf}
+\caption{Results for the two distinct research questions. (a) Exact category agreement of the frozen product forecasts against both references on the same matched city-days. (b) The station-trained weather model minus observed persistence, on separate smog-season station-days. Points are MAE differences and horizontal lines are 95\% paired block intervals; negative values favor the model. The panels do not share a test sample.}
+\label{fig:results}
+\end{figure*}
+
+\begin{table}[!t]
+\caption{Test A: Frozen Ensemble on Matched City-Days}
+\label{tab:ground}
+\centering\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabularx}{\columnwidth}{@{}Yrrr@{}}
+\toprule
+Measure & 1 day & 3 days & 7 days\\
+\midrule
+\GroundScores
+\bottomrule
+\end{tabularx}
+\tnote{Agreement is evaluated against both references. All concentration errors are against readings, in \UG{}. The lower block uses sites with valid means at both dates; its final row gives 95\% paired intervals for the ensemble minus observed persistence.}
+\end{table}
+
+\subsubsection{Concentration Error and the Last-Reading Baseline}
+On all matched next-day city-days, the forecast's MAE against ground readings was 28.67 \UG{} and mean signed error was \(+9.05\) \UG{}. Giving each city equal weight rather than weighting by its number of cases gives an MAE of 29.71 \UG{}. The same-day World Bank estimate itself had a higher RMSE against the measured mean than did the ensemble (39.33 versus 36.35 \UG{}); its category agreement with that mean was 41.7\%. This is a comparison with a contemporaneous product, not evidence of forecast skill against a measured-history baseline.
+
+On the common-station next-day cases, observed persistence instead had lower MAE than the ensemble (16.37 versus 29.14 \UG{}). The ensemble's RMSE was higher by 13.35 \UG{} (interval: \(+7.58\) to \(+19.67\) \UG{}). The same MAE ordering holds at the longer leads; the difference in seven-day RMSE is uncertain. Requiring all 24 hourly readings at each endpoint still favored observed persistence: on 731 next-day pairs its MAE was 13.65 \UG{} versus 33.47 \UG{} for the ensemble. The stricter screen changes the reporting sample as well as its completeness; it is not a correction for sensor bias.
+
+\subsubsection{Severe Measured City-Days}
+The ensemble detected 12 of 124 severe measured city-days at one day (9.7\% recall), missing 112 and producing five false alarms. The corresponding counts for all leads are in \tabref{tab:severe}. On the separate common-station next-day subset, observed persistence detected 89 of 122 severe cases with 36 false alarms; the ensemble detected 11 of those 122 with five false alarms. Thus persistence traded more false alarms for substantially fewer missed cases. Neither comparison was used to select a warning threshold.
+
+The next-day forecast range was compressed relative to the measured range (Fig.~\ref{fig:scatter}). Positive aggregate bias can coexist with underprediction of the highest measured values. Overall scores should therefore be accompanied by missed events and false alarms at the high end of the concentration range.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/ground_diagnostic.pdf}
+\caption{Same next-day city forecast plotted against each reference in Test A. Dotted lines mark 125.5 \UG{}; the dashed line represents perfect agreement. In the measured panel, points below the horizontal line and to the right of the vertical line are missed severe city-days.}
+\label{fig:scatter}
+\end{figure}
+
+\subsection{Test B: Direct Station Forecasting During a Held-Out Smog Season}
+\subsubsection{Sample Size and Concentration Error}
+The station record supplied 308,355 hourly rows in the training and test windows. After hourly checks 279,233 readings remained; the daily screens retained 11,150 station-days before the station-history requirement. The next-day test had 2,600 pairs spanning all 151 test dates across 25 sites. Lahore supplied 2,226 pairs (85.6\%); Faisalabad supplied one, and no site in Sargodha or Sialkot met the training-history requirement. The three-day set contains 2,561 pairs from 24 sites. The zero counts and sparse months in Fig.~\ref{fig:coverage}b are a coverage finding, not zero accuracy.
+
+\begin{table}[!t]
+\caption{Test B: Station Forecasting on October 2025--February 2026}
+\label{tab:season}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}Yrrr@{}}
+\toprule
+Measure & 1 day & 3 days & 7 days\\
+\midrule
+\StationScores
+\bottomrule
+\end{tabularx}
+\tnote{Each comparison uses the same station-days within a lead. The 95\% paired interval is for LightGBM with GFS minus observed persistence MAE (\UG{}). These station-level percentages do not share the Test A cases.}
+\end{table}
+
+At three days, adding archived GFS to the station-history model lowered MAE to 30.74 \UG{}, from 37.44 \UG{} for history alone and 37.17 \UG{} for observed persistence (\tabref{tab:season}). The latter reduction was 6.43 \UG{} (17.3\%). The paired intervals for the differences from the history-only model and persistence were \([-13.75,-0.77]\) and \([-11.56,-2.71]\) \UG{}, respectively. Both excluded zero with 7- and 21-day blocks as well. Because the two LightGBM variants use the same targets, fitting settings, and cases, the history-only variant helps isolate the contribution of adding forecast weather within this test design.
+
+The three-day weather model also had lower MAE than persistence when the four cities with eligible cases received equal weight (28.74 versus 34.42 \UG{}). This sensitivity check does not give the smaller samples the precision of Lahore's sample or provide any evidence about the three unrepresented cities.
+
+The next-day result was different. The weather model had 22.72 \UG{} MAE versus 23.43 \UG{} for persistence, but the interval for this primary comparison included zero. The seven-day improvement in MAE was also uncertain, and the weather model had higher seven-day RMSE than persistence (60.40 versus 58.86 \UG{}). These results do not support choosing a model purely on the highest category percentage or claiming that the new model improves all leads.
+
+\subsubsection{Category Agreement and Severe Cases}
+The next-day station weather model had 75.9\% exact agreement versus 74.0\% for persistence. It detected 29 additional severe station-days but produced 18 additional false alarms. At three days the weather model detected 1,214 of 1,438 severe station-days (84.4\% recall), versus 1,157 for observed persistence (80.5\%); it also made fewer false alarms (234 versus 270). The baseline itself detects many severe cases because severe readings are common and can persist across days. These scores concern archived winter station-days and should not be compared with severe city-day recall in Test A as if the two event populations were the same.
+
+\begin{table}[!t]
+\caption{Severe Case Counts by Evaluation and Lead}
+\label{tab:severe}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.55pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}rlrrrr@{}}
+\toprule
+Days & Forecast & Severe & Hits & Misses & False\\
+\midrule
+\SevereRows
+\bottomrule
+\end{tabular*}
+\tnote{Test A uses measured city means; Test B uses station readings. ``Severe'' is the number of observed cases at or above 125.5 \UG{}. ``False'' counts forecasts meeting the threshold when the measured value did not.}
+\end{table}

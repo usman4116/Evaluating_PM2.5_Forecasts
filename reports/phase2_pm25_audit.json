@@ -1,0 +1,205 @@
+{
+  "phase": "Phase 2: World Bank PM2.5 Extraction",
+  "source_zip": "/home/usmanfarhan/Documents/Codex/2026-11-10/x20-cross-border-knowledge-transfer-for-2/work/regional/raw/PM25_Middle_East_North_Africa_Afghanistan_Pakistan.zip",
+  "raw_archive_rows_scanned": 6005159,
+  "extracted_punjab_rows": 55940,
+  "cities_count": 20,
+  "date_min": "2018-10-01",
+  "date_max": "2026-08-30",
+  "quality_checks": {
+    "duplicate_city_date_keys": 0,
+    "negative_values": 0,
+    "missing_nan_values": 0,
+    "non_finite_values": 0,
+    "imputation_applied": false
+  },
+  "global_pm25_stats": {
+    "mean": 77.91,
+    "median": 69.51,
+    "min": 12.38,
+    "max": 377.03,
+    "p95": 152.56
+  },
+  "per_city_summary": [
+    {
+      "city": "Bahawalpur",
+      "count": 2797,
+      "mean": 80.46,
+      "median": 72.61,
+      "min": 20.47,
+      "max": 257.72,
+      "std": 38.05
+    },
+    {
+      "city": "Chiniot",
+      "count": 2797,
+      "mean": 47.78,
+      "median": 45.19,
+      "min": 12.38,
+      "max": 120.86,
+      "std": 21.76
+    },
+    {
+      "city": "Dera Ghazi Khan",
+      "count": 2797,
+      "mean": 79.01,
+      "median": 73.08,
+      "min": 16.97,
+      "max": 197.67,
+      "std": 33.97
+    },
+    {
+      "city": "Faisalabad",
+      "count": 2797,
+      "mean": 91.55,
+      "median": 87.91,
+      "min": 28.35,
+      "max": 235.1,
+      "std": 34.86
+    },
+    {
+      "city": "Gujranwala",
+      "count": 2797,
+      "mean": 94.96,
+      "median": 90.43,
+      "min": 34.33,
+      "max": 247.45,
+      "std": 36.17
+    },
+    {
+      "city": "Gujrat",
+      "count": 2797,
+      "mean": 60.65,
+      "median": 58.43,
+      "min": 23.04,
+      "max": 148.71,
+      "std": 21.48
+    },
+    {
+      "city": "Hafizabad",
+      "count": 2797,
+      "mean": 76.96,
+      "median": 72.99,
+      "min": 30.83,
+      "max": 179.4,
+      "std": 27.78
+    },
+    {
+      "city": "Jhang Sadr",
+      "count": 2797,
+      "mean": 71.17,
+      "median": 67.3,
+      "min": 19.69,
+      "max": 175.0,
+      "std": 28.95
+    },
+    {
+      "city": "Jhelum",
+      "count": 2797,
+      "mean": 56.66,
+      "median": 54.72,
+      "min": 23.03,
+      "max": 141.32,
+      "std": 20.14
+    },
+    {
+      "city": "Kasur",
+      "count": 2797,
+      "mean": 74.48,
+      "median": 71.79,
+      "min": 26.45,
+      "max": 162.54,
+      "std": 28.0
+    },
+    {
+      "city": "Lahore",
+      "count": 2797,
+      "mean": 91.74,
+      "median": 89.07,
+      "min": 30.04,
+      "max": 220.97,
+      "std": 34.83
+    },
+    {
+      "city": "Multan",
+      "count": 2797,
+      "mean": 125.2,
+      "median": 111.45,
+      "min": 17.0,
+      "max": 377.03,
+      "std": 66.58
+    },
+    {
+      "city": "Okara",
+      "count": 2797,
+      "mean": 58.56,
+      "median": 55.31,
+      "min": 16.67,
+      "max": 136.49,
+      "std": 24.79
+    },
+    {
+      "city": "Rahim Yar Khan",
+      "count": 2797,
+      "mean": 124.05,
+      "median": 114.89,
+      "min": 23.71,
+      "max": 308.28,
+      "std": 54.92
+    },
+    {
+      "city": "Rawalpindi",
+      "count": 2797,
+      "mean": 46.25,
+      "median": 44.64,
+      "min": 17.85,
+      "max": 118.99,
+      "std": 17.61
+    },
+    {
+      "city": "Sahiwal",
+      "count": 2797,
+      "mean": 66.94,
+      "median": 64.07,
+      "min": 19.8,
+      "max": 164.34,
+      "std": 26.41
+    },
+    {
+      "city": "Sargodha",
+      "count": 2797,
+      "mean": 96.73,
+      "median": 93.18,
+      "min": 37.57,
+      "max": 237.54,
+      "std": 33.55
+    },
+    {
+      "city": "Sheikhupura",
+      "count": 2797,
+      "mean": 91.72,
+      "median": 88.61,
+      "min": 30.5,
+      "max": 221.45,
+      "std": 34.24
+    },
+    {
+      "city": "Sialkot",
+      "count": 2797,
+      "mean": 76.71,
+      "median": 73.6,
+      "min": 24.53,
+      "max": 192.44,
+      "std": 28.04
+    },
+    {
+      "city": "Wah Cantt",
+      "count": 2797,
+      "mean": 46.68,
+      "median": 44.36,
+      "min": 20.56,
+      "max": 111.44,
+      "std": 14.48
+    }
+  ]
+}

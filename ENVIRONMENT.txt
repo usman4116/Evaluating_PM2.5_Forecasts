@@ -1,0 +1,18 @@
+Observed direct dependency versions in the original analysis environment
+Python 3.12.16
+
+pandas==3.1.2
+numpy==2.5.5
+requests==2.34.2
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+torch==2.15.0+cpu
+plotly==7.2.0
+streamlit==1.68.0
+pyarrow==26.0.1
+matplotlib==3.11.2
+threadpoolctl==3.8.0
+
+This records versions, not a cross-platform installation lockfile.

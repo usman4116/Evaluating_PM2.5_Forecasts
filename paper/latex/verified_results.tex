@@ -1,0 +1,78 @@
+% Rebuild with paper/make_tables.py. No manual edits.
+\newcommand{\CityCoverageRows}{%
+Lahore & 37 & 221 & 221 & 20 & 2,226 \\
+Faisalabad & 1 & 221 & 75 & 1 & 1 \\
+Rawalpindi & 7 & 221 & 221 & 2 & 139 \\
+Gujranwala & 2 & 221 & 185 & 1 & 117 \\
+Multan & 4 & 221 & 216 & 1 & 117 \\
+Sargodha & 2 & 221 & 107 & 0 & 0 \\
+Sialkot & 4 & 221 & 211 & 0 & 0 \\
+\midrule
+Total & 57 & 1,547 & 1,236 & 25 & 2,600 \\
+}
+\newcommand{\SplitRows}{%
+Product training & 42,580 & 42,580 & 42,560 \\
+Product validation & 6,720 & 6,720 & 6,700 \\
+Product test & 4,420 & 4,420 & 4,420 \\
+\midrule
+Station training & 5,965 & 5,801 & 5,632 \\
+Station test & 2,600 & 2,561 & 2,532 \\
+}
+\newcommand{\ProductScores}{%
+City-month climatology & 29.50 & 29.55 & 29.55 \\
+Product persistence & 23.43 & 27.57 & 28.58 \\
+Pollution history + context & 19.68 & 21.73 & 22.29 \\
+Statistical weather & 19.37 & 21.41 & 22.04 \\
+GFS hybrid, unweighted & 18.12 & 19.94 & 21.36 \\
+GFS hybrid, weighted & 17.94 & 19.80 & 21.31 \\
+\midrule
+Weighted GFS MAE & 14.15 & 15.73 & 17.01 \\
+RMSE gain vs. persistence & 23.4\% & 28.2\% & 25.4\% \\
+RMSE diff. vs. history & $[-2.71,-1.21]$ & $[-3.24,-1.13]$ & $[-2.00,+0.11]$ \\
+}
+\newcommand{\GroundScores}{%
+Matched city-days & 1,236 & 1,239 & 1,241 \\
+Modeled agreement & 71.1\% & 69.7\% & 66.7\% \\
+Measured agreement & 38.6\% & 38.1\% & 36.4\% \\
+Gap (percentage points) & 32.5 & 31.6 & 30.3 \\
+Ensemble MAE & 28.67 & 29.08 & 30.51 \\
+Ensemble RMSE & 36.35 & 36.40 & 38.68 \\
+Same-day product RMSE & 39.33 & 39.63 & 39.73 \\
+\midrule
+Common-station city-days & 1,187 & 1,162 & 1,147 \\
+Ensemble MAE & 29.14 & 29.08 & 31.11 \\
+Observed persistence MAE & 16.37 & 21.20 & 24.96 \\
+RMSE diff. vs. persistence & $[+7.58,+19.67]$ & $[+0.47,+12.01]$ & $[-6.30,+9.66]$ \\
+}
+\newcommand{\StationScores}{%
+Matched station-days & 2,600 & 2,561 & 2,532 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Mean absolute error (\UG{})}} \\
+Station-month median & 60.91 & 61.19 & 60.59 \\
+Observed persistence & 23.43 & 37.17 & 44.72 \\
+LightGBM: history & 23.50 & 37.44 & 46.19 \\
+LightGBM: history and GFS & 22.72 & 30.74 & 44.28 \\
+MAE difference interval & $[-3.32,+1.99]$ & $[-11.56,-2.71]$ & $[-9.06,+9.09]$ \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Exact category agreement}} \\
+Observed persistence & 74.0\% & 61.6\% & 54.7\% \\
+LightGBM: history and GFS & 75.9\% & 67.2\% & 58.6\% \\
+}
+\newcommand{\SevereRows}{%
+1 & A: frozen ensemble & 124 & 12 & 112 & 5 \\
+ & B: observed persistence & 1,463 & 1,284 & 179 & 173 \\
+ & B: LightGBM with GFS & 1,463 & 1,313 & 150 & 191 \\
+\addlinespace
+3 & A: frozen ensemble & 122 & 13 & 109 & 5 \\
+ & B: observed persistence & 1,438 & 1,157 & 281 & 270 \\
+ & B: LightGBM with GFS & 1,438 & 1,214 & 224 & 234 \\
+\addlinespace
+7 & A: frozen ensemble & 119 & 2 & 117 & 0 \\
+ & B: observed persistence & 1,424 & 1,072 & 352 & 311 \\
+ & B: LightGBM with GFS & 1,424 & 1,128 & 296 & 279 \\
+}
+\newcommand{\NextAgreementCI}{$[+24.8,+40.2]$}
+\newcommand{\BothReferences}{361}
+\newcommand{\ModeledOnly}{518}
+\newcommand{\GroundOnly}{116}
+\newcommand{\NeitherReference}{241}

@@ -1,0 +1,8 @@
+{
+  "LinearRegression": 0.2467,
+  "RandomForest": 0.4281,
+  "XGBoost": 0.1395,
+  "LightGBM": 0.0,
+  "LSTM": 0.0089,
+  "GRU": 0.1768
+}

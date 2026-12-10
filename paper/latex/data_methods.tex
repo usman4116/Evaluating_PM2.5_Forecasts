@@ -1,0 +1,123 @@
+\section{Study Area and Data}
+\label{sec:data}
+\subsection{City Panel and Modeled Concentrations}
+The product benchmark uses 20 selected cities in Punjab, Pakistan (Fig.~\ref{fig:coverage}a). The study catalog identifies the cities using the World Bank Punjab administrative code PAK006 and GeoNames location identifiers. It is not a probability sample of Punjab. The ground audit covers the seven cities with the largest populations in that catalog: Lahore, Faisalabad, Rawalpindi, Gujranwala, Multan, Sargodha, and Sialkot. This choice did not use forecast performance or the number of available monitor days.
+
+The World Bank product supplied 55,940 daily \PM{} estimates across the 20 cities from October 1, 2018, to August 30, 2026 \cite{wbdataset,blankespoor}. The estimates draw on satellite, monitoring, meteorological, emissions, and geographic information. We refer to them as the \emph{modeled product}, not as measurements. Each city has 94 missing month-end entries. We retain missing days on the calendar and do not interpolate targets. In the original ensemble a forecast row requires the product value on both the reference and target dates; an individual lag may still be missing.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/study_coverage.pdf}
+\caption{Study geography and Test B coverage. (a) Coordinates of the 20 city centers used in the product benchmark. The labeled cities were candidates for ground evaluation; markers do not represent administrative boundaries. (b) Number of target dates per month with at least one evaluated next-day station forecast in Test B. A positive count does not mean all stations in the city reported that day.}
+\label{fig:coverage}
+\end{figure*}
+
+\subsection{Weather Inputs}
+Historical weather came from hourly ERA5 reanalysis via Open-Meteo \cite{hersbach,omera}. We aggregated to Asia/Karachi calendar days (five hours ahead of Coordinated Universal Time). The ten daily variables are mean temperature, relative humidity, mean wind speed, mean sea-level pressure, accumulated precipitation, diurnal temperature range, two horizontal wind components, mean shortwave radiation, and dewpoint depression. The historical weather panel contains 58,140 complete city-days.
+
+Target-day weather came from Open-Meteo's Global Forecast System (GFS) Previous Runs archive. The saved extract contains 18,840 city-days from February 1, 2024, through August 30, 2026 \cite{om}. For each hourly valid time we use the archived value at a nominal offset of 24, 72, or 168 hours, then aggregate the hours to the local target day. The hours in one daily aggregate can come from different forecast cycles. The offsets establish a retrospective lead convention; they do not establish when a full daily weather vector would have been available to an operator. No fitted candidate uses realized target-day ERA5 as a direct pollution predictor.
+
+\subsection{Ground Measurements and Quality Screens}
+Ground readings were obtained from the Pakistan Air Quality Initiative (PAQI) AirVisual community network through Hawanama \cite{hawanama}. The candidate roster required a matching city in the Pakistan/Punjab catalog, valid coordinates, and a distance of at most 15 km from the city coordinate. The distance rule separates nearby sensors from more distant ones; it does not define a city boundary or a population-weighted exposure area. Other providers, stations identified as test devices, reported air quality index values, and gridded forecasts were not used as ground observations.
+
+The archive reports the end of each hour. We assign the reading to the local day when the hour began, so a reading ending at midnight belongs to the preceding day. We retain finite concentrations between 0 and 2,000 \UG{} at exact hourly timestamps with quality status ``OK'' or ``raw.'' Identical records for one station-hour are counted once; conflicting values for that hour are excluded. A station-day requires at least 18 distinct retained hours. None of the missing hours or days is imputed.
+
+Test A averages the valid hours within each station-day and then averages the station means for each city-day with equal station weights. This prevents a station with more valid hours from receiving more weight after the completeness screen. Test B retains each station as a separate unit and also requires at least three valid hours in each six-hour block and two distinct concentration values within the day. These extra rules reduce incomplete diurnal coverage and exclude flat days. These are quality screens, not a guarantee of sensor calibration or regulatory equivalence. \tabref{tab:coverage} shows how the two screens and evaluation designs lead to different coverage.
+
+\begin{table}[!t]
+\caption{Next-Day Coverage by City for Both Ground Evaluations}
+\label{tab:coverage}
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Test A: city forecasts} & \multicolumn{2}{c}{Test B: stations}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+City & Sites & Available & Matched & Sites & Pairs\\
+\midrule
+\CityCoverageRows
+\bottomrule
+\end{tabular*}
+\tnote{Test A sites supplied at least one eligible daily mean in the observation window, not necessarily on every forecast date. Test B sites supplied at least one matched next-day pair. ``Pairs'' are station-days, not city-days.}
+\end{table}
+
+\section{Forecasting and Evaluation Methods}
+\label{sec:methods}
+\subsection{Forecast Dates and Eligible Cases}
+Let \(t\) be the reference date, the last complete day allowed in the observation history. A lead of \(h\) days predicts the concentration on target date \(t+h\), where \(h\in\{1,3,7\}\). A case is identified by lead, target date, and either city (product benchmark and Test A) or station (Test B). At a given lead each comparison uses the same cases for all models it compares. Counts can differ across leads.
+
+The product model uses reference dates from October 1, 2018, to December 24, 2024, for fitting, January 1 to December 24, 2025, for validation, and January 1 to August 23, 2026, for testing. The last seven reference dates of each December boundary are omitted so that labels at the longest lead do not cross into the next split. Test targets begin on January 2, 4, and 8, and end on August 24, 26, and 30 at the respective leads. Validation selects the ensemble and weather regime. No test target or station data fit or select the product ensemble.
+
+Test B uses a split by \emph{target date}. The training target window is October 1, 2024, to September 30, 2025. The test target window is October 1, 2025, to February 28, 2026, a complete 151-day October--February smog-season calendar as used in the local literature \cite{smogmonths}. Calendar coverage does not imply complete station coverage. \tabref{tab:splits} reports the actual eligible sample sizes.
+
+\begin{table}[!t]
+\caption{Eligible Forecasting Cases by Split and Lead}
+\label{tab:splits}
+\centering\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Split & 1 day & 3 days & 7 days\\
+\midrule
+\SplitRows
+\bottomrule
+\end{tabular*}
+\tnote{Product counts refer to all 20 cities. Test A is a matched subset of the product test rows. Test B station rows must have usable measurements at both dates.}
+\end{table}
+
+\subsection{Original Ensemble and Product Baselines}
+\noindent\textit{Target-day weather.}
+The ensemble compares three weather regimes: (i) a local statistical weather forecast, (ii) a hybrid using calibrated GFS when available and the local forecast otherwise, and (iii) the same hybrid with fourfold training weight on GFS-covered rows. The statistical models predict target-day weather from historical ERA5 and calendar features. For the five core variables (temperature, humidity, wind speed, pressure, and precipitation), the selected learner had the lowest validation mean absolute error for that variable and lead. The five additional variables used LightGBM at every lead. Weather predictions for pollution-model fitting come from held-out year blocks with a seven-day buffer; this is out-of-block, not rolling-origin within the training period. Statistical weather predictions for validation and testing come from models fitted on the full training period.
+
+GFS calibration is fitted separately for each variable and lead using only the GFS--ERA5 overlap in the training period. A ridge fit with penalty 10 estimates the slope, which is clipped to \([0.5,1.8]\). The intercept is reset to the mean of ERA5 minus scaled GFS on the overlap. Humidity is constrained to 0--100\%, wind speed to nonnegative values, and precipitation is left unscaled with a lower bound of zero. This correction aligns the weather inputs to ERA5; it is not a calibration of surface \PM{}.
+
+\noindent\textit{Predicting the modeled concentration.}
+The pollution learners share 61 features: 18 from World Bank pollution history, 15 from past weather, 17 from target-day weather, and 11 from location and calendar. History features include lagged values, rolling summaries, and recent changes. Weather features include the ten target-day variables, five forecast-minus-reference differences, an indicator for at least 2 mm of forecast precipitation, and a ratio of forecast diurnal temperature range to wind speed plus 0.5. The ratio is a model input, not a direct observation of stagnation.
+
+The ensemble combines one ridge regression, one random forest, two XGBoost models, and three LightGBM models \cite{xgboost,lightgbm}. XGBoost uses squared error with either the original target or \(\log(1+y)\). LightGBM tests the same two forms plus a Huber loss on the original target. Ridge uses the log-transformed target. For log predictions, we first apply the inverse transformation, then multiply by the training average of the exponentiated log residuals. We clip the residuals to \([-3,3]\), use the fitting weights when applicable, and bound the multiplier to \([0.90,1.35]\). This is a smearing-inspired adjustment \cite{duan}. Predictions are bounded below by zero. Ridge and random forest use training medians for missing features; the boosting models handle missing features internally.
+
+The blend is fitted separately for each lead and regime. Let \(\mathbf{P}\) contain the seven component forecasts on the validation rows and \(\mathbf{y}\) their reference concentrations. The weights minimize
+\begin{equation}
+\begin{aligned}
+ &\frac{1}{n_{\mathrm{val}}}\|\mathbf{y}-\mathbf{P}\mathbf{w}\|_2^2
+ +2\|\mathbf{w}-\mathbf{1}/7\|_2^2,\\
+ &\text{subject to}\quad w_j\geq 0,\quad \sum_j w_j=1.
+\end{aligned}
+\label{eq:blend}
+\end{equation}
+The second term discourages overconcentration on one learner. The weighted hybrid was selected at all three leads by validation root-mean-square error (RMSE). We use its saved test forecasts without refitting in Test A.
+
+The product baselines are \emph{product persistence}, which reuses the reference-day World Bank value; a city-month climatology, the mean for that city and target month using dated estimates through December 24, 2024; and a nonlinear histogram gradient-boosting model using the same pollution history, location, and calendar features but no weather. The last baseline is fitted separately at each lead. It tests whether the weather-enabled ensemble improves on a model that can already learn the recent trajectory and seasonal pattern, but does not isolate the effect of weather from differences in model form.
+
+\subsection{Test A: Match the Forecast and Change Only the Reference}
+For each lead we match the frozen product forecasts in the seven cities by city and target date to a ground-measured city mean. The archived station window runs from January 1 to August 30, 2026, inclusive. We retain the World Bank's date label as supplied for the modeled reference. A match needs at least one eligible target-day station mean. We score the same forecast twice: against the World Bank estimate and against the measured city mean. Changing both the reference and the case set would invalidate this paired comparison. We also compare the same-day World Bank estimate itself with the measured mean to characterize reference disagreement; it is not an advance forecast for that target.
+
+The measured-history baseline is \emph{observed persistence}. For a reference and target date, we intersect the eligible station sets and recompute both daily means using only those common sites. The baseline uses their observed reference-day mean; all forecasts in this subcomparison are scored against their observed target-day mean. Cases without a common station are not scored in this subcomparison. This procedure avoids comparing different sensors within a case. However, the subset is selected with hindsight about which sites reported on the target date, so it is a retrospective benchmark rather than a simulation of a live station-selection rule. We repeat it with a stricter 24-hour completeness requirement.
+
+\subsection{Test B: Train and Evaluate on Station Measurements}
+The station roster starts from the same seven-city candidate list. A site qualifies only with 60 or more screened training days. The site criterion does not use test performance or coverage. A training or test pair needs valid measurements at both \(t\) and \(t+h\) at the same site. During testing, a past measurement in the holdout may be used as a lag in a later forecast, but no test target changes the fitted model, settings, or evaluation threshold.
+
+For each lead the pooled LightGBM model estimates the change between the two dates using an absolute-error objective. If \(z_{s,t}\) is the measured concentration at station \(s\) on the reference date, the prediction is
+\begin{equation}
+\widehat{z}_{s,t+h} = \max\{0,\ z_{s,t}+\widehat{\Delta z}_{s,t,h}\}.
+\label{eq:station}
+\end{equation}
+The models learn jointly across the eligible sites; they are not separate fits per station.
+
+The history-only variant uses the current concentration and lags of 1, 2, 3, 7, and 14 calendar days, means and observation counts over the trailing 3, 7, and 14 days, the latest one-day change, station coordinates, and cyclic annual and weekday encodings of the target date. Rolling means require 2, 4, and 7 valid values, respectively; missing history stays missing. The weather variant adds the ten raw archived GFS variables matched by city, target date, and lead; it does not use the product ensemble's calibrated weather or any World Bank pollution values. Each variant uses 350 trees, at most 15 leaves per tree, learning rate 0.035, at least 40 training cases per leaf, and an \(L_2\) penalty of 10. There is no holdout tuning or early stopping.
+
+The baselines are observed station persistence \(z_{s,t}\) and a station-by-target-month median computed from the training data. If fewer than ten training days exist for that station and month, the overall station training median is used. All four variants use identical scored station-days within each lead.
+
+\subsection{Metrics and Uncertainty}
+For an error \(e_i=\widehat{y}_i-y_i\) on \(n\) matched cases, the concentration metrics are
+\begin{equation}
+\begin{aligned}
+\mathrm{MAE} &= n^{-1}\textstyle\sum_i |e_i|,\\
+\mathrm{RMSE}&= \sqrt{n^{-1}\textstyle\sum_i e_i^2},\\
+\mathrm{bias}&= n^{-1}\textstyle\sum_i e_i .
+\end{aligned}
+\end{equation}
+Mean absolute error (MAE) measures the typical size of the miss, RMSE places more weight on large misses, and positive bias means overprediction on average. The calculations pool eligible city- or station-days, giving each case equal weight. Where stated, an equal-city check first computes MAE in each city with cases and then averages those MAEs. RMSE is the main comparison in the product benchmark; the primary Test B comparison uses next-day MAE against observed persistence. Three- and seven-day comparisons are secondary.
+
+Exact category agreement is the percentage of forecasts and reference values in the same \PM{} concentration band, not a measure of the magnitude of concentration error. We truncate to tenths and apply the 2024 U.S. Environmental Protection Agency concentration boundaries (lower edges 9.1, 35.5, 55.5, 125.5, and 225.5 \UG{}) \cite{epa}. The severe indicator means a concentration of at least 125.5 \UG{} (Very Unhealthy or worse). A \emph{hit} requires both forecast and reference to meet that threshold; a \emph{miss} has a severe reference only; a \emph{false alarm} has a severe forecast only. Recall is hits divided by measured severe cases. These are research concentration categories, not an operational alert policy for Punjab.
+
+For paired comparisons, 4,000 samples of consecutive 14-day blocks of target dates are drawn with replacement, keeping the observations from each date together across sites. Missing dates remain gaps on the calendar. Each sample is trimmed to the length of the original window; we recalculate the difference on its paired cases and take the 2.5th and 97.5th percentiles. This resamples the errors of the fixed models; it does not propagate model-fitting or measurement uncertainty. The product and common-station comparisons use RMSE differences; Test B uses MAE differences. A negative model-minus-baseline difference favors the model. We also apply the procedure to the paired modeled-minus-measured category agreement gap in Test A as a descriptive diagnostic. We assess 7- and 21-day block sensitivity for the product, category-gap, and station-season comparisons.

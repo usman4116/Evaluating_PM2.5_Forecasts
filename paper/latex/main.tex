@@ -1,0 +1,130 @@
+\documentclass{ieeeaccess}
+\usepackage{cite,amsmath,graphicx,booktabs,tabularx,array}
+\usepackage{etoolbox}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Evaluating PM2.5 Forecasts Against Modeled Estimates and Ground Measurements in Punjab, Pakistan},
+  pdfauthor={Usman Farhan and Hafiz M. Ahmad Arshad},
+  pdfsubject={Research manuscript prepared using the IEEE Access template}
+}
+
+% Draft formatting: omit assigned-publication fields; keep IEEE's two-column layout.
+\makeatletter
+\patchcmd{\@maketitle}{{\vss\doifont Digital Object Identifier\space\@doi\vss}\vspace*{7.4mm}\par}{}{}{\PackageError{punjab}{Unexpected IEEE Access template version}{}}
+\patchcmd{\@maketitle}{{\vss\tfootnotefont\@tfootnote\vss\vspace{7mm}}\par}{}{}{\PackageError{punjab}{Unexpected IEEE Access footnote layout}{}}
+\newcommand{\manuscriptfooter}{%
+  \def\@oddfoot{\raisebox{3pt}{\hbox to \textwidth{{\footervolfont RESEARCH MANUSCRIPT}\hfil{\footerpagefont\thepage}}}}%
+  \def\@evenfoot{\raisebox{3pt}{\hbox to \textwidth{{\footerpagefont\thepage}\hfil{\footervolfont RESEARCH MANUSCRIPT}}}}}
+\apptocmd{\ps@titlepage}{\manuscriptfooter}{}{}
+\apptocmd{\ps@headings}{\manuscriptfooter}{}{}
+\patchcmd{\thebibliography}{\addcontentsline}{\phantomsection\addcontentsline}{}{}
+\makeatother
+
+% Suppress the journal logos without changing the header dimensions.
+\let\templateheaderlogo\headerlogo
+\let\templateheaderlogoall\headerlogoall
+\renewcommand{\headerlogo}{\phantom{\templateheaderlogo}}
+\renewcommand{\headerlogoall}{\phantom{\templateheaderlogoall}}
+\pagestyle{headings}
+\newlength{\draftabstractwidth}
+\setlength{\draftabstractwidth}{\dimexpr\titlewidth-10pt\relax}
+\let\abstractwidth\draftabstractwidth
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\PM}{\ensuremath{\mathrm{PM}_{2.5}}}
+\newcommand{\UG}{\ensuremath{\mu\mathrm{g}\,\mathrm{m}^{-3}}}
+\newcommand{\tnote}[1]{\par\smallskip\parbox{\linewidth}{\footnotesize #1}}
+\newcommand{\tabref}[1]{Table~\ref{#1}}
+\input{verified_results.tex}
+
+\begin{document}
+\history{Research article manuscript}
+\headname{}
+\title{Evaluating PM$_{2.5}$ Forecasts Against Modeled Estimates and Ground Measurements in Punjab, Pakistan}
+\author{\uppercase{Usman Farhan} and \uppercase{Hafiz M. Ahmad Arshad}}
+% Add the confirmed affiliations, corresponding-author details, and both biographies before submission.
+\markboth{U. Farhan and H. M. A. Arshad: Evaluating PM$_{2.5}$ Forecasts in Punjab}{U. Farhan and H. M. A. Arshad: Evaluating PM$_{2.5}$ Forecasts in Punjab}
+
+\begin{abstract}
+In regions with sparse monitoring, fine particulate matter forecasts can be trained and evaluated against modeled concentrations. Whether good scores against those estimates carry over to ground measurements is an empirical question. We evaluated daily forecasts at one, three, and seven days in Punjab, Pakistan. Against the World Bank product, the ensemble reduced next-day root-mean-square error from 23.43 to 17.94 micrograms per cubic meter relative to reusing the previous day's estimate, on 4,420 cases across 20 cities. On the same 1,236 next-day forecasts matched to both references in seven cities, category agreement was 71.1\% with the modeled product but 38.6\% with community-sensor readings. The ensemble detected 12 of 124 severe measured city-days. In a separate station-trained experiment, we held out the October 2025 to February 2026 smog season. The station model using archived forecast weather achieved a three-day mean absolute error of 30.74 micrograms per cubic meter, compared with 37.17 for reusing the last reading. The 95\% paired interval for the model-minus-baseline difference was $-11.56$ to $-2.71$ micrograms per cubic meter. The one- and seven-day intervals included zero. Most station test cases came from Lahore. Neither experiment validates province-wide or real-time alerts.
+\end{abstract}
+\begin{keywords}
+Air pollution, forecast verification, ground monitoring, machine learning, particulate matter, Punjab.
+\end{keywords}
+\titlepgskip=-15pt
+\maketitle
+
+\section{Introduction}
+\PARstart{F}{ine} particulate matter (\PM{}) consists of particles with aerodynamic diameters of approximately 2.5~\(\mu\)m or less. In Punjab, Pakistan, high concentrations often occur during the cooler months, when stagnant weather limits dispersion and local and transported emissions continue to supply particles and their precursors \cite{majeed,smogmonths}. Forecasts could help anticipate these episodes, but a forecast must be evaluated against a reference that reflects its intended use.
+
+Daily modeled estimates offer a consistent city-level record where ground monitoring is uneven \cite{wbdataset,blankespoor}. A forecast that closely follows such a product may therefore be useful for predicting the product itself. It does not follow that the same forecast will closely match a ground station. Ground stations sample specific locations, and the World Bank product estimates concentrations across a different spatial footprint using several kinds of information. These references can disagree even when they have the same city and date labels.
+
+We ask two research questions:
+\begin{enumerate}
+\item \textbf{Reference dependence.} How much does the score change when the same World Bank-trained forecasts are evaluated against modeled concentrations and against measured concentrations on matched city-days?
+\item \textbf{Direct station forecasting.} Does a model trained on station measurements outperform a simple last-reading forecast during a separate smog season, and does adding archived forecast weather improve it relative to an otherwise identical history-only model?
+\end{enumerate}
+
+The first question is the main analysis. We establish how the ensemble performs against its training target in the full 20-city benchmark, then evaluate unchanged forecasts against both references in seven cities. The second question uses a new station-trained model and a different sample. It tests an alternative forecasting approach, not whether switching the training target alone caused a measured improvement. \tabref{tab:design} distinguishes these three evaluations. None tests forecasts issued live.
+
+\begin{table*}[!t]
+\caption{Which Model Is Tested Against Which Reference?}
+\label{tab:design}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{.17\textwidth}p{.21\textwidth}p{.25\textwidth}Y@{}}
+\toprule
+Evaluation & What the model learned & Verification reference & Test dates and unit of analysis\\
+\midrule
+20-city product benchmark & World Bank daily city estimates & World Bank estimates only & Jan.--Aug. 2026; 4,420 city-days per lead. Establishes skill against the modeled target.\\
+Test A: seven-city audit & Same fitted ensemble; no refitting on sensors & World Bank estimate and mean of eligible station readings on the same city-day & Jan.--Aug. 2026; 1,236 next-day city-days. Changes the reference, not the forecast.\\
+Test B: station forecast & Daily \PM{} changes at individual sites & Ground measurement at that same site & Oct. 2025--Feb. 2026; 2,600 next-day station-days. Tests a separate model against observed persistence.\\
+\bottomrule
+\end{tabularx}
+\tnote{The 20-city benchmark is the parent analysis for Test A, not another validation against measurements. Detailed date boundaries and sample sizes for all leads appear in Section~\ref{sec:methods}.}
+\end{table*}
+
+\section{Related Work}
+\subsection{Time-Series Forecasting in South Asia}
+Waseem \textit{et al.} \cite{waseem} compared statistical and recurrent models on hourly and daily air-quality data from multiple Pakistani cities. Qureshi \textit{et al.} \cite{qureshi} combined seasonal decomposition and ensembles for one-day forecasts in Pakistan. These studies motivate comparing against a model that accounts for predictable temporal structure, not only a last-value baseline. Rashid and Atif \cite{rashid} used mobile measurements to study one- and three-day forecasts in Lahore; Ranjan \textit{et al.} \cite{ranjan} evaluated a convolutional recurrent model at multiple leads in Delhi. Their study designs make multi-lead evaluation relevant here, but their scores do not furnish a same-target benchmark for Punjab.
+
+\subsection{Daily Estimation and Numerical Forecasting}
+Mhawish \textit{et al.} \cite{mhawish} combined satellite, meteorological, and land-use information to estimate daily concentrations across the Indo-Gangetic Plain. Haseeb \textit{et al.} \cite{haseeb} integrated satellite, weather, and station information in Lahore and noted that dependence on concurrent measurements limits standalone future forecasting. An estimate that uses observations from the target day answers a different question from a forecast issued before that day.
+
+Jena \textit{et al.} \cite{jena} and Yadav \textit{et al.} \cite{yadav} evaluated numerical air-quality forecasts against ground monitors in Delhi, highlighting lead-dependent bias and limitations in capturing some local peaks. Bi \textit{et al.} \cite{bi} combined machine learning with a numerical composition forecast; Campbell \textit{et al.} \cite{campbell} coupled numerical weather and chemical transport for operational air-quality prediction. The present study uses numerical \emph{weather} inputs, not forecasts of atmospheric composition or emissions. Its contribution is the design of the reference comparison and separate station benchmark, not a new learning algorithm or a claim of superiority to those systems.
+
+\subsection{Position of This Study}
+Regional forecast studies show what can be learned when measurements are available, and estimation studies show how to fill gaps in spatial coverage. A numerical comparison between the scores reported by those studies would not answer whether a good forecast of a modeled series is also a good forecast of ground readings. To answer that question, Test A keeps the predictions and cases fixed while changing the verification reference. Test B follows up with a controlled comparison of two station-trained models that differ only in their use of forecast weather, alongside a baseline that needs no weather or model fitting.
+
+\input{data_methods.tex}
+\input{results.tex}
+
+\section{Discussion}
+\subsection{What the Reference Comparison Establishes}
+Test A fixes the city, date, lead, and prediction, then changes the verification reference. The difference in scores is therefore not an artifact of comparing two sets of forecasts. The reference labels themselves often differ. The World Bank product may be a useful regional input, but agreement with it cannot be substituted for agreement with reporting monitors. The full 20-city score and the matched seven-city score against the \emph{same} product also differ because their case sets differ.
+
+The result does not establish that the modeled product is generally wrong. A city-scale estimate may smooth local peaks; conversely, a mean over a changing set of stations can overrepresent particular neighborhoods. Instrument response, humidity, siting, and missing hours may affect the station reference. We cannot allocate the disagreement among these mechanisms. The public station catalog did not provide independent collocation or instrument-calibration records for this analysis. Because ground data can enter the upstream World Bank product, independence of these particular stations from that product was not established.
+
+\subsection{Scope of the Station Result}
+Test B compares forecasts on the same station-days within each lead. It shows that using archived target-day weather with station history helped at three days in the evaluated season. It does not show a reliable improvement at every lead: the primary one-day mean absolute error comparison was inconclusive and the seven-day model had higher root-mean-square error than persistence. The aggregate score weights each available pair equally. With most records from Lahore and very sparse or absent coverage elsewhere, it is not a province-wide estimate. The sites in the test had usable training histories; neither experiment evaluated transfer to an unseen monitoring site or city.
+
+The October--February holdout covers one season, not year-to-year variation. Part of this window overlaps the dates of the seven-city audit, but no Test B holdout labels fit or tune the station models. The tests nevertheless have different targets, spatial units, samples, and models. Their category percentages cannot be read as a before-and-after improvement or as an estimate of the effect of station training alone.
+
+\subsection{What Is Needed Before Operational Use}
+The date split keeps test targets out of fitting, but it does not establish input availability at a fixed issue time. The product ensemble uses completed reference-day concentrations and reanalysis. The World Bank series was published retrospectively \cite{wbblog}, and even the initial release of ERA5 is generally about five days behind real time \cite{era5lag}. Both experiments rely on archived hourly weather offsets that can mix forecast cycles across a target day; the station archive may also include later revisions. Neither reconstructs exactly what an operator would have known at a specified hour.
+
+A prospective test should predeclare the issue clock and severe-event threshold, save the exact weather run and measurement versions available at issuance, and measure missed cases and false alarms alongside concentration error. It should cover another smog season and additional sites outside Lahore, preferably with independently quality-assured reference measurements. It should also report what happens when a station is missing or delayed on the reference day, since test scores here are conditional on usable inputs and outcomes. Until then these results support research and benchmarking, not public-health warning decisions.
+
+\section{Conclusion}
+For an unchanged set of next-day forecasts, exact category agreement was 71.1\% against the World Bank estimates and 38.6\% against ground-measured city means. The ensemble missed most severe measured city-days. A separate station-trained model with archived forecast weather achieved lower three-day error than observed persistence during one held-out smog season, but did not establish a clear one- or seven-day improvement. The priority is to verify the outcome that matters directly and to use observed persistence as a demanding local baseline. Broader monitoring coverage and a prospective fixed-issue evaluation are needed before drawing operational conclusions.
+
+\section*{Data and Code Availability}
+The research supplement contains the frozen product forecasts, public station response snapshots, city and station manifests, matched cases, model- and lead-level metrics, code to reproduce both ground analyses, the fitted station models, and an interactive dashboard of the saved results. The matched reference-gap diagnostic and manuscript tables are generated from the archived evaluations. The original product-ensemble training pipeline and full audit are preserved separately in the larger research package. World Bank estimates, reanalysis, archived weather forecasts, and PAQI measurements are available through their respective providers \cite{wbdataset,omera,om,hawanama}. The dashboard does not issue live forecasts.
+
+\section*{Acknowledgment}
+OpenAI ChatGPT \cite{chatgpt} assisted with drafting and language editing in the abstract and Sections I--VII, figure preparation, and implementation and verification of the station and matched-reference analyses.
+
+% Add the confirmed author biographies after the references for journal submission.
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\EOD
+\end{document}
