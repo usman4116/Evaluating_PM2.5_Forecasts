@@ -6,7 +6,7 @@
 
 | Item | What it contains |
 |---|---|
-| [Research paper (PDF)](output/pdf/punjab_pm25_final.pdf) | Expanded IEEE Access–style manuscript with two research questions, detailed methods, evidence tables, and limitations. |
+| [Research paper (PDF)](output/pdf/punjab_pm25_final.pdf) | Two-column IEEE conference–style manuscript in black-and-white format with two research questions, detailed methods, evidence tables, and limitations. |
 | [Editable paper (ZIP)](paper/punjab_pm25_editable_source.zip) · [Unpacked LaTeX](paper/latex/main.tex) | Matching LaTeX source, figures, bibliography, and required template files. |
 | [Streamlit dashboard](dashboard/app.py) | Explore the saved ground-monitor comparisons, errors, severe cases, and station coverage. |
 | [Raw data](data/raw/) · [Processed data](data/processed/) | Archived World Bank estimates, weather, ground-monitor readings, analysis data, and saved predictions. |

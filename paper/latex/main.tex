@@ -1,35 +1,13 @@
-\documentclass{ieeeaccess}
+\documentclass[conference]{IEEEtran}
 \usepackage{cite,amsmath,graphicx,booktabs,tabularx,array}
-\usepackage{etoolbox}
 \usepackage[hidelinks]{hyperref}
 \urlstyle{same}
 \hypersetup{
   pdftitle={Evaluating PM2.5 Forecasts Against Modeled Estimates and Ground Measurements in Punjab, Pakistan},
-  pdfauthor={Usman Farhan and Hafiz M. Ahmad Arshad},
-  pdfsubject={Research manuscript prepared using the IEEE Access template}
+  pdfauthor={Usman Farhan, Hafiz Muhammad Ahmad, and Muhammad Rumaan},
+  pdfsubject={Research manuscript formatted with IEEEtran conference style}
 }
 
-% Draft formatting: omit assigned-publication fields; keep IEEE's two-column layout.
-\makeatletter
-\patchcmd{\@maketitle}{{\vss\doifont Digital Object Identifier\space\@doi\vss}\vspace*{7.4mm}\par}{}{}{\PackageError{punjab}{Unexpected IEEE Access template version}{}}
-\patchcmd{\@maketitle}{{\vss\tfootnotefont\@tfootnote\vss\vspace{7mm}}\par}{}{}{\PackageError{punjab}{Unexpected IEEE Access footnote layout}{}}
-\newcommand{\manuscriptfooter}{%
-  \def\@oddfoot{\raisebox{3pt}{\hbox to \textwidth{{\footervolfont RESEARCH MANUSCRIPT}\hfil{\footerpagefont\thepage}}}}%
-  \def\@evenfoot{\raisebox{3pt}{\hbox to \textwidth{{\footerpagefont\thepage}\hfil{\footervolfont RESEARCH MANUSCRIPT}}}}}
-\apptocmd{\ps@titlepage}{\manuscriptfooter}{}{}
-\apptocmd{\ps@headings}{\manuscriptfooter}{}{}
-\patchcmd{\thebibliography}{\addcontentsline}{\phantomsection\addcontentsline}{}{}
-\makeatother
-
-% Suppress the journal logos without changing the header dimensions.
-\let\templateheaderlogo\headerlogo
-\let\templateheaderlogoall\headerlogoall
-\renewcommand{\headerlogo}{\phantom{\templateheaderlogo}}
-\renewcommand{\headerlogoall}{\phantom{\templateheaderlogoall}}
-\pagestyle{headings}
-\newlength{\draftabstractwidth}
-\setlength{\draftabstractwidth}{\dimexpr\titlewidth-10pt\relax}
-\let\abstractwidth\draftabstractwidth
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \newcommand{\PM}{\ensuremath{\mathrm{PM}_{2.5}}}
 \newcommand{\UG}{\ensuremath{\mu\mathrm{g}\,\mathrm{m}^{-3}}}
@@ -38,24 +16,44 @@
 \input{verified_results.tex}
 
 \begin{document}
-\history{Research article manuscript}
-\headname{}
 \title{Evaluating PM$_{2.5}$ Forecasts Against Modeled Estimates and Ground Measurements in Punjab, Pakistan}
-\author{\uppercase{Usman Farhan} and \uppercase{Hafiz M. Ahmad Arshad}}
-% Add the confirmed affiliations, corresponding-author details, and both biographies before submission.
-\markboth{U. Farhan and H. M. A. Arshad: Evaluating PM$_{2.5}$ Forecasts in Punjab}{U. Farhan and H. M. A. Arshad: Evaluating PM$_{2.5}$ Forecasts in Punjab}
+
+\author{\IEEEauthorblockN{Usman Farhan}
+\IEEEauthorblockA{\textit{Dept.\ of Computer Science} \\
+\textit{School of Systems and Technology} \\
+\textit{University of Management} \\
+\textit{and Technology} \\
+Lahore, Pakistan \\
+usman041106@gmail.com}
+\and
+\IEEEauthorblockN{Hafiz Muhammad Ahmad}
+\IEEEauthorblockA{\textit{Dept.\ of Computer Science} \\
+\textit{School of Systems and Technology} \\
+\textit{University of Management} \\
+\textit{and Technology} \\
+Lahore, Pakistan \\
+h.ahmad.ar007@gmail.com}
+\and
+\IEEEauthorblockN{Muhammad Rumaan}
+\IEEEauthorblockA{\textit{Senior Lecturer, Dept.\ of Computer Science} \\
+\textit{School of Systems and Technology} \\
+\textit{University of Management} \\
+\textit{and Technology} \\
+Lahore, Pakistan \\
+muhammad.rumaan@umt.edu.pk}}
+
+\maketitle
 
 \begin{abstract}
 In regions with sparse monitoring, fine particulate matter forecasts can be trained and evaluated against modeled concentrations. Whether good scores against those estimates carry over to ground measurements is an empirical question. We evaluated daily forecasts at one, three, and seven days in Punjab, Pakistan. Against the World Bank product, the ensemble reduced next-day root-mean-square error from 23.43 to 17.94 micrograms per cubic meter relative to reusing the previous day's estimate, on 4,420 cases across 20 cities. On the same 1,236 next-day forecasts matched to both references in seven cities, category agreement was 71.1\% with the modeled product but 38.6\% with community-sensor readings. The ensemble detected 12 of 124 severe measured city-days. In a separate station-trained experiment, we held out the October 2025 to February 2026 smog season. The station model using archived forecast weather achieved a three-day mean absolute error of 30.74 micrograms per cubic meter, compared with 37.17 for reusing the last reading. The 95\% paired interval for the model-minus-baseline difference was $-11.56$ to $-2.71$ micrograms per cubic meter. The one- and seven-day intervals included zero. Most station test cases came from Lahore. Neither experiment validates province-wide or real-time alerts.
 \end{abstract}
-\begin{keywords}
+
+\begin{IEEEkeywords}
 Air pollution, forecast verification, ground monitoring, machine learning, particulate matter, Punjab.
-\end{keywords}
-\titlepgskip=-15pt
-\maketitle
+\end{IEEEkeywords}
 
 \section{Introduction}
-\PARstart{F}{ine} particulate matter (\PM{}) consists of particles with aerodynamic diameters of approximately 2.5~\(\mu\)m or less. In Punjab, Pakistan, high concentrations often occur during the cooler months, when stagnant weather limits dispersion and local and transported emissions continue to supply particles and their precursors \cite{majeed,smogmonths}. Forecasts could help anticipate these episodes, but a forecast must be evaluated against a reference that reflects its intended use.
+Fine particulate matter (\PM{}) consists of particles with aerodynamic diameters of approximately 2.5~\(\mu\)m or less. In Punjab, Pakistan, high concentrations often occur during the cooler months, when stagnant weather limits dispersion and local and transported emissions continue to supply particles and their precursors \cite{majeed,smogmonths}. Forecasts could help anticipate these episodes, but a forecast must be evaluated against a reference that reflects its intended use.
 
 Daily modeled estimates offer a consistent city-level record where ground monitoring is uneven \cite{wbdataset,blankespoor}. A forecast that closely follows such a product may therefore be useful for predicting the product itself. It does not follow that the same forecast will closely match a ground station. Ground stations sample specific locations, and the World Bank product estimates concentrations across a different spatial footprint using several kinds of information. These references can disagree even when they have the same city and date labels.
 
@@ -120,11 +118,7 @@ For an unchanged set of next-day forecasts, exact category agreement was 71.1\% 
 \section*{Data and Code Availability}
 The research supplement contains the frozen product forecasts, public station response snapshots, city and station manifests, matched cases, model- and lead-level metrics, code to reproduce both ground analyses, the fitted station models, and an interactive dashboard of the saved results. The matched reference-gap diagnostic and manuscript tables are generated from the archived evaluations. The original product-ensemble training pipeline and full audit are preserved separately in the larger research package. World Bank estimates, reanalysis, archived weather forecasts, and PAQI measurements are available through their respective providers \cite{wbdataset,omera,om,hawanama}. The dashboard does not issue live forecasts.
 
-\section*{Acknowledgment}
-OpenAI ChatGPT \cite{chatgpt} assisted with drafting and language editing in the abstract and Sections I--VII, figure preparation, and implementation and verification of the station and matched-reference analyses.
-
-% Add the confirmed author biographies after the references for journal submission.
+\interlinepenalty=10000
 \bibliographystyle{IEEEtran}
 \bibliography{references}
-\EOD
 \end{document}

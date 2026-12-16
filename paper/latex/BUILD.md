@@ -1,6 +1,6 @@
 # Build the manuscript
 
-Open `main.tex` as the main document. Keep `data_methods.tex`, `results.tex`, `verified_results.tex`, the `figures/` folder, `references.bib`, and the included IEEE template and font files together.
+Open `main.tex` as the main document. Keep `data_methods.tex`, `results.tex`, `verified_results.tex`, the `figures/` folder, `references.bib`, and the included `IEEEtran.cls` and `IEEEtran.bst` files together.
 
 From this folder, use `latexmk -pdf main.tex` (or pdfLaTeX, BibTeX on `main`, then pdfLaTeX twice). The table values and vector figures are already included; no dashboard, model training, or network access is needed to compile.
 
