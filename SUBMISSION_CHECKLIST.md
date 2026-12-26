@@ -1,4 +1,10 @@
-# Before submitting the manuscript
+# Journal manuscript checklist
+
+The current [journal manuscript](journal/Punjab_PM25_Manuscript.pdf) uses a general two-column layout. Muhammad Ruman is the supervisor. Usman Farhan is the lead and corresponding author. Hafiz Muhammad Ahmad is the second author.
+
+Before submitting, confirm funding and competing interests, obtain all authors’ approval, and check the selected journal’s requirements for contributor roles, disclosures, data terms and supplementary files. The original conference-style version remains in the repository for reproducibility.
+
+## Historical conference manuscript checklist
 
 The expanded article has been compiled in the black-and-white two-column `IEEEtran` conference template and checked against the saved results. Nothing has been submitted. The paper is a retrospective research study, not a validation of public smog alerts.
 

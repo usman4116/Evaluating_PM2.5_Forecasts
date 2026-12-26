@@ -2,7 +2,19 @@
 
 **Main finding:** The same next-day forecasts matched the World Bank pollution category on 71.1% of the seven-city cases, but matched the measured category on only 38.6%. In a separate smog-season test, a station-trained model improved three-day error over simply reusing the last reading. Neither experiment validates a live warning service.
 
-## Start here
+## Journal manuscript
+
+| File | Contents |
+|---|---|
+| [Manuscript](journal/Punjab_PM25_Manuscript.pdf) | Journal version with additional analyses and four figures |
+| [Editable LaTeX](journal/Punjab_PM25_LaTeX.zip) | Matching source, figures and references |
+| [Replication supplement](journal/Punjab_PM25_Replication.zip) | Scripts, scores, model comparisons and verification record |
+
+The original feature matrix reproduced all 144 benchmark rows at the recorded precision. A full weather rebuild retained the 32.5 percentage-point next-day agreement gap and detected 11 of 124 severe measured city-days, compared with 12 for the frozen forecasts. The supplement also tests transfer from Lahore and evaluates the station models from March through August 2026.
+
+For replication, use the [original study snapshot](https://github.com/usman4116/Evaluating_PM2.5_Forecasts/tree/9c4a37b6208471080228a5d6cda8f191de8078f7) with the supplement. The earlier conference-style paper and its build scripts remain available below.
+
+## Original research package
 
 | Item | What it contains |
 |---|---|
